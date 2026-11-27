@@ -1,23 +1,108 @@
-# science-skills
+<p align="center">
+  <img src="assets/banner.svg" alt="science-skills: Claude Code skills for reproducible, well-cited science" width="100%">
+</p>
 
-A collection of [Claude Code](https://docs.claude.com/en/docs/claude-code) skills for scientific work.
+<p align="center">
+  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-3-0072B2?style=flat-square"></a>
+  <a href="https://docs.claude.com/en/docs/claude-code/skills"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills-D55E00?style=flat-square"></a>
+  <a href="#citing"><img alt="Citations included" src="https://img.shields.io/badge/citations-DOI%20verified-009E73?style=flat-square"></a>
+  <a href="https://github.com/JLSteenwyk/ggpubfigs"><img alt="Colorblind friendly" src="https://img.shields.io/badge/figures-colorblind%20friendly-CC79A7?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <b>Opinionated, tested workflows that turn Claude into a careful scientific collaborator.</b><br>
+  Each skill encodes how the work should be done <i>and</i> how it should be cited.
+</p>
+
+---
 
 ## Skills
 
-| Skill | Description |
-|---|---|
-| [scientific-writing](scientific-writing/SKILL.md) | Write, edit, or review scientific prose in a precise, measured academic voice free of AI writing tells. |
+| | Skill | What it does |
+|:-:|---|---|
+| ✍️ | [**scientific-writing**](scientific-writing/SKILL.md) | Drafts and edits manuscripts in a precise, measured academic voice. It strips out AI writing tells, avoids first person, follows a clear paragraph and section structure, and ends with a 50-point self-audit. |
+| 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. |
 
-## Installation
+The skills are designed to work together. A tree built with `single-gene-phylogeny` gets its methods paragraph written in the house style of `scientific-writing`, and its figures follow the rules of `scientific-plotting`.
 
-Clone the repository and copy (or symlink) the skill directories into your Claude Code skills folder.
+## Quick start
 
 ```bash
 git clone https://github.com/JLSteenwyk/science-skills.git
-# personal skills, available in every project
-cp -r science-skills/scientific-writing ~/.claude/skills/
-# or project skills, available only in one repository
-cp -r science-skills/scientific-writing /path/to/project/.claude/skills/
+mkdir -p ~/.claude/skills
+cp -r science-skills/{scientific-writing,single-gene-phylogeny,scientific-plotting} ~/.claude/skills/
 ```
 
-Claude loads a skill automatically when a task matches its description, or you can invoke it directly with `/scientific-writing`.
+Or install one skill into a single project.
+
+```bash
+mkdir -p .claude/skills
+cp -r science-skills/single-gene-phylogeny .claude/skills/
+```
+
+Claude loads a skill automatically when a request matches it. You can also call one directly.
+
+```text
+> /single-gene-phylogeny build a tree from data/hsp90.fa
+> /scientific-plotting make a violin plot of growth rate by strain from results.csv
+> /scientific-writing tighten the discussion section in draft.md
+```
+
+## What's inside
+
+```text
+science-skills/
+├── scientific-writing/
+│   └── SKILL.md                    # style rules, AI-tell blacklist, audit rubric
+├── single-gene-phylogeny/
+│   ├── SKILL.md                    # workflow, interpretation, methods text, citations
+│   ├── references.bib              # BibTeX for MAFFT, ClipKIT, IQ-TREE, ModelFinder, UFBoot2
+│   └── scripts/
+│       └── single_gene_phylogeny.sh  # end-to-end pipeline with input checks + version log
+└── scientific-plotting/
+    ├── SKILL.md                    # palette chooser, themes, design + export rules
+    ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
+    └── templates/
+        ├── plot_template.R         # ggplot2 + ggpubfigs starter
+        └── plot_template.py        # matplotlib/seaborn + pypubfigs starter
+```
+
+## Requirements
+
+Each skill only needs the tools for its own task.
+
+| Skill | Software |
+|---|---|
+| scientific-writing | None |
+| single-gene-phylogeny | [MAFFT](https://mafft.cbrc.jp/alignment/software/) ≥ 7, [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) ≥ 2, [IQ-TREE](https://iqtree.github.io/) 2 or 3 (v1 is supported) |
+| scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `seaborn`, and `pypubfigs` |
+
+```bash
+# phylogenetics
+conda install -c bioconda mafft clipkit iqtree
+# plotting (Python)
+pip install pypubfigs matplotlib seaborn
+```
+```r
+# plotting (R)
+install.packages(c("ggplot2", "devtools"))
+devtools::install_github("JLSteenwyk/ggpubfigs")
+```
+
+## Design principles
+
+- **Cite everything.** Each analysis skill ships a `references.bib` file, and every entry was checked against its DOI record. Version-specific references (e.g., IQ-TREE 1, 2, or 3) are chosen from the software that was actually run.
+- **Record provenance.** Pipelines log software versions and key parameters so the methods section can be written from facts, not memory.
+- **Make figures accessible by default.** Every plot uses colorblind-friendly palettes, and color is never the only cue.
+- **Use one voice.** Generated text follows the same writing rules whether it is a methods paragraph, a figure legend, or a discussion.
+
+## Citing
+
+If these skills help your work, cite the underlying tools. Each `SKILL.md` lists the exact references to use. Figures made with the plotting skill should cite the following paper.
+
+> Steenwyk JL, Rokas A. 2021. ggpubfigs: colorblind-friendly color palettes and ggplot2 graphic system extensions for publication-quality scientific figures. *Microbiology Resource Announcements* 10(44):e00871-21. https://doi.org/10.1128/MRA.00871-21
+
+## Contributing
+
+New skills are welcome. A good skill does one scientific task end to end, states its defaults explicitly, includes tested scripts or templates, and lists every citation needed to publish with it. Open an issue or pull request with your proposal.
