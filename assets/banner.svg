@@ -44,5 +44,5 @@
 
   <text x="64" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#F9F4EC">science-skills</text>
   <text x="66" y="184" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#C9D6E3">Claude Code skills for reproducible, well-cited science</text>
-  <text x="66" y="222" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19" fill="#8FA6BD">writing · phylogenetics · figures</text>
+  <text x="66" y="222" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="19" fill="#8FA6BD">writing · phylogenetics · diagnostics · figures</text>
 </svg>

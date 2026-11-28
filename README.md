@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-3-0072B2?style=flat-square"></a>
+  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-4-0072B2?style=flat-square"></a>
   <a href="https://docs.claude.com/en/docs/claude-code/skills"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills-D55E00?style=flat-square"></a>
   <a href="#citing"><img alt="Citations included" src="https://img.shields.io/badge/citations-DOI%20verified-009E73?style=flat-square"></a>
   <a href="https://github.com/JLSteenwyk/ggpubfigs"><img alt="Colorblind friendly" src="https://img.shields.io/badge/figures-colorblind%20friendly-CC79A7?style=flat-square"></a>
@@ -22,16 +22,17 @@
 |:-:|---|---|
 | ✍️ | [**scientific-writing**](scientific-writing/SKILL.md) | Drafts and edits manuscripts in a precise, measured academic voice. It strips out AI writing tells, avoids first person, follows a clear paragraph and section structure, and ends with a 50-point self-audit. |
 | 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. |
+| 🧬 | [**genewise-diagnostics**](genewise-diagnostics/SKILL.md) | Profiles every gene in a phylogenomic data matrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT). It covers information content, compositional bias, saturation, clock-likeness, long branches, spurious sequences, and distance from the species tree. It flags outlier genes, writes top-fraction subsets for sensitivity analyses, draws a three-panel summary figure, and reports every citation needed. |
 | 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. |
 
-The skills are designed to work together. A tree built with `single-gene-phylogeny` gets its methods paragraph written in the house style of `scientific-writing`, and its figures follow the rules of `scientific-plotting`.
+The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `genewise-diagnostics`. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
 ## Quick start
 
 ```bash
 git clone https://github.com/JLSteenwyk/science-skills.git
 mkdir -p ~/.claude/skills
-cp -r science-skills/{scientific-writing,single-gene-phylogeny,scientific-plotting} ~/.claude/skills/
+cp -r science-skills/{scientific-writing,single-gene-phylogeny,genewise-diagnostics,scientific-plotting} ~/.claude/skills/
 ```
 
 Or install one skill into a single project.
@@ -45,6 +46,7 @@ Claude loads a skill automatically when a request matches it. You can also call 
 
 ```text
 > /single-gene-phylogeny build a tree from data/hsp90.fa
+> /genewise-diagnostics profile the genes in alignments/ using the trees in gene_trees/
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
 > /scientific-writing tighten the discussion section in draft.md
 ```
@@ -60,6 +62,11 @@ science-skills/
 │   ├── references.bib              # BibTeX for MAFFT, ClipKIT, IQ-TREE, ModelFinder, UFBoot2
 │   └── scripts/
 │       └── single_gene_phylogeny.sh  # end-to-end pipeline with input checks + version log
+├── genewise-diagnostics/
+│   ├── SKILL.md                    # metrics, outputs, figure, interpretation, citations
+│   ├── references.bib              # BibTeX for PhyKIT, ggpubfigs, and each metric's source
+│   └── scripts/
+│       └── genewise_diagnostics.py   # PhyKIT metrics, outlier flags, subsets, figure, citations
 └── scientific-plotting/
     ├── SKILL.md                    # palette chooser, themes, design + export rules
     ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
@@ -76,11 +83,14 @@ Each skill only needs the tools for its own task.
 |---|---|
 | scientific-writing | None |
 | single-gene-phylogeny | [MAFFT](https://mafft.cbrc.jp/alignment/software/) ≥ 7, [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) ≥ 2, [IQ-TREE](https://iqtree.github.io/) 2 or 3 (v1 is supported) |
+| genewise-diagnostics | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2, Python with `pandas`, `matplotlib`, and `pypubfigs` |
 | scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `seaborn`, and `pypubfigs` |
 
 ```bash
 # phylogenetics
 conda install -c bioconda mafft clipkit iqtree
+# gene-wise diagnostics
+pip install phykit pypubfigs pandas matplotlib
 # plotting (Python)
 pip install pypubfigs matplotlib seaborn
 ```
