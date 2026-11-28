@@ -83,14 +83,14 @@ Each skill only needs the tools for its own task.
 |---|---|
 | scientific-writing | None |
 | single-gene-phylogeny | [MAFFT](https://mafft.cbrc.jp/alignment/software/) ≥ 7, [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) ≥ 2, [IQ-TREE](https://iqtree.github.io/) 2 or 3 (v1 is supported) |
-| genewise-diagnostics | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2, Python with `pandas`, `matplotlib`, and `pypubfigs` |
+| genewise-diagnostics | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, and `pypubfigs` |
 | scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `seaborn`, and `pypubfigs` |
 
 ```bash
 # phylogenetics
 conda install -c bioconda mafft clipkit iqtree
 # gene-wise diagnostics
-pip install phykit pypubfigs pandas matplotlib
+pip install -U "phykit>=2.9.3" pypubfigs pandas matplotlib
 # plotting (Python)
 pip install pypubfigs matplotlib seaborn
 ```

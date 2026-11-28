@@ -447,6 +447,12 @@ def main():
 
     version = subprocess.run([args.phykit, "--version"], capture_output=True, text=True).stdout
     version = next((l.split(":", 1)[1].strip() for l in version.splitlines() if l.startswith("Version")), "unknown")
+    try:
+        if tuple(int(x) for x in version.split(".")[:2]) < (2, 9):
+            sys.stderr.write(f"Warning: PhyKIT {version} is older than 2.9. Upgrade with: pip install -U phykit "
+                             "(PhyKIT >= 2.9 requires Python >= 3.12)\n")
+    except ValueError:
+        pass
     write_citations(df, args.outdir, not args.no_figure, version, len(df), args.fraction, bool(args.species_tree))
     n_flag_genes = flags["gene"].nunique() if len(flags) else 0
     summary = [

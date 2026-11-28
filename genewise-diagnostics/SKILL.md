@@ -20,11 +20,14 @@ If the user has only unaligned genes, run the `single-gene-phylogeny` skill on e
 ## Running it
 
 ```bash
-pip install phykit pypubfigs pandas matplotlib
+pip install -U "phykit>=2.9.3" pypubfigs pandas matplotlib
+phykit --version        # confirm 2.9.3 or newer
 python scripts/genewise_diagnostics.py \
     -a alignments/ -t gene_trees/ --tree-suffix .treefile \
     -s species_tree.tre -o genewise_diagnostics -p 8
 ```
+
+This skill was tested with PhyKIT 2.9.3. PhyKIT 2.9 and newer require **Python 3.12 or newer**. On an older Python, `pip install phykit` silently installs the last compatible release (2.8.0) without an error, so always check `phykit --version`. If it reports an older version, create a Python 3.12+ environment (e.g., `python3.12 -m venv pk && pk/bin/pip install phykit`) and pass `--phykit pk/bin/phykit`. The diagnostics script itself runs on any Python 3.9 or newer, because it calls PhyKIT as a separate program.
 
 | Option | Default | Meaning |
 |---|---|---|
