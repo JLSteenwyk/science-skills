@@ -26,7 +26,8 @@ p <- ggplot(df, aes(x = group, y = value, fill = group)) +
   geom_jitter(aes(color = group), width = 0.12, size = 1.5, alpha = 0.8) +
   scale_fill_manual(values = group_cols) +
   scale_color_manual(values = group_cols) +
-  labs(x = NULL, y = "Growth rate (h⁻¹)") +
+  # plotmath superscripts render on every device (Unicode superscripts fail in pdf())
+  labs(x = NULL, y = expression("Growth rate (h"^-1*")")) +
   theme_simple() +
   theme(legend.position = "none")
 

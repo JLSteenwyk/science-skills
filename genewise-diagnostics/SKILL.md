@@ -13,7 +13,7 @@ Use this skill to characterize every gene in a phylogenomic data matrix, find ge
 - **A directory of gene trees** with support values on the branches, one per gene. This is typically the IQ-TREE `.treefile`.
 - **The species tree (optional).** It is used to compute the normalized Robinson-Foulds distance between each gene tree and the species tree.
 
-Alignments and trees are matched by gene ID, which is the file name up to the first "." (`OG0001.mafft.clipkit` and `OG0001.treefile` both become `OG0001`). If a directory holds several files per gene (an IQ-TREE output folder has both `.treefile` and `.contree`), select one with `--tree-suffix .treefile` or `--aln-suffix .clipkit`.
+Alignments and trees are matched by gene ID. The ID is the file name with known alignment or tree extensions removed from the end, so `OG0001.mafft.clipkit` and `OG0001.treefile` both become `OG0001`, and dots inside the name are kept (`OG0001.1.fa` becomes `OG0001.1`). When `--aln-suffix` or `--tree-suffix` is given, exactly that suffix is removed. If a directory holds several files per gene (an IQ-TREE output folder has both `.treefile` and `.contree`), select one with `--tree-suffix .treefile` or `--aln-suffix .clipkit`.
 
 If the user has only unaligned genes, run the `single-gene-phylogeny` skill on each gene first.
 
@@ -37,7 +37,7 @@ This skill was tested with PhyKIT 2.9.3. PhyKIT 2.9 and newer require **Python 3
 | `--phykit` | `phykit` on `PATH` | Path to the PhyKIT executable |
 | `--no-figure` | off | Skip the figure |
 
-The run takes about a second per gene on one core. A single failing command, such as `bss` on a tree without support values, does not stop the run. It is logged in `errors.txt` and leaves that value empty.
+The run takes about a second per gene on one core. A 869-gene, 94-taxon data matrix took 52 seconds on 24 threads. A single failing command, such as `bss` on a tree without support values, does not stop the run. It is logged in `errors.txt` with a plain-language reason and leaves that value empty. A metric with no values for any gene is left out of `methods_draft.txt`, and a note at the end of that file lists what was omitted.
 
 ## Metrics
 
@@ -76,7 +76,7 @@ The run takes about a second per gene on one core. A single failing command, suc
 
 The figure is 180 mm wide (full page width) and saved as a vector PDF with editable text and as a 300 dpi PNG. It has three panels.
 
-- **A. Distribution of each metric.** Each metric gets a horizontal boxplot with every gene shown as a jittered point. Outlier genes are drawn and labeled in the palette's second color, and the subtitle of each panel shows which direction is better. This panel shows the overall character of the data matrix and which genes stand out.
+- **A. Distribution of each metric.** Each metric gets a horizontal boxplot with every gene shown as a jittered point. Outlier genes are drawn in the palette's second color, with a count of flagged genes above each panel and a note showing which direction is better. Point size and transparency scale with the number of genes. For data sets of 50 genes or fewer, the two most extreme outliers in each panel are also labeled; for larger data sets panel C names the genes instead. This panel shows the overall character of the data matrix and which genes stand out.
 - **B. Spearman correlation among metrics.** This is a lower-triangle heatmap on a diverging scale built from the palette's two colors with white at zero. It shows which metrics are redundant, such as treeness/RCV and RCV, so readers do not count the same signal twice when choosing subsets.
 - **C. Genes flagged by the most metrics.** This bar chart shows the top 15 genes. Genes flagged by three or more metrics are highlighted, and a dashed line marks that threshold. These genes are the strongest candidates for closer inspection or removal.
 

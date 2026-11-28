@@ -1,0 +1,16 @@
+Citations for this analysis (cite all that apply):
+
+- Steenwyk JL, Buida TJ, Labella AL, Li Y, Shen X-X, Rokas A. 2021. PhyKIT: a broadly applicable UNIX shell toolkit for processing and analyzing phylogenomic data. Bioinformatics 37(16):2325-2331. https://doi.org/10.1093/bioinformatics/btab096
+- Shen X-X, Salichos L, Rokas A. 2016. A genome-scale investigation of how sequence, function, and tree-based gene properties influence phylogenetic inference. Genome Biology and Evolution 8(8):2565-2580. https://doi.org/10.1093/gbe/evw179
+- Steenwyk JL, Buida TJ, Li Y, Shen X-X, Rokas A. 2020. ClipKIT: a multiple sequence alignment trimming software for accurate phylogenomic inference. PLOS Biology 18(12):e3001007. https://doi.org/10.1371/journal.pbio.3001007
+- Phillips MJ, Penny D. 2003. The root of the mammalian tree inferred from whole mitochondrial genomes. Molecular Phylogenetics and Evolution 28(2):171-185. https://doi.org/10.1016/S1055-7903(03)00057-5
+- Lanyon SM. 1988. The stochastic mode of molecular evolution: what consequences for systematic investigations? The Auk 105(3):565-573. https://doi.org/10.1093/auk/105.3.565
+- Philippe H, Brinkmann H, Lavrov DV, Littlewood DTJ, Manuel M, Woerheide G, Baurain D. 2011. Resolving difficult phylogenetic questions: why more sequences are not enough. PLoS Biology 9(3):e1000602. https://doi.org/10.1371/journal.pbio.1000602
+- Liu L, Zhang J, Rheindt FE, Lei F, Qu Y, Wang Y, Zhang Y, Sullivan C, Nie W, Wang J, Yang F, Chen J, Edwards SV, Meng J, Wu S. 2017. Genomic evidence reveals a radiation of placental mammals uninterrupted by the KPg boundary. PNAS 114(35). https://doi.org/10.1073/pnas.1616744114
+- Telford MJ, Lowe CJ, Cameron CB, Ortega-Martinez O, Aronowicz J, Oliveri P, Copley RR. 2014. Phylogenomic analysis of echinoderm class relationships supports Asterozoa. Proceedings of the Royal Society B 281(1786):20140479. https://doi.org/10.1098/rspb.2014.0479
+- Chen M-Y, Liang D, Zhang P. 2017. Phylogenomic resolution of the phylogeny of laurasiatherian mammals: exploring phylogenetic signals within coding and noncoding sequences. Genome Biology and Evolution 9(8):1998-2012. https://doi.org/10.1093/gbe/evx147
+- Struck TH. 2014. TreSpEx: detection of misleading signal in phylogenetic reconstructions based on tree information. Evolutionary Bioinformatics 10. https://doi.org/10.4137/EBO.S14239
+- Shen X-X, Opulente DA, Kominek J, Zhou X, Steenwyk JL, et al. 2018. Tempo and mode of genome evolution in the budding yeast subphylum. Cell 175(6):1533-1545. https://doi.org/10.1016/j.cell.2018.10.023
+- Robinson DF, Foulds LR. 1981. Comparison of phylogenetic trees. Mathematical Biosciences 53(1-2):131-147. https://doi.org/10.1016/0025-5564(81)90043-2
+- Steenwyk JL, Rokas A. 2021. ggpubfigs: colorblind-friendly color palettes and ggplot2 graphic system extensions for publication-quality scientific figures. Microbiology Resource Announcements 10(44):e00871-21. https://doi.org/10.1128/MRA.00871-21
+- Hunter JD. 2007. Matplotlib: a 2D graphics environment. Computing in Science & Engineering 9(3):90-95. https://doi.org/10.1109/MCSE.2007.55

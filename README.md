@@ -18,14 +18,44 @@
 
 ## Skills
 
-| | Skill | What it does |
-|:-:|---|---|
-| ✍️ | [**scientific-writing**](scientific-writing/SKILL.md) | Drafts and edits manuscripts in a precise, measured academic voice. It strips out AI writing tells, avoids first person, follows a clear paragraph and section structure, and ends with a 50-point self-audit. |
-| 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. |
-| 🧬 | [**genewise-diagnostics**](genewise-diagnostics/SKILL.md) | Profiles every gene in a phylogenomic data matrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT). It covers information content, compositional bias, saturation, clock-likeness, long branches, spurious sequences, and distance from the species tree. It flags outlier genes, writes top-fraction subsets for sensitivity analyses, draws a three-panel summary figure, and reports every citation needed. |
-| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. |
+| | Skill | What it does | Example |
+|:-:|---|---|:-:|
+| ✍️ | [**scientific-writing**](scientific-writing/SKILL.md) | Drafts and edits manuscripts in a precise, measured academic voice. It strips out AI writing tells, avoids first person, follows a clear paragraph and section structure, and ends with a 50-point self-audit. | [before / after](examples/scientific-writing/) |
+| 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. | [tree + methods](examples/single-gene-phylogeny/) |
+| 🧬 | [**genewise-diagnostics**](genewise-diagnostics/SKILL.md) | Profiles every gene in a phylogenomic data matrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT). It covers information content, compositional bias, saturation, clock-likeness, long branches, spurious sequences, and distance from the species tree. It flags outlier genes, writes top-fraction subsets for sensitivity analyses, draws a three-panel summary figure, and reports every citation needed. | [figure + tables](examples/genewise-diagnostics/) |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `genewise-diagnostics`. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
+
+## Gallery
+
+Every example below was produced by the skills themselves from simulated data with fixed seeds. The inputs and full outputs are in [`examples/`](examples/).
+
+**genewise-diagnostics.** This is the summary figure for 20 simulated genes. Two problems were planted: a long branch in gene07 and saturation in gene13. Both were recovered, and they are the only genes flagged by three or more metrics (panel C). [Full example →](examples/genewise-diagnostics/)
+
+<p align="center">
+  <img src="examples/genewise-diagnostics/output/genewise_diagnostics.png" alt="Gene-wise diagnostics: metric distributions, metric correlations, and the most-flagged genes" width="88%">
+</p>
+
+**scientific-plotting.** The same figure from the R template (ggplot2 + ggpubfigs) and the Python template (matplotlib + pypubfigs), both using the colorblind-friendly `ito_seven` palette. [Full example →](examples/scientific-plotting/)
+
+<p align="center">
+  <img src="examples/scientific-plotting/figure_r.png" alt="R template figure" width="42%">
+  &nbsp;
+  <img src="examples/scientific-plotting/figure_python.png" alt="Python template figure" width="42%">
+</p>
+
+**single-gene-phylogeny.** Twelve unaligned sequences go in. The skill returns the trimmed alignment, an IQ-TREE tree with ultrafast bootstrap support that recovers the simulated topology, the best-fit model (Q.PFAM+G4), and a methods paragraph with every citation. [Full example →](examples/single-gene-phylogeny/)
+
+**scientific-writing.** A draft paragraph full of AI-style filler is rewritten into precise scientific prose. A table explains each change, and the self-audit score rises from 13 to 43 out of 50. [Full example →](examples/scientific-writing/)
+
+### Check your installation
+
+```bash
+examples/make_examples.sh    # regenerates every example; takes ~4 minutes on 8 threads
+```
+
+If the script finishes, every skill works on your machine. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
 
 ## Quick start
 
@@ -67,12 +97,18 @@ science-skills/
 │   ├── references.bib              # BibTeX for PhyKIT, ggpubfigs, and each metric's source
 │   └── scripts/
 │       └── genewise_diagnostics.py   # PhyKIT metrics, outlier flags, subsets, figure, citations
-└── scientific-plotting/
-    ├── SKILL.md                    # palette chooser, themes, design + export rules
-    ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
-    └── templates/
-        ├── plot_template.R         # ggplot2 + ggpubfigs starter
-        └── plot_template.py        # matplotlib/seaborn + pypubfigs starter
+├── scientific-plotting/
+│   ├── SKILL.md                    # palette chooser, themes, design + export rules
+│   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
+│   └── templates/
+│       ├── plot_template.R         # ggplot2 + ggpubfigs starter
+│       └── plot_template.py        # matplotlib/seaborn + pypubfigs starter
+└── examples/
+    ├── make_examples.sh            # regenerates all examples; doubles as an install check
+    ├── scientific-writing/         # before/after paragraph with an explanation of each edit
+    ├── single-gene-phylogeny/      # input FASTA, alignment, trees, IQ-TREE report
+    ├── genewise-diagnostics/       # 20 simulated genes, metrics, flags, subsets, figure
+    └── scientific-plotting/        # R and Python template figures (PNG + PDF)
 ```
 
 ## Requirements

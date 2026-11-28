@@ -10,8 +10,10 @@ Usage:
   genewise_diagnostics.py -a ALIGNMENT_DIR -t TREE_DIR [-s SPECIES_TREE]
                           [-o OUTDIR] [-p THREADS] [-f FRACTION]
 
-Gene IDs are the file name up to the first "." (gene01.mafft.clipkit and
-gene01.treefile both map to "gene01").
+Gene IDs are the file name with known alignment/tree extensions removed from
+the end (gene01.mafft.clipkit and gene01.treefile both map to "gene01";
+OG0001.1.fa maps to "OG0001.1"). With --aln-suffix/--tree-suffix, exactly that
+suffix is removed instead.
 
 Cite PhyKIT: Steenwyk JL et al. 2021. Bioinformatics 37(16):2325-2331.
 doi:10.1093/bioinformatics/btab096
@@ -47,7 +49,7 @@ METRICS = {
     "evolutionary_rate":           ("Evolutionary rate", "none"),
     "mean_pairwise_identity":      ("Mean pairwise identity", "none"),
     "mean_bipartition_support":    ("Mean bipartition support", "high"),
-    "lb_score_sd":                 ("LB score heterogeneity (SD)", "low"),
+    "lb_score_sd":                 ("LB score SD", "low"),
     "normalized_rf":               ("nRF to species tree", "low"),
 }
 
@@ -120,33 +122,74 @@ def write_citations(df: pd.DataFrame, outdir: Path, figure: bool, phykit_version
     lines += [f"- {REFS[k]}" for k in keys]
     (outdir / "citations.txt").write_text("\n".join(lines) + "\n")
     pct = int(round(fraction * 100))
-    methods = (
-        f"Gene-wise properties of {n_genes} gene alignments and their corresponding gene trees were calculated "
-        f"using PhyKIT v{phykit_version} (Steenwyk et al. 2021). Alignment-based properties included alignment "
-        f"length, the number of parsimony-informative sites (Shen et al. 2016), the percentage of variable sites, "
-        f"relative composition variability (RCV; Phillips and Penny 2003), and average pairwise identity "
-        f"(Chen et al. 2017). Tree-based properties included treeness (Lanyon 1988; Phillips and Penny 2003), "
-        f"treeness/RCV (Phillips and Penny 2003), the degree of violation of a molecular clock (DVMC; Liu et al. "
-        f"2017), evolutionary rate (Telford et al. 2014), mean bipartition support, and the standard deviation of "
-        f"long-branch scores (Struck 2014). Saturation was estimated as the slope of the regression of uncorrected "
-        f"pairwise distances on patristic distances (Philippe et al. 2011). Putatively spurious sequences were "
-        f"identified as terminal branches longer than 20 times the median branch length (Shen et al. 2018)."
-        + (" Topological distance between each gene tree and the species tree was measured using the normalized "
-           "Robinson-Foulds distance (Robinson and Foulds 1981)." if species_tree else "")
-        + " Genes were flagged as outliers when a property fell beyond the 1.5 interquartile range fence in the "
-        f"direction associated with poorer phylogenetic informativeness. For each property, the top {pct}% of genes "
-        f"were retained to construct data matrices for sensitivity analyses."
-        + (" Figures were generated using matplotlib (Hunter 2007) with colorblind-friendly color palettes from "
-           "pypubfigs, the Python implementation of ggpubfigs (Steenwyk and Rokas 2021)." if figure else "")
-    )
+    has = lambda c: c in df and df[c].notna().any()
+
+    def join(items):
+        return items[0] if len(items) == 1 else ", ".join(items[:-1]) + (", and " if len(items) > 2 else " and ") + items[-1]
+
+    aln = [t for c, t in [
+        ("alignment_length", "alignment length"),
+        ("parsimony_informative_sites", "the number of parsimony-informative sites (Shen et al. 2016)"),
+        ("variable_sites_pct", "the percentage of variable sites"),
+        ("rcv", "relative composition variability (RCV; Phillips and Penny 2003)"),
+        ("mean_pairwise_identity", "average pairwise identity (Chen et al. 2017)"),
+    ] if has(c)]
+    tre = [t for c, t in [
+        ("treeness", "treeness (Lanyon 1988; Phillips and Penny 2003)"),
+        ("treeness_over_rcv", "treeness/RCV (Phillips and Penny 2003)"),
+        ("dvmc", "the degree of violation of a molecular clock (DVMC; Liu et al. 2017)"),
+        ("evolutionary_rate", "evolutionary rate (Telford et al. 2014)"),
+        ("mean_bipartition_support", "mean bipartition support"),
+        ("lb_score_sd", "the standard deviation of long-branch scores (Struck 2014)"),
+    ] if has(c)]
+    parts = [f"Gene-wise properties of {n_genes} gene alignments and their corresponding gene trees were "
+             f"calculated using PhyKIT v{phykit_version} (Steenwyk et al. 2021)."]
+    if aln:
+        parts.append(f"Alignment-based properties included {join(aln)}.")
+    if tre:
+        parts.append(f"Tree-based properties included {join(tre)}.")
+    if has("saturation"):
+        parts.append("Saturation was estimated as the slope of the regression of uncorrected pairwise distances "
+                     "on patristic distances (Philippe et al. 2011).")
+    if has("n_spurious_sequences"):
+        parts.append("Putatively spurious sequences were identified as terminal branches longer than 20 times the "
+                     "median branch length (Shen et al. 2018).")
+    if species_tree and has("normalized_rf"):
+        parts.append("Topological distance between each gene tree and the species tree was measured using the "
+                     "normalized Robinson-Foulds distance (Robinson and Foulds 1981).")
+    parts.append("Genes were flagged as outliers when a property fell beyond the 1.5 interquartile range fence in "
+                 "the direction associated with poorer phylogenetic informativeness. For each property, the top "
+                 f"{pct}% of genes were retained to construct data matrices for sensitivity analyses.")
+    if figure:
+        parts.append("Figures were generated using matplotlib (Hunter 2007) with colorblind-friendly color "
+                     "palettes from pypubfigs, the Python implementation of ggpubfigs (Steenwyk and Rokas 2021).")
+    missing = [METRICS[c][0] for c in METRICS if c not in df or not df[c].notna().any()]
+    if species_tree is False:
+        missing = [m for m in missing if m != METRICS["normalized_rf"][0]]
+    methods = " ".join(parts)
+    if missing:
+        methods += ("\n\n[Note for the author, delete before use: these metrics produced no values and are omitted "
+                    "above: " + ", ".join(missing) + ". See errors.txt.]")
     (outdir / "methods_draft.txt").write_text(methods + "\n")
     bib_src = Path(__file__).resolve().parent.parent / "references.bib"
     if bib_src.exists():
         shutil.copy(bib_src, outdir / "references.bib")
 
 
-def gene_id(path: Path) -> str:
-    return path.name.split(".")[0]
+STRIP_EXTS = {e.lower() for e in ALN_EXTS | TREE_EXTS} | {".trim", ".trimmed", ".clean", ".filtered", ".msa"}
+
+
+def gene_id(path: Path, suffix=None) -> str:
+    """Remove the given suffix, or else known extensions from the end, keeping internal dots."""
+    name = path.name
+    if suffix and name.endswith(suffix) and len(name) > len(suffix):
+        return name[: -len(suffix)]
+    while True:
+        stem, dot, ext = name.rpartition(".")
+        if dot and stem and ("." + ext.lower()) in STRIP_EXTS:
+            name = stem
+        else:
+            return name
 
 
 def collect(directory: Path, exts: set, kind: str, suffix=None) -> dict:
@@ -156,7 +199,7 @@ def collect(directory: Path, exts: set, kind: str, suffix=None) -> dict:
     for p in sorted(directory.iterdir()):
         ok = p.name.endswith(suffix) if suffix else p.suffix.lower() in exts
         if p.is_file() and ok:
-            gid = gene_id(p)
+            gid = gene_id(p, suffix)
             if gid in files:
                 flag = "--aln-suffix" if kind == "alignment" else "--tree-suffix"
                 sys.exit(f"Error: two {kind} files map to gene ID '{gid}': {files[gid].name}, {p.name}. "
@@ -170,7 +213,11 @@ def pk(phykit: str, *args) -> dict:
     res = subprocess.run([phykit, *map(str, args), "--json"], capture_output=True, text=True, env=env)
     if res.returncode != 0:
         raise RuntimeError(res.stderr.strip().splitlines()[-1] if res.stderr.strip() else f"exit {res.returncode}")
-    return json.loads(res.stdout)
+    out = res.stdout
+    start = out.find("{")  # PhyKIT may print warnings before the JSON object
+    if start < 0:
+        raise RuntimeError("no JSON in PhyKIT output: " + " ".join(out.split())[:120])
+    return json.loads(out[start:])
 
 
 def run_gene(phykit: str, gid: str, aln: Path, tree: Path, species_tree):
@@ -208,7 +255,10 @@ def run_gene(phykit: str, gid: str, aln: Path, tree: Path, species_tree):
         row["evolutionary_rate"] = pk(phykit, "evo_rate", tree)["evolutionary_rate"]
 
     def _bss():
-        row["mean_bipartition_support"] = pk(phykit, "bss", tree)["summary"]["mean"]
+        summ = pk(phykit, "bss", tree)["summary"]
+        if not summ:
+            raise RuntimeError("gene tree has no branch support values")
+        row["mean_bipartition_support"] = summ["mean"]
 
     def _lbs():
         d = pk(phykit, "lbs", tree, "-v")["rows"]
@@ -314,17 +364,30 @@ def make_figure(df: pd.DataFrame, flags: pd.DataFrame, out_base: Path, palette: 
                    medianprops=dict(color="0.1", linewidth=0.9), whiskerprops=dict(color="0.3", linewidth=0.6),
                    capprops=dict(color="0.3", linewidth=0.6))
         is_flag = np.array([(g, col) in flagged for g in d["gene"]])
-        y = 1 + rng.uniform(-0.18, 0.18, len(d))
-        ax.scatter(d[col][~is_flag], y[~is_flag], s=6, color=base_col, alpha=0.7, linewidths=0)
-        ax.scatter(d[col][is_flag], y[is_flag], s=12, color=flag_col, linewidths=0, zorder=3)
-        for (g, v, yy) in list(zip(d["gene"][is_flag], d[col][is_flag], y[is_flag]))[:3]:
-            ax.annotate(g, (v, yy), xytext=(0, 5), textcoords="offset points", fontsize=5,
-                        ha="center", color=flag_col)
+        n = len(d)
+        # scale marks to the number of genes so dense matrices stay readable
+        size, alpha = (8, 0.75) if n <= 50 else (4, 0.45) if n <= 300 else (2, 0.3)
+        y = 1 + rng.uniform(-0.18, 0.18, n)
+        ax.scatter(d[col][~is_flag], y[~is_flag], s=size, color=base_col, alpha=alpha, linewidths=0)
+        ax.scatter(d[col][is_flag], y[is_flag], s=size * 2, color=flag_col, alpha=0.9, linewidths=0, zorder=3)
+        if is_flag.any():
+            ax.text(1.0, 1.02, f"{int(is_flag.sum())} flagged", transform=ax.transAxes, ha="right", va="bottom",
+                    fontsize=5, color=flag_col)
+        if is_flag.any() and n <= 50:
+            # small matrices: label the two most extreme flagged genes (panel C names them for large matrices)
+            med, (lo, hi) = d[col].median(), (d[col].min(), d[col].max())
+            fl = d[is_flag].assign(ypos=y[is_flag], dist=(d[col][is_flag] - med).abs())
+            for k, r in enumerate(fl.sort_values("dist", ascending=False).head(2).itertuples()):
+                v = getattr(r, col)
+                ha = "right" if hi > lo and (v - lo) / (hi - lo) > 0.5 else "left"
+                ax.annotate(r.gene, (v, r.ypos), xytext=(0, 6 if k == 0 else -8), textcoords="offset points",
+                            fontsize=5, ha=ha, va="center", color=flag_col)
         ax.set_yticks([])
         ax.set_ylim(0.55, 1.5)
         ax.set_xlabel(label, labelpad=2)
         if arrows[direction]:
-            ax.set_title(arrows[direction], fontsize=5.5, color="0.4", pad=2)
+            ax.text(0.0, 1.02, arrows[direction], transform=ax.transAxes, ha="left", va="bottom",
+                    fontsize=5.5, color="0.4")
         for s in ("left", "right", "top"):
             ax.spines[s].set_visible(False)
         if i == 0:

@@ -1,0 +1,10 @@
+gene05
+gene01
+gene15
+gene06
+gene17
+gene03
+gene07
+gene16
+gene04
+gene18

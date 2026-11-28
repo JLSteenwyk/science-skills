@@ -1,0 +1,12 @@
+gene	metric	value	fence	reason
+gene02	rcv	0.1611	0.138012	unusually high (worse)
+gene07	treeness	0.1099	0.2522	unusually low (worse)
+gene17	treeness	0.2357	0.2522	unusually low (worse)
+gene07	dvmc	0.7469	0.365412	unusually high (worse)
+gene13	dvmc	1.054	0.365412	unusually high (worse)
+gene13	evolutionary_rate	1.6874	0.509925	unusually high
+gene13	mean_pairwise_identity	0.232727	0.328457	unusually low
+gene07	mean_bipartition_support	92.7778	94.0972	unusually low (worse)
+gene12	mean_bipartition_support	94	94.0972	unusually low (worse)
+gene14	mean_bipartition_support	88	94.0972	unusually low (worse)
+gene07	lb_score_sd	71.8425	9.87239	unusually high (worse)

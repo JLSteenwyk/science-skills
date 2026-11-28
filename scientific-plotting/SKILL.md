@@ -115,7 +115,7 @@ In R, `ggpubfigs::theme_grey()` masks `ggplot2::theme_grey()`. Use the namespace
 
 - Show the data. Prefer points, boxplots or violins with overlaid jittered points, or dot plots with intervals over bar charts of means. Use bar charts for counts and proportions, not for summarizing continuous distributions.
 - Always state what error bars represent (SD, SEM, or 95% CI), and give the sample sizes in the legend or on the plot.
-- Label every axis with the quantity and its units, such as "Growth rate (h⁻¹)". Use sentence case for labels, and italicize species and gene names (`expression(italic("S. cerevisiae"))` in R, `r"$\it{S.\ cerevisiae}$"` in Python).
+- Label every axis with the quantity and its units, such as "Growth rate (h⁻¹)". In R, write superscripts with plotmath (`expression("Growth rate (h"^-1*")")`), because the default `pdf()` device replaces Unicode superscripts with dots. In Python, use mathtext (`r"Growth rate (h$^{-1}$)"`). Use sentence case for labels, and italicize species and gene names (`expression(italic("S. cerevisiae"))` in R, `r"$\it{S.\ cerevisiae}$"` in Python).
 - Start bar-chart axes at zero. Use log scales when the data span orders of magnitude, and say so in the axis label.
 - Remove chart junk. That means no 3D effects, no unnecessary legends (use direct labels when possible), and no titles inside the plot when the figure legend will carry the title.
 - For multi-panel figures, use `patchwork` or `cowplot` in R, or `plt.subplots` or `subplot_mosaic` in Python. Label panels with bold uppercase letters (A, B, C) and keep shared axes aligned.

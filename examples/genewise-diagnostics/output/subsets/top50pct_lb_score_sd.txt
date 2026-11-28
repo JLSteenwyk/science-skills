@@ -1,0 +1,10 @@
+gene02
+gene03
+gene01
+gene13
+gene20
+gene04
+gene18
+gene09
+gene19
+gene10

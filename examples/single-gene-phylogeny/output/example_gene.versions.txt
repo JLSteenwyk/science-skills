@@ -1,0 +1,8 @@
+MAFFT:   v7.525 (2024/Mar/13)
+ClipKIT: clipkit 2.11.4
+IQ-TREE: IQ-TREE version 3.0.1 for Linux x86 64-bit built May  5 2025
+Input:   input/example_gene.fa (12 sequences)
+ClipKIT mode: Trimming mode: smart-gap
+Untrimmed alignment length: 509
+Trimmed alignment length:   436
+Best-fit model (BIC):       Q.PFAM+G4

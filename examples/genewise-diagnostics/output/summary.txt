@@ -1,0 +1,24 @@
+PhyKIT version: 2.9.3
+Genes analyzed: 20
+Genes flagged as outliers in >=1 metric: 6
+Genes flagged in >=3 metrics: 2
+Putatively spurious sequences: 1 in 1 genes
+Commands that failed: 0 (see errors.txt)
+Citations: citations.txt and references.bib; draft methods text: methods_draft.txt
+Subsets written: 10 (top 50% per metric)
+Metrics omitted from figure (no variation): normalized_rf
+
+Median per metric:
+  Alignment length (sites): 600
+  Parsimony-informative sites: 251
+  Variable sites (%): 67.12
+  RCV: 0.0687
+  Treeness: 0.3071
+  Treeness/RCV: 4.431
+  Saturation (slope): 0.6198
+  DVMC: 0.1201
+  Evolutionary rate: 0.1882
+  Mean pairwise identity: 0.6927
+  Mean bipartition support: 99.56
+  LB score SD: 5.696
+  nRF to species tree: 0
