@@ -55,8 +55,9 @@ CATEGORIES = {  # column -> label used in tables and the figure
 }
 AOT_LENGTH = {"gap_rate", "occupancy"}
 # Not counted as evidence (still written to raw/outlier_taxa.tsv):
-#  rcvt            PhyKIT 2.9.3 alignment_outlier_taxa reports per-taxon RCVT on a different scale
-#                  from `phykit rcvt` (values round to 0)
+#  rcvt            count based, so it rises with sequence length as well as composition and
+#                  double counts the length line; composition_distance covers composition.
+#                  (PhyKIT 2.9.3 also reports it on the wrong scale, rounding to 0.)
 #  entropy_burden  high when a partial sequence covers mostly variable sites; it tracks coverage,
 #                  not orthology, and double counts the length line on real data
 AOT_IGNORED = {"rcvt", "entropy_burden"}
@@ -372,15 +373,26 @@ def bh(p):
 
 def diameter_impact(phykit, trees: dict, per_species: bool, alpha: float, tmpdir: Path):
     """Run diameter-impact across all trees and return rows with BH-adjusted q-values."""
+    # Link each tree under a numbered name next to the list, so PhyKIT never
+    # sees (or reports) the user's directory names and duplicate basenames
+    # cannot collide. Map back by file name, which works whether PhyKIT reports
+    # the list entry as written (newer) or the resolved path (2.9.3).
     lst = tmpdir / "trees.txt"
     order = sorted(trees)
-    lst.write_text("".join(f"{trees[g].resolve()}\n" for g in order))
-    back = {str(trees[g].resolve()): g for g in order}
+    back = {}
+    for i, g in enumerate(order):
+        link = tmpdir / f"tree_{i}.tre"
+        try:
+            os.symlink(trees[g].resolve(), link)
+        except OSError:
+            shutil.copyfile(trees[g], link)
+        back[link.name] = g
+    lst.write_text("".join(f"{name}\n" for name in back))
     argv = ["spurious_sequence", lst, "--method", "diameter-impact", "--tree-list", "--alpha", "0.999999"]
     if per_species:
         argv.append("--per-species")
     d = pk(phykit, *argv)
-    rows = [{"gene": back.get(r["tree"], Path(r["tree"]).name), "sequence": r["taxon"],
+    rows = [{"gene": back.get(Path(r["tree"]).name, Path(r["tree"]).name), "sequence": r["taxon"],
              "signature": r["signature"], "p_value": r["p_value"], "removal_rank": r["removal_rank"],
              "terminal_branch_length": r["terminal_branch_length"],
              "diameter_before": r["diameter_before"], "diameter_after": r["diameter_after"]}
@@ -749,7 +761,10 @@ def main():
             continue
         if name == "branches" and not trees:
             continue
-        pd.DataFrame(tables[name], columns=columns).sort_values(["gene"]).to_csv(
+        # Sort on the leading columns (gene, sequence, feature/...) so that row
+        # order does not depend on which worker thread finished first.
+        pd.DataFrame(tables[name], columns=columns).sort_values(
+            list(columns[:3]), kind="stable").to_csv(
             raw / f"{name}.tsv", sep="\t", index=False, float_format="%.6g")
     if len(di):
         di.sort_values("p_value").to_csv(raw / "diameter_impact.tsv", sep="\t", index=False, float_format="%.6g")
