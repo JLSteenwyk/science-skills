@@ -1,0 +1,6 @@
+gene	sequence	taxon	n_lines	reason	details
+gene07	Species_I	Species_I	1		divergent: long_branch_proxy=0.2113 (threshold 0.2016)
+gene11	Species_B	Species_B	1		divergent: composition_distance=0.0737 (threshold 0.0687)
+gene12	Species_F	Species_F	1		length: 0.30x median length (short); length: gap_rate=0.7 (threshold 0); length: occupancy=0.3 (threshold 1)
+gene19	Species_K	Species_K	1		divergent: composition_distance=0.0455 (threshold 0.0357); divergent: long_branch_proxy=0.2545 (threshold 0.2148)
+gene24	Species_L	Species_L	1		divergent: composition_distance=0.0372 (threshold 0.0327)

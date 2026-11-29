@@ -1,0 +1,6 @@
+gene	sequence	taxon	n_lines	reason	details
+gene04	Species_B	Species_B	1	paralogy	paralogy: breaks expected clade [Species_A Species_B Species_C Species_D]
+gene09	Species_D	Species_D	2	>=2 lines	long_branch: terminal branch 4.902 >= 20x median (0.1477); long_branch: diameter impact q=0.0321 (log reduction 2.1); divergent: composition_distance=0.063 (threshold 0.0622); divergent: long_branch_proxy=0.7623 (threshold 0.3892)
+gene16	Species_D	Species_D	2	>=2 lines	long_branch: terminal branch 4.417 >= 20x median (0.1618); divergent: long_branch_proxy=0.7574 (threshold 0.4326)
+gene22	Species_D	Species_D	2	>=2 lines	long_branch: terminal branch 3.676 >= 20x median (0.1087); divergent: long_branch_proxy=0.7772 (threshold 0.3928)
+gene27	Species_H	Species_H	1	paralogy	paralogy: taxon Species_H occurs 2 times

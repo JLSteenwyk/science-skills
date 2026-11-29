@@ -1,0 +1,2 @@
+gene	clade	conflicting_splits	max_conflict_support	culprits
+gene04	Species_A Species_B Species_C Species_D	1	100	Species_B

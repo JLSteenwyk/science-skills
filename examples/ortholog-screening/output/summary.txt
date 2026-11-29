@@ -1,0 +1,12 @@
+PhyKIT version: 2.9.3
+Genes screened: 30 (29 with gene trees)
+Diameter-impact calibration: across all genes
+Sequences screened: 360
+Sequences with >=1 line of evidence: 10
+Removal list (>= 2 lines, or paralogy): 5 sequences in 5 genes
+Flags per line of evidence: Long branch 3, Divergent sequence 7, Length/occupancy 1, Local non-homology 0, Paralogy 2
+Genes with gene-level notes (multi-copy taxa, unexplained clade conflicts): 1 (see gene_notes.txt)
+Commands that failed or were skipped: 2 (see errors.txt)
+Most frequently flagged taxa: Species_D (3/30 genes), Species_B (2/30 genes), Species_H (1/30 genes), Species_F (1/30 genes), Species_I (1/30 genes)
+Cleaned alignments: cleaned_alignments/
+Citations: citations.txt and references.bib; draft methods text: methods_draft.txt

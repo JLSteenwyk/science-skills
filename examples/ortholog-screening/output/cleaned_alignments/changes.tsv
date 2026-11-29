@@ -1,0 +1,8 @@
+gene	action	sequence
+gene04	removed	Species_B
+gene09	removed	Species_D
+gene16	removed	Species_D
+gene19	masked_regions	from alignment_outlier_regions
+gene22	removed	Species_D
+gene22	masked_regions	from alignment_outlier_regions
+gene27	removed	Species_H

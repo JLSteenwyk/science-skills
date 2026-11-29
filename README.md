@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-4-0072B2?style=flat-square"></a>
+  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-5-0072B2?style=flat-square"></a>
   <a href="https://docs.claude.com/en/docs/claude-code/skills"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills-D55E00?style=flat-square"></a>
   <a href="#citing"><img alt="Citations included" src="https://img.shields.io/badge/citations-DOI%20verified-009E73?style=flat-square"></a>
   <a href="https://github.com/JLSteenwyk/ggpubfigs"><img alt="Colorblind friendly" src="https://img.shields.io/badge/figures-colorblind%20friendly-CC79A7?style=flat-square"></a>
@@ -23,9 +23,10 @@
 | ✍️ | [**scientific-writing**](scientific-writing/SKILL.md) | Drafts and edits manuscripts in a precise, measured academic voice. It strips out AI writing tells, avoids first person, follows a clear paragraph and section structure, and ends with a 50-point self-audit. | [before / after](examples/scientific-writing/) |
 | 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. | [tree + methods](examples/single-gene-phylogeny/) |
 | 🧬 | [**genewise-diagnostics**](genewise-diagnostics/SKILL.md) | Profiles every gene in a phylogenomic data matrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT). It covers information content, compositional bias, saturation, clock-likeness, long branches, spurious sequences, and distance from the species tree. It flags outlier genes, writes top-fraction subsets for sensitivity analyses, draws a three-panel summary figure, and reports every citation needed. | [figure + tables](examples/genewise-diagnostics/) |
+| 🔍 | [**ortholog-screening**](ortholog-screening/SKILL.md) | Screens single-copy ortholog alignments and gene trees for hidden paralogs, contaminants, fragments, and non-homologous segments with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) (long-branch, TreeShrink-like diameter-impact, outlier-taxon, and TAPER-style outlier-region tests), plus duplicate-taxon, length, and expected-clade checks. Sequences supported by several lines of evidence go on a removal list. It also writes per-taxon totals, optional cleaned alignments, a three-panel figure, and every citation. | [figure + removal list](examples/ortholog-screening/) |
 | 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
 
-The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `genewise-diagnostics`. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
+The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
 ## Gallery
 
@@ -35,6 +36,12 @@ Every example below was produced by the skills themselves from simulated data wi
 
 <p align="center">
   <img src="examples/genewise-diagnostics/output/genewise_diagnostics.png" alt="Gene-wise diagnostics: metric distributions, metric correlations, and the most-flagged genes" width="88%">
+</p>
+
+**ortholog-screening.** Thirty simulated genes with planted problems: a contaminant in three genes, a hidden paralog, a duplicated taxon, a fragment, and a non-homologous segment. The removal list holds exactly the contaminant, paralog, and duplicate sequences. The fragment is left for review, and the segment is masked. [Full example →](examples/ortholog-screening/)
+
+<p align="center">
+  <img src="examples/ortholog-screening/output/ortholog_screening.png" alt="Ortholog screening: flagged sequences by gene and taxon, flags per taxon, and terminal branch length ratios" width="88%">
 </p>
 
 **scientific-plotting.** The same figure from the R template (ggplot2 + ggpubfigs) and the Python template (matplotlib + pypubfigs), both using the colorblind-friendly `ito_seven` palette. [Full example →](examples/scientific-plotting/)
@@ -52,7 +59,7 @@ Every example below was produced by the skills themselves from simulated data wi
 ### Check your installation
 
 ```bash
-examples/make_examples.sh    # regenerates every example; takes ~4 minutes on 8 threads
+examples/make_examples.sh    # regenerates every example; takes ~7 minutes on 8 threads
 ```
 
 If the script finishes, every skill works on your machine. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
@@ -62,7 +69,7 @@ If the script finishes, every skill works on your machine. Set `PHYKIT=/path/to/
 ```bash
 git clone https://github.com/JLSteenwyk/science-skills.git
 mkdir -p ~/.claude/skills
-cp -r science-skills/{scientific-writing,single-gene-phylogeny,genewise-diagnostics,scientific-plotting} ~/.claude/skills/
+cp -r science-skills/{scientific-writing,single-gene-phylogeny,ortholog-screening,genewise-diagnostics,scientific-plotting} ~/.claude/skills/
 ```
 
 Or install one skill into a single project.
@@ -76,6 +83,7 @@ Claude loads a skill automatically when a request matches it. You can also call 
 
 ```text
 > /single-gene-phylogeny build a tree from data/hsp90.fa
+> /ortholog-screening check the orthologs in alignments/ with trees in gene_trees/ and clades in clades.txt
 > /genewise-diagnostics profile the genes in alignments/ using the trees in gene_trees/
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
 > /scientific-writing tighten the discussion section in draft.md
@@ -92,6 +100,11 @@ science-skills/
 │   ├── references.bib              # BibTeX for MAFFT, ClipKIT, IQ-TREE, ModelFinder, UFBoot2
 │   └── scripts/
 │       └── single_gene_phylogeny.sh  # end-to-end pipeline with input checks + version log
+├── ortholog-screening/
+│   ├── SKILL.md                    # lines of evidence, decision rules, outputs, figure, citations
+│   ├── references.bib              # BibTeX for PhyKIT, TreeShrink, TAPER, Siu-Ting et al., BH, ggpubfigs
+│   └── scripts/
+│       └── ortholog_screening.py     # PhyKIT tests + duplicate/length/clade checks, removal list, figure
 ├── genewise-diagnostics/
 │   ├── SKILL.md                    # metrics, outputs, figure, interpretation, citations
 │   ├── references.bib              # BibTeX for PhyKIT, ggpubfigs, and each metric's source
@@ -107,6 +120,7 @@ science-skills/
     ├── make_examples.sh            # regenerates all examples; doubles as an install check
     ├── scientific-writing/         # before/after paragraph with an explanation of each edit
     ├── single-gene-phylogeny/      # input FASTA, alignment, trees, IQ-TREE report
+    ├── ortholog-screening/         # 30 simulated genes with planted paralogs, contaminants, fragments
     ├── genewise-diagnostics/       # 20 simulated genes, metrics, flags, subsets, figure
     └── scientific-plotting/        # R and Python template figures (PNG + PDF)
 ```
@@ -119,14 +133,15 @@ Each skill only needs the tools for its own task.
 |---|---|
 | scientific-writing | None |
 | single-gene-phylogeny | [MAFFT](https://mafft.cbrc.jp/alignment/software/) ≥ 7, [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) ≥ 2, [IQ-TREE](https://iqtree.github.io/) 2 or 3 (v1 is supported) |
+| ortholog-screening | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, `biopython`, and `pypubfigs` |
 | genewise-diagnostics | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, and `pypubfigs` |
 | scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `seaborn`, and `pypubfigs` |
 
 ```bash
 # phylogenetics
 conda install -c bioconda mafft clipkit iqtree
-# gene-wise diagnostics
-pip install -U "phykit>=2.9.3" pypubfigs pandas matplotlib
+# ortholog screening and gene-wise diagnostics
+pip install -U "phykit>=2.9.3" pypubfigs pandas matplotlib biopython
 # plotting (Python)
 pip install pypubfigs matplotlib seaborn
 ```

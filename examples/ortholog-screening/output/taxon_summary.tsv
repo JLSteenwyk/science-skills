@@ -1,0 +1,13 @@
+taxon	long_branch	divergent	length	local	paralogy	genes_present	genes_flagged	genes_on_removal_list	fraction_flagged
+Species_D	3	3	0	0	0	30	3	3	0.1
+Species_B	0	1	0	0	1	30	2	1	0.0667
+Species_H	0	0	0	0	1	30	1	1	0.0333
+Species_F	0	0	1	0	0	30	1	0	0.0333
+Species_I	0	1	0	0	0	30	1	0	0.0333
+Species_K	0	1	0	0	0	30	1	0	0.0333
+Species_L	0	1	0	0	0	30	1	0	0.0333
+Species_A	0	0	0	0	0	30	0	0	0.0
+Species_C	0	0	0	0	0	30	0	0	0.0
+Species_E	0	0	0	0	0	30	0	0	0.0
+Species_G	0	0	0	0	0	30	0	0	0.0
+Species_J	0	0	0	0	0	30	0	0	0.0

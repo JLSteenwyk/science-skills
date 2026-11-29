@@ -1,0 +1,10 @@
+Citations for this analysis (cite all that apply):
+
+- Steenwyk JL, Buida TJ, Labella AL, Li Y, Shen X-X, Rokas A. 2021. PhyKIT: a broadly applicable UNIX shell toolkit for processing and analyzing phylogenomic data. Bioinformatics 37(16):2325-2331. https://doi.org/10.1093/bioinformatics/btab096
+- Shen X-X, Opulente DA, Kominek J, Zhou X, Steenwyk JL, et al. 2018. Tempo and mode of genome evolution in the budding yeast subphylum. Cell 175(6):1533-1545. https://doi.org/10.1016/j.cell.2018.10.023
+- Mai U, Mirarab S. 2018. TreeShrink: fast and accurate detection of outlier long branches in collections of phylogenetic trees. BMC Genomics 19(S5). https://doi.org/10.1186/s12864-018-4620-2
+- Benjamini Y, Hochberg Y. 1995. Controlling the false discovery rate: a practical and powerful approach to multiple testing. Journal of the Royal Statistical Society Series B 57(1):289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+- Zhang C, Zhao Y, Braun EL, Mirarab S. 2021. TAPER: pinpointing errors in multiple sequence alignments despite varying rates of evolution. Methods in Ecology and Evolution 12(11):2145-2158. https://doi.org/10.1111/2041-210X.13696
+- Siu-Ting K, Torres-Sanchez M, San Mauro D, Wilcockson D, Wilkinson M, Pisani D, O'Connell MJ, Creevey CJ. 2019. Inadvertent paralog inclusion drives artifactual topologies and timetree estimates in phylogenomics. Molecular Biology and Evolution 36(6):1344-1356. https://doi.org/10.1093/molbev/msz067
+- Steenwyk JL, Rokas A. 2021. ggpubfigs: colorblind-friendly color palettes and ggplot2 graphic system extensions for publication-quality scientific figures. Microbiology Resource Announcements 10(44):e00871-21. https://doi.org/10.1128/MRA.00871-21
+- Hunter JD. 2007. Matplotlib: a 2D graphics environment. Computing in Science & Engineering 9(3):90-95. https://doi.org/10.1109/MCSE.2007.55

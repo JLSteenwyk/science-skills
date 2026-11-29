@@ -1,0 +1,2 @@
+gene12	alignment_outlier_taxa: ignored entropy_burden (flagged in most taxa)
+gene27	alignment_outlier_taxa/alignment_outlier_regions skipped: duplicate sequence IDs
