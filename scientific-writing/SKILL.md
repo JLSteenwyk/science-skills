@@ -130,6 +130,7 @@ After drafting or when revising user text:
 4. Replace vague claims with specific numbers, names, and citations.
 5. Ask what about the text still reads as machine-generated, and fix it.
 6. Read it aloud mentally. Sentence length should vary, and no sentence should exist only to sound good.
+7. Compare lengths. A revision should usually be no longer than the original. Adding specifics is not a license to add sentences, so cut setup and restatement to make room for them.
 
 Score the result from 1 to 10 on each dimension and revise until the total is at least 40 out of 50.
 - Directness. Every sentence earns its place.
