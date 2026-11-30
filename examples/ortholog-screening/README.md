@@ -49,7 +49,7 @@ Three more sequences (gene07 Species_I, gene11 Species_B, gene24 Species_L) are 
 Two tests behaved differently, as expected for a small data set.
 
 - **Diameter impact reached significance only for gene09.** With only 29 trees, the Benjamini-Hochberg correction is strict (q = 0.03, 0.13, and 0.16 for the three contaminants). The 20× rule caught all three.
-- **The zero-MAD fallback in PhyKIT 2.9.3 flagged 11 of 12 taxa in gene12 for `entropy_burden`.** The script ignored that feature for the gene and logged it in [`errors.txt`](output/errors.txt).
+- **The zero-MAD fallback in PhyKIT 2.9.3 (fixed in 2.10.1) flagged 11 of 12 taxa in gene12 for `entropy_burden`.** The script ignored that feature for the gene and logged it in [`errors.txt`](output/errors.txt).
 
 From [`summary.txt`](output/summary.txt):
 

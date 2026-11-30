@@ -133,7 +133,7 @@ Each skill only needs the tools for its own task.
 |---|---|
 | scientific-writing | None |
 | single-gene-phylogeny | [MAFFT](https://mafft.cbrc.jp/alignment/software/) ≥ 7, [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) ≥ 2, [IQ-TREE](https://iqtree.github.io/) 2 or 3 (v1 is supported) |
-| ortholog-screening | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, `biopython`, and `pypubfigs` |
+| ortholog-screening | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3, 2.10.1 recommended (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, `biopython`, and `pypubfigs` |
 | genewise-diagnostics | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, and `pypubfigs` |
 | scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `seaborn`, and `pypubfigs` |
 
@@ -141,7 +141,7 @@ Each skill only needs the tools for its own task.
 # phylogenetics
 conda install -c bioconda mafft clipkit iqtree
 # ortholog screening and gene-wise diagnostics
-pip install -U "phykit>=2.9.3" pypubfigs pandas matplotlib biopython
+pip install -U "phykit>=2.10.1" pypubfigs pandas matplotlib biopython
 # plotting (Python)
 pip install pypubfigs matplotlib seaborn
 ```

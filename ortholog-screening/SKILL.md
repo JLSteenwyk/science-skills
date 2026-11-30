@@ -25,14 +25,14 @@ Gene IDs come from file names exactly as in `genewise-diagnostics` (known extens
 ## Running it
 
 ```bash
-pip install -U "phykit>=2.9.3" pypubfigs pandas matplotlib biopython
-phykit --version        # must report 2.9.3 or newer
+pip install -U "phykit>=2.10.1" pypubfigs pandas matplotlib biopython
+phykit --version        # 2.10.1 recommended; 2.9.3 is the minimum
 python scripts/ortholog_screening.py \
     -a alignments/ -t gene_trees/ --tree-suffix .treefile \
     -c expected_clades.txt -o ortholog_screening -p 8
 ```
 
-PhyKIT 2.9.3 needs **Python 3.12 or newer**. On an older Python, `pip` silently installs PhyKIT 2.8.0, which lacks the commands used here, and the script stops with an error saying so. In that case, make a Python 3.12 environment and pass `--phykit /path/to/phykit`.
+PhyKIT 2.9.3 and newer need **Python 3.12 or newer**. On an older Python, `pip` silently installs PhyKIT 2.8.0, which lacks the commands used here, and the script stops with an error saying so. In that case, make a Python 3.12 environment and pass `--phykit /path/to/phykit`.
 
 A 869-gene, 94-taxon data matrix took 38 seconds on 24 threads.
 
@@ -49,12 +49,12 @@ A 869-gene, 94-taxon data matrix took 38 seconds on 24 threads.
 The script makes these choices deliberately:
 
 - **Diameter-impact calibration.** With 100 or more trees, the test is calibrated separately for each taxon, as in TreeShrink's default mode. This keeps lineages that are always fast evolving from being flagged in every gene. With fewer trees, it is calibrated across all genes. Override with `--di-mode`.
-- **Clade conflicts are support-aware.** In PhyKIT 2.9.3, `hidden_paralogy_check` ignores support, so a weakly supported misplacement counts the same as a strong one. Here, only branches with support at or above `--min-support` (default 95, for UFBoot) count. The script then names the one or two taxa whose removal resolves the conflict. A conflict that no single taxon explains is written to `gene_notes.txt` instead of being blamed on a sequence.
+- **Clade conflicts are support-aware.** Before PhyKIT 2.10.1, `hidden_paralogy_check` ignored support, so a weakly supported misplacement counted the same as a strong one (2.10.1 adds `--min-support`). The script keeps its own split-based check, which also names the taxon responsible and works with older versions. Here, only branches with support at or above `--min-support` (default 95, for UFBoot) count. The script then names the one or two taxa whose removal resolves the conflict. A conflict that no single taxon explains is written to `gene_notes.txt` instead of being blamed on a sequence.
 - **Features not counted as evidence.** Three features from `alignment_outlier_taxa` stay in `raw/outlier_taxa.tsv` with `counted = False`:
   - **`entropy_burden`** tracks how much of a sequence falls in variable sites. On real data it mostly flags fragments, so it double counts the length line.
-  - **`rcvt`** is computed from symbol counts, so it rises with sequence length as well as with composition. Counting it would double count the length line, and `composition_distance` already covers composition. (PhyKIT 2.9.3 also reports it on the wrong scale, so its values round to 0.)
+  - **`rcvt`** is computed from symbol counts, so it rises with sequence length as well as with composition. Counting it would double count the length line, and `composition_distance` already covers composition. (PhyKIT 2.9.3 also reported it on the wrong scale; this is fixed in 2.10.1.)
   - **`composition_distance` for short sequences** is not counted, because composition estimated from few residues is noise.
-- **Majority flags are dropped.** A feature that flags more than half of a gene's taxa is ignored for that gene and noted in `errors.txt`. This happened with PhyKIT 2.9.3, whose fallback for a zero median absolute deviation flagged a tied majority; the guard stays in place as a safeguard.
+- **Majority flags are dropped.** A feature that flags more than half of a gene's taxa is ignored for that gene and noted in `errors.txt`. This happened with PhyKIT 2.9.3 (fixed in 2.10.1), whose fallback for a zero median absolute deviation flagged a tied majority; the guard stays in place as a safeguard.
 - **Paralogy counts on its own.** A single-copy ortholog should neither occur twice in one taxon nor contradict a well-supported expected clade, so paralogy alone is enough for the removal list. Use `--paralogy-not-decisive` to require two lines of evidence for paralogy as well. Mention to the user that a clade conflict can also come from incomplete lineage sorting or horizontal transfer when the expected clade is shallow.
 
 Every other threshold is an option: `--min-evidence`, `--factor`, `--alpha`, `--aot-z`, `--region-cutoff`, `--min-region`, `--min-region-frac`, `--short`, `--long`, `--min-support`, and `--max-culprits`.

@@ -57,7 +57,7 @@ AOT_LENGTH = {"gap_rate", "occupancy"}
 # Not counted as evidence (still written to raw/outlier_taxa.tsv):
 #  rcvt            count based, so it rises with sequence length as well as composition and
 #                  double counts the length line; composition_distance covers composition.
-#                  (PhyKIT 2.9.3 also reports it on the wrong scale, rounding to 0.)
+#                  (PhyKIT 2.9.3 also reported it on the wrong scale; fixed in 2.10.1.)
 #  entropy_burden  high when a partial sequence covers mostly variable sites; it tracks coverage,
 #                  not orthology, and double counts the length line on real data
 AOT_IGNORED = {"rcvt", "entropy_burden"}
