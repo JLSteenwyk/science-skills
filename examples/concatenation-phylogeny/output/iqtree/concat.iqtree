@@ -1,0 +1,316 @@
+IQ-TREE 3.0.1 built May  5 2025
+
+Partition file name: output/partitions.nex
+Input file name: output/supermatrix.fa
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 12 taxa with 43 partitions and 12500 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	AA	12	300	260	191	55	55	gene01
+   2	AA	12	250	218	142	45	45	gene02
+   3	AA	12	350	253	129	113	113	gene03
+   4	AA	12	1800	1295	891	488	488	gene04+gene10+gene11+gene13+gene20+gene28+gene48+gene49
+   5	AA	12	300	236	137	83	83	gene05
+   6	AA	12	350	292	192	74	74	gene06
+   7	AA	12	300	256	187	58	58	gene07
+   8	AA	12	300	264	164	53	53	gene08
+   9	AA	12	250	214	131	52	52	gene09
+  10	AA	12	200	128	72	88	88	gene12
+  11	AA	12	150	126	86	40	40	gene14
+  12	AA	12	150	138	94	25	25	gene15
+  13	AA	12	200	189	111	23	23	gene16
+  14	AA	12	300	201	110	110	110	gene17
+  15	AA	12	250	230	171	35	35	gene18
+  16	AA	12	250	207	153	63	63	gene19
+  17	AA	12	350	326	257	38	38	gene21
+  18	AA	12	250	215	135	52	52	gene22
+  19	AA	12	150	100	45	70	70	gene23
+  20	AA	12	250	168	95	96	96	gene24
+  21	AA	12	200	159	97	59	59	gene25
+  22	AA	12	250	179	97	89	89	gene26
+  23	AA	12	350	209	106	156	156	gene27
+  24	AA	12	350	223	124	144	144	gene29
+  25	AA	12	150	125	82	38	38	gene30
+  26	AA	12	300	274	193	41	41	gene31
+  27	AA	12	200	155	93	63	63	gene32
+  28	AA	12	250	207	146	62	62	gene33
+  29	AA	12	300	213	109	105	105	gene34
+  30	AA	12	300	274	203	42	42	gene35
+  31	AA	12	350	314	199	53	53	gene36
+  32	AA	12	150	136	79	27	27	gene37
+  33	AA	12	350	295	188	73	73	gene38
+  34	AA	12	300	257	169	59	59	gene39
+  35	AA	12	150	120	43	43	43	gene40
+  36	AA	12	300	205	89	113	113	gene41
+  37	AA	12	200	153	86	67	67	gene42
+  38	AA	12	200	132	78	87	87	gene43
+  39	AA	12	200	170	115	46	46	gene44
+  40	AA	12	150	146	93	17	17	gene45
+  41	AA	12	250	169	96	100	100	gene46
+  42	AA	12	300	281	209	35	35	gene47
+  43	AA	12	250	218	131	46	46	gene50
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: LG+G4:gene01,LG+G4:gene02,LG+G4:gene03,LG+G4:gene04+gene10+gene11+gene13+gene20+gene28+gene48+gene49,LG+G4:gene05,LG+I+G4:gene06,LG+G4:gene07,LG+G4:gene08,LG+G4:gene09,LG+G4:gene12,LG+G4:gene14,LG+G4:gene15,LG+G4:gene16,LG+G4:gene17,LG+G4:gene18,LG+G4:gene19,LG+G4:gene21,LG+G4:gene22,LG+G4:gene23,LG+G4:gene24,LG+I+G4:gene25,LG+I+G4:gene26,LG+G4:gene27,LG+G4:gene29,LG+G4:gene30,LG+G4:gene31,LG+G4:gene32,LG+G4:gene33,LG+G4:gene34,LG+G4:gene35,LG+G4:gene36,LG+G4:gene37,LG+G4:gene38,LG+G4:gene39,LG+G4:gene40,LG+G4:gene41,LG+G4:gene42,LG+G4:gene43,LG+G4:gene44,LG+G4:gene45,LG+G4:gene46,LG+G4:gene47,LG+G4:gene50
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  LG+G4             -5231.127   10466.255 - 2.72e-312   10466.295 - 5.74e-317   10473.663 -        0
+   2  LG+G4             -4107.926    8219.852 - 2.72e-312    8219.900 - 5.74e-317    8226.895 -        0
+   3  LG+G4             -4151.037    8306.074 - 2.72e-312    8306.108 - 5.74e-317    8313.790 -        0
+   4  LG+G4            -25251.136   50506.273 - 2.72e-312   50506.279 - 5.74e-317   50517.264 -        0
+   5  LG+G4             -4066.767    8137.534 - 2.72e-312    8137.575 - 5.74e-317    8144.942 -        0
+   6  LG+I+G4           -5516.185   11038.370 - 2.72e-312   11038.439 - 5.74e-317   11049.944 -        0
+   7  LG+G4             -4678.304    9360.609 - 2.72e-312    9360.649 - 5.74e-317    9368.016 -        0
+   8  LG+G4             -5163.402   10330.804 - 2.72e-312   10330.845 - 5.74e-317   10338.212 -        0
+   9  LG+G4             -4075.253    8154.506 - 2.72e-312    8154.555 - 5.74e-317    8161.549 -        0
+  10  LG+G4             -2013.078    4030.155 - 2.72e-312    4030.216 - 5.74e-317    4036.752 -        0
+  11  LG+G4             -2388.678    4781.356 - 2.72e-312    4781.438 - 5.74e-317    4787.377 -        0
+  12  LG+G4             -2702.905    5409.809 - 2.72e-312    5409.891 - 5.74e-317    5415.830 -        0
+  13  LG+G4             -3808.373    7620.745 - 2.72e-312    7620.806 - 5.74e-317    7627.342 -        0
+  14  LG+G4             -3206.675    6417.350 - 2.72e-312    6417.390 - 5.74e-317    6424.757 -        0
+  15  LG+G4             -4708.759    9421.519 - 2.72e-312    9421.567 - 5.74e-317    9428.562 -        0
+  16  LG+G4             -3849.390    7702.780 - 2.72e-312    7702.828 - 5.74e-317    7709.823 -        0
+  17  LG+G4             -7796.105   15596.209 - 2.72e-312   15596.244 - 5.74e-317   15603.925 -        0
+  18  LG+G4             -3862.381    7728.761 - 2.72e-312    7728.810 - 5.74e-317    7735.804 -        0
+  19  LG+G4             -1455.257    2914.514 - 2.72e-312    2914.595 - 5.74e-317    2920.535 -        0
+  20  LG+G4             -2670.712    5345.425 - 2.72e-312    5345.473 - 5.74e-317    5352.467 -        0
+  21  LG+I+G4           -3166.826    6339.651 - 2.72e-312    6339.774 - 5.74e-317    6349.546 -        0
+  22  LG+I+G4           -3084.923    6175.845 - 2.72e-312    6175.943 - 5.74e-317    6186.410 -        0
+  23  LG+G4             -3641.076    7286.151 - 2.72e-312    7286.186 - 5.74e-317    7293.867 -        0
+  24  LG+G4             -3852.749    7709.498 - 2.72e-312    7709.533 - 5.74e-317    7717.214 -        0
+  25  LG+G4             -2313.706    4631.411 - 2.72e-312    4631.493 - 5.74e-317    4637.432 -        0
+  26  LG+G4             -5982.780   11969.559 - 2.72e-312   11969.600 - 5.74e-317   11976.967 -        0
+  27  LG+G4             -2621.091    5246.183 - 2.72e-312    5246.244 - 5.74e-317    5252.780 -        0
+  28  LG+G4             -3942.640    7889.279 - 2.72e-312    7889.328 - 5.74e-317    7896.322 -        0
+  29  LG+G4             -3425.429    6854.858 - 2.72e-312    6854.898 - 5.74e-317    6862.265 -        0
+  30  LG+G4             -6039.098   12082.197 - 2.72e-312   12082.237 - 5.74e-317   12089.604 -        0
+  31  LG+G4             -6809.484   13622.968 - 2.72e-312   13623.002 - 5.74e-317   13630.684 -        0
+  32  LG+G4             -2329.096    4662.192 - 2.72e-312    4662.273 - 5.74e-317    4668.213 -        0
+  33  LG+G4             -5854.510   11713.021 - 2.72e-312   11713.055 - 5.74e-317   11720.737 -        0
+  34  LG+G4             -4834.617    9673.235 - 2.72e-312    9673.275 - 5.74e-317    9680.642 -        0
+  35  LG+G4             -1809.037    3622.074 - 2.72e-312    3622.156 - 5.74e-317    3628.096 -        0
+  36  LG+G4             -3090.738    6185.475 - 2.72e-312    6185.516 - 5.74e-317    6192.883 -        0
+  37  LG+G4             -2356.571    4717.141 - 2.72e-312    4717.202 - 5.74e-317    4723.738 -        0
+  38  LG+G4             -2250.542    4505.085 - 2.72e-312    4505.146 - 5.74e-317    4511.681 -        0
+  39  LG+G4             -3152.079    6308.159 - 2.72e-312    6308.220 - 5.74e-317    6314.755 -        0
+  40  LG+G4             -2929.619    5863.238 - 2.72e-312    5863.320 - 5.74e-317    5869.259 -        0
+  41  LG+G4             -2690.692    5385.385 - 2.72e-312    5385.433 - 5.74e-317    5392.428 -        0
+  42  LG+G4             -6165.378   12334.755 - 2.72e-312   12334.796 - 5.74e-317   12342.163 -        0
+  43  LG+G4             -4198.568    8401.136 - 2.72e-312    8401.185 - 5.74e-317    8408.179 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  LG+G4          1.2641  LG+G4{1.04054}
+   2  LG+G4          1.1057  LG+G4{1.08058}
+   3  LG+G4          0.5550  LG+G4{1.13268}
+   4  LG+G4          0.7860  LG+G4{1.04278}
+   5  LG+G4          0.6937  LG+G4{1.05971}
+   6  LG+I+G4        0.9997  LG+I{0.131768}+G4{2.29437}
+   7  LG+G4          1.0088  LG+G4{1.10832}
+   8  LG+G4          1.3265  LG+G4{0.928491}
+   9  LG+G4          1.1587  LG+G4{0.838233}
+  10  LG+G4          0.3891  LG+G4{0.970243}
+  11  LG+G4          1.0352  LG+G4{0.825488}
+  12  LG+G4          1.3367  LG+G4{1.04214}
+  13  LG+G4          1.7498  LG+G4{1.02556}
+  14  LG+G4          0.4682  LG+G4{1.14583}
+  15  LG+G4          1.5232  LG+G4{1.02944}
+  16  LG+G4          0.9345  LG+G4{0.986224}
+  17  LG+G4          2.4508  LG+G4{0.982252}
+  18  LG+G4          0.9405  LG+G4{1.20931}
+  19  LG+G4          0.4054  LG+G4{0.734791}
+  20  LG+G4          0.4762  LG+G4{0.905448}
+  21  LG+I+G4        1.0318  LG+I{0.216674}+G4{2.11259}
+  22  LG+I+G4        0.6130  LG+I{0.222582}+G4{2.55165}
+  23  LG+G4          0.4548  LG+G4{0.665836}
+  24  LG+G4          0.4811  LG+G4{0.780676}
+  25  LG+G4          0.9925  LG+G4{0.857196}
+  26  LG+G4          1.8234  LG+G4{0.996488}
+  27  LG+G4          0.7165  LG+G4{0.885527}
+  28  LG+G4          0.9821  LG+G4{0.962244}
+  29  LG+G4          0.5467  LG+G4{1.03228}
+  30  LG+G4          1.6507  LG+G4{1.2028}
+  31  LG+G4          1.8750  LG+G4{0.859861}
+  32  LG+G4          0.9484  LG+G4{1.43484}
+  33  LG+G4          1.1824  LG+G4{0.936731}
+  34  LG+G4          1.1108  LG+G4{0.973689}
+  35  LG+G4          0.5733  LG+G4{1.48231}
+  36  LG+G4          0.4328  LG+G4{1.1614}
+  37  LG+G4          0.5829  LG+G4{0.975602}
+  38  LG+G4          0.4998  LG+G4{0.664891}
+  39  LG+G4          0.9786  LG+G4{0.977518}
+  40  LG+G4          1.7835  LG+G4{1.06665}
+  41  LG+G4          0.4799  LG+G4{0.862831}
+  42  LG+G4          1.9557  LG+G4{0.959907}
+  43  LG+G4          1.1870  LG+G4{1.10002}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -187244.6951 (s.e. 1046.2441)
+Unconstrained log-likelihood (without tree): -67095.5517
+Number of free parameters (#branches + #model parameters): 109
+Akaike information criterion (AIC) score: 374707.3901
+Corrected Akaike information criterion (AICc) score: 374709.3255
+Bayesian information criterion (BIC) score: 375517.6399
+
+Mixture-based log-likelihood of the tree: -188260.1171
+Marginal Akaike information criterion (mAIC) score: 376738.2341
+
+Total tree length (sum of branch lengths): 3.5587
+Sum of internal branch lengths: 1.0165 (28.5647% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Species_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------Species_A
+|
++-----------------Species_B
+|
+|                 +----------------Species_C
+|        +--------| (100)
+|        |        +---------------Species_D
++--------| (100)
+         |                +---------------Species_E
+         |      +---------| (100)
+         |      |         +----------Species_F
+         |  +---| (100)
+         |  |   |      +----------------Species_G
+         |  |   +------| (100)
+         |  |          +---------------Species_H
+         +--| (100)
+            |                                 +----------Species_I
+            |                              +--| (61)
+            |                              |  +-----------Species_J
+            |                 +------------| (100)
+            |                 |            +------------Species_K
+            +-----------------| (100)
+                              +---------------------------Species_L
+
+Tree in newick format:
+
+(Species_A:0.2051361450,Species_B:0.2363489670,((Species_C:0.2269719960,Species_D:0.2113529774)100:0.1182957350,(((Species_E:0.2103507858,Species_F:0.1541402462)100:0.1371366661,(Species_G:0.2214656861,Species_H:0.2111520965)100:0.0936742842)100:0.0618252953,(((Species_I:0.1517677541,Species_J:0.1669798141)61:0.0333688535,Species_K:0.1759684556)100:0.1688276800,Species_L:0.3705251978)100:0.2409272060)100:0.0364073459)100:0.1260652480);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -187244.695056
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------Species_A
+|
++-----------------Species_B
+|
+|                 +----------------Species_C
+|        +--------| (100)
+|        |        +---------------Species_D
++--------| (100)
+         |                +---------------Species_E
+         |      +---------| (100)
+         |      |         +----------Species_F
+         |  +---| (100)
+         |  |   |      +----------------Species_G
+         |  |   +------| (100)
+         |  |          +---------------Species_H
+         +--| (100)
+            |                                 +----------Species_I
+            |                              +--| (61)
+            |                              |  +-----------Species_J
+            |                 +------------| (100)
+            |                 |            +------------Species_K
+            +-----------------| (100)
+                              +---------------------------Species_L
+
+
+Consensus tree in newick format: 
+
+(Species_A:0.2051417355,Species_B:0.2363567917,((Species_C:0.2269800698,Species_D:0.2113621079)100:0.1182977987,(((Species_E:0.2103606693,Species_F:0.1541489778)100:0.1371428339,(Species_G:0.2214770129,Species_H:0.2111651744)100:0.0936764452)100:0.0618270028,(((Species_I:0.1517793567,Species_J:0.1669953299)61:0.0333679889,Species_K:0.1759847934)100:0.1688340488,Species_L:0.3705548033)100:0.2409457621)100:0.0364076669)100:0.1260678242);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t output/iqtree/concat.treefile -p output/iqtree/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s output/supermatrix.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s output/supermatrix.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 02:14:17 2026
+Total CPU time used: 882.635632 seconds (0h:14m:42s)
+Total wall-clock time used: 228.9927482 seconds (0h:3m:48s)
+

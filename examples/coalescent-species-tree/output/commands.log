@@ -1,0 +1,2 @@
+$ wastral -t 4 --seed 12345 -u 2 -o output/aster/species_tree.raw.tre -x 100 -n 0 output/gene_trees.tre
+$ astral4 -t 4 --seed 12345 -C -c output/aster/species_tree.topology.tre -u 2 -o output/aster/species_tree.scored.tre output/gene_trees.tre

@@ -1,0 +1,13 @@
+Tree comparison: concatenation (../concatenation-phylogeny/output/concat.treefile) vs wASTRAL (../coalescent-species-tree/output/species_tree.tre)
+
+Taxa: 12 in concatenation, 12 in wASTRAL, 12 shared
+Internal branches: 9 in concatenation, 9 in wASTRAL (a fully resolved tree has 9); 9 shared
+Branches only in concatenation: 0 (0 conflicting, 0 unresolved in wASTRAL)
+Branches only in wASTRAL: 0 (0 conflicting, 0 unresolved in concatenation)
+Robinson-Foulds distance (PhyKIT): 0 (normalized 0.0)
+Support thresholds for a strong conflict: concatenation 95, wASTRAL 0.95
+Strongly supported conflicts: 0
+Taxa whose removal makes the topologies agree: none needed
+Rooting for the figure and clade names: outgroup Species_I, Species_J, Species_K, Species_L
+
+The two trees have the same topology on the shared taxa.

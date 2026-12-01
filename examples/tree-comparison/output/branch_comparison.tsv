@@ -1,0 +1,12 @@
+branch_in	status	strong_conflict	clade	n_taxa	support_wASTRAL	support_gene01	n_conflicting_branches	max_conflicting_support	conflicting_clade	moving_taxa
+gene01	conflict	True	Species_A Species_B Species_D	3	NA	100	1	1	Species_C Species_D	Species_C | Species_D
+gene01	conflict	True	Species_C Species_E Species_F Species_G Species_H	5	NA	100	2	1	Species_C Species_D	Species_C
+wASTRAL	conflict	True	Species_C Species_D	2	1	NA	2	100	Species_C Species_E Species_F Species_G Species_H	Species_C | Species_D
+wASTRAL	conflict	False	Species_A Species_B Species_C Species_D	4	0.6671	NA	1	100	Species_C Species_E Species_F Species_G Species_H	Species_C
+both	shared	False	Species_A Species_B	2	1	99	0	NA		
+both	shared	False	Species_E Species_F	2	1	100	0	NA		
+both	shared	False	Species_G Species_H	2	1	100	0	NA		
+both	shared	False	Species_I Species_J	2	0.8327	56	0	NA		
+both	shared	False	Species_I Species_J Species_K	3	1	100	0	NA		
+both	shared	False	Species_E Species_F Species_G Species_H	4	0.999	97	0	NA		
+both	shared	False	Species_A Species_B Species_C Species_D Species_E Species_F Species_G Species_H	8	1	87	0	NA		

@@ -1,0 +1,17 @@
+Tree comparison: wASTRAL (../coalescent-species-tree/output/species_tree.tre) vs gene01 (../phylogenomic-data/gene_trees/gene01.treefile)
+
+Taxa: 12 in wASTRAL, 12 in gene01, 12 shared
+Internal branches: 9 in wASTRAL, 9 in gene01 (a fully resolved tree has 9); 7 shared
+Branches only in wASTRAL: 2 (2 conflicting, 0 unresolved in gene01)
+Branches only in gene01: 2 (2 conflicting, 0 unresolved in wASTRAL)
+Robinson-Foulds distance (PhyKIT): 4 (normalized 0.2222)
+Support thresholds for a strong conflict: wASTRAL 0.95, gene01 95
+Strongly supported conflicts: 3
+Taxa whose removal makes the topologies agree: {Species_C}
+Rooting for the figure and clade names: outgroup Species_I, Species_J, Species_K, Species_L
+
+Differences (clade: support here / best conflicting support in the other tree; moving taxa):
+  STRONG [gene01] (Species_A, Species_B, Species_D) support 100, conflicts with Species_C Species_D (support 1); moving: Species_C | Species_D
+  STRONG [gene01] (Species_C, Species_E, Species_F, Species_G +1) support 100, conflicts with Species_C Species_D (support 1); moving: Species_C
+  STRONG [wASTRAL] (Species_C, Species_D) support 1, conflicts with Species_C Species_E Species_F Species_G Species_H (support 100); moving: Species_C | Species_D
+  [wASTRAL] (Species_A, Species_B, Species_C, Species_D) support 0.6671, conflicts with Species_C Species_E Species_F Species_G Species_H (support 100); moving: Species_C

@@ -1,0 +1,90 @@
+#nexus
+begin sets;
+  charset gene01 = AA,, 1-300;
+  charset gene02 = AA,, 301-550;
+  charset gene03 = AA,, 551-900;
+  charset gene04_gene10_gene11_gene13_gene20_gene28_gene48_gene49 = AA,, 901-1100  2601-2900  2901-3150  3351-3550  4851-5000  6801-7050  11801-12000  12001-12250;
+  charset gene05 = AA,, 1101-1400;
+  charset gene06 = AA,, 1401-1750;
+  charset gene07 = AA,, 1751-2050;
+  charset gene08 = AA,, 2051-2350;
+  charset gene09 = AA,, 2351-2600;
+  charset gene12 = AA,, 3151-3350;
+  charset gene14 = AA,, 3551-3700;
+  charset gene15 = AA,, 3701-3850;
+  charset gene16 = AA,, 3851-4050;
+  charset gene17 = AA,, 4051-4350;
+  charset gene18 = AA,, 4351-4600;
+  charset gene19 = AA,, 4601-4850;
+  charset gene21 = AA,, 5001-5350;
+  charset gene22 = AA,, 5351-5600;
+  charset gene23 = AA,, 5601-5750;
+  charset gene24 = AA,, 5751-6000;
+  charset gene25 = AA,, 6001-6200;
+  charset gene26 = AA,, 6201-6450;
+  charset gene27 = AA,, 6451-6800;
+  charset gene29 = AA,, 7051-7400;
+  charset gene30 = AA,, 7401-7550;
+  charset gene31 = AA,, 7551-7850;
+  charset gene32 = AA,, 7851-8050;
+  charset gene33 = AA,, 8051-8300;
+  charset gene34 = AA,, 8301-8600;
+  charset gene35 = AA,, 8601-8900;
+  charset gene36 = AA,, 8901-9250;
+  charset gene37 = AA,, 9251-9400;
+  charset gene38 = AA,, 9401-9750;
+  charset gene39 = AA,, 9751-10050;
+  charset gene40 = AA,, 10051-10200;
+  charset gene41 = AA,, 10201-10500;
+  charset gene42 = AA,, 10501-10700;
+  charset gene43 = AA,, 10701-10900;
+  charset gene44 = AA,, 10901-11100;
+  charset gene45 = AA,, 11101-11250;
+  charset gene46 = AA,, 11251-11500;
+  charset gene47 = AA,, 11501-11800;
+  charset gene50 = AA,, 12251-12500;
+  charpartition mymodels =
+    LG+G4{1.03993}: gene01{4.5},
+    LG+G4{1.08046}: gene02{3.93762},
+    LG+G4{1.13249}: gene03{1.97485},
+    LG+G4{1.0425}: gene04_gene10_gene11_gene13_gene20_gene28_gene48_gene49{2.79692},
+    LG+G4{1.05885}: gene05{2.46834},
+    LG+I{0.130586}+G4{2.2777}: gene06{3.56048},
+    LG+G4{1.1085}: gene07{3.59066},
+    LG+G4{0.927812}: gene08{4.71893},
+    LG+G4{0.838206}: gene09{4.12473},
+    LG+G4{0.969718}: gene12{1.3837},
+    LG+G4{0.824693}: gene14{3.68573},
+    LG+G4{1.04187}: gene15{4.7582},
+    LG+G4{1.02476}: gene16{6.22718},
+    LG+G4{1.1451}: gene17{1.6658},
+    LG+G4{1.02909}: gene18{5.425},
+    LG+G4{0.985922}: gene19{3.32524},
+    LG+G4{0.981913}: gene21{8.71836},
+    LG+G4{1.20949}: gene22{3.34591},
+    LG+G4{0.734499}: gene23{1.4425},
+    LG+G4{0.905541}: gene24{1.69383},
+    LG+I{0.213747}+G4{2.07542}: gene25{3.67495},
+    LG+I{0.224682}+G4{2.58954}: gene26{2.18261},
+    LG+G4{0.665861}: gene27{1.61799},
+    LG+G4{0.780857}: gene29{1.7117},
+    LG+G4{0.856528}: gene30{3.53166},
+    LG+G4{0.995547}: gene31{6.49397},
+    LG+G4{0.884799}: gene32{2.54942},
+    LG+G4{0.961449}: gene33{3.4955},
+    LG+G4{1.03223}: gene34{1.94595},
+    LG+G4{1.20288}: gene35{5.8727},
+    LG+G4{0.859709}: gene36{6.67161},
+    LG+G4{1.43486}: gene37{3.37506},
+    LG+G4{0.936128}: gene38{4.20895},
+    LG+G4{0.973367}: gene39{3.95515},
+    LG+G4{1.48206}: gene40{2.03955},
+    LG+G4{1.1613}: gene41{1.53986},
+    LG+G4{0.975387}: gene42{2.07315},
+    LG+G4{0.66465}: gene43{1.77764},
+    LG+G4{0.977421}: gene44{3.48243},
+    LG+G4{1.06569}: gene45{6.34857},
+    LG+G4{0.862876}: gene46{1.70821},
+    LG+G4{0.959141}: gene47{6.96264},
+    LG+G4{1.09903}: gene50{4.22407};
+end;

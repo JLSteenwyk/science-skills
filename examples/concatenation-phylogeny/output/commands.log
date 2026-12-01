@@ -1,0 +1,4 @@
+$ phykit create_concatenation_matrix -a alignments.txt -p supermatrix
+$ iqtree3 -s output/supermatrix.fa -p output/partitions.nex -m MFP+MERGE -B 1000 -T 4 --prefix output/iqtree/concat -seed 12345 --rcluster 10 -mset LG,WAG
+$ iqtree3 -t output/iqtree/concat.treefile --gcf output/gene_trees.tre --prefix output/iqtree/gcf -T 1
+$ iqtree3 -te output/iqtree/concat.treefile -s output/supermatrix.fa -p output/iqtree/concat.best_scheme.nex --scfl 100 --prefix output/iqtree/scfl -T 4 -seed 12345

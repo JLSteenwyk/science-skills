@@ -1,0 +1,15 @@
+Weighted ASTRAL species tree from 50 gene trees (12 taxa); ASTER v1.25.3.8
+Weighting: hybrid weighting, support on a 0-100 scale
+Rooted on Species_I, Species_J, Species_K, Species_L
+Internal branches: 9; localPP >= 0.95: 7; polytomy not rejected (p > 0.05): 2
+Gene tree vs species tree normalized RF: median 0.44, range 0.11-0.89
+
+  branch   4 (Species_A, Species_B, Species_C, Species_D): localPP 0.67, quartets 0.40/0.25/0.35, CU 0.10  <- polytomy not rejected (p = 0.394); localPP < 0.95
+  branch   3 (Species_I, Species_J): localPP 0.83, quartets 0.42/0.28/0.30, CU 0.16  <- polytomy not rejected (p = 0.423); localPP < 0.95
+  branch   7 (Species_E, Species_F, Species_G, Species_H): localPP 1.00, quartets 0.54/0.18/0.28, CU 0.46
+  branch   8 (Species_G, Species_H): localPP 1.00, quartets 0.67/0.16/0.17, CU 0.84
+  branch   5 (Species_C, Species_D): localPP 1.00, quartets 0.67/0.12/0.21, CU 0.81
+  branch   9 (Species_E, Species_F): localPP 1.00, quartets 0.71/0.21/0.07, CU 0.78
+  branch   6 (Species_A, Species_B): localPP 1.00, quartets 0.74/0.06/0.20, CU 1.01
+  branch   2 (Species_I, Species_J, Species_K): localPP 1.00, quartets 0.83/0.11/0.06, CU 1.39
+  branch   1 (Species_A, Species_B, Species_C, Species_D +4): localPP 1.00, quartets 0.84/0.06/0.10, CU 1.76

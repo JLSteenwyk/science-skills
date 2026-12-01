@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-5-0072B2?style=flat-square"></a>
+  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/skills-8-0072B2?style=flat-square"></a>
   <a href="https://docs.claude.com/en/docs/claude-code/skills"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills-D55E00?style=flat-square"></a>
   <a href="#citing"><img alt="Citations included" src="https://img.shields.io/badge/citations-DOI%20verified-009E73?style=flat-square"></a>
   <a href="https://github.com/JLSteenwyk/ggpubfigs"><img alt="Colorblind friendly" src="https://img.shields.io/badge/figures-colorblind%20friendly-CC79A7?style=flat-square"></a>
@@ -24,9 +24,12 @@
 | 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. | [tree + methods](examples/single-gene-phylogeny/) |
 | 🧬 | [**genewise-diagnostics**](genewise-diagnostics/SKILL.md) | Profiles every gene in a phylogenomic data matrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT). It covers information content, compositional bias, saturation, clock-likeness, long branches, spurious sequences, and distance from the species tree. It flags outlier genes, writes top-fraction subsets for sensitivity analyses, draws a three-panel summary figure, and reports every citation needed. | [figure + tables](examples/genewise-diagnostics/) |
 | 🔍 | [**ortholog-screening**](ortholog-screening/SKILL.md) | Screens single-copy ortholog alignments and gene trees for hidden paralogs, contaminants, fragments, and non-homologous segments with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) (long-branch, TreeShrink-like diameter-impact, outlier-taxon, and TAPER-style outlier-region tests), plus duplicate-taxon, length, and expected-clade checks. Sequences supported by several lines of evidence go on a removal list. It also writes per-taxon totals, optional cleaned alignments, a three-panel figure, and every citation. | [figure + removal list](examples/ortholog-screening/) |
+| 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (merged partition models, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
+| 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
+| ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
 | 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
 
-The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
+The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
 ## Gallery
 
@@ -44,6 +47,24 @@ Every example below was produced by the skills themselves from simulated data wi
   <img src="examples/ortholog-screening/output/ortholog_screening.png" alt="Ortholog screening: flagged sequences by gene and taxon, flags per taxon, and terminal branch length ratios" width="88%">
 </p>
 
+**concatenation-phylogeny.** Fifty genes simulated under the multispecies coalescent, with three short internal branches. The partitioned tree matches the true tree with UFBoot 100 almost everywhere, but only 18% of gene trees contain the short-branched Species_A–D clade (gCF, panels A and C), so the skill flags it. [Full example →](examples/concatenation-phylogeny/)
+
+<p align="center">
+  <img src="examples/concatenation-phylogeny/output/concatenation_phylogeny.png" alt="Concatenation phylogeny: tree with UFBoot/gCF/sCF, gCF vs sCF, and gene-tree discordance per branch" width="88%">
+</p>
+
+**coalescent-species-tree.** The same 50 gene trees summarized with weighted ASTRAL. The species tree is also correct, and for the two shortest branches the polytomy test cannot reject equal quartet frequencies (dashed orange in panel A). [Full example →](examples/coalescent-species-tree/)
+
+<p align="center">
+  <img src="examples/coalescent-species-tree/output/coalescent_species_tree.png" alt="Coalescent species tree: tree with local posterior probabilities, gene-tree discordance, and quartet support per branch" width="88%">
+</p>
+
+**tree-comparison.** The species tree is compared with the gene tree of gene01, whose simulated genealogy places Species_C next to Species_E–H. The comparison finds four differing branches, three of them well supported in both trees, and names Species_C as the one taxon whose removal makes the trees agree. [Full example →](examples/tree-comparison/)
+
+<p align="center">
+  <img src="examples/tree-comparison/output/tree_comparison.png" alt="Tree comparison: species tree and gene tree facing each other with conflicting branches highlighted" width="80%">
+</p>
+
 **scientific-plotting.** The same figure from the R template (ggplot2 + ggpubfigs) and the Python template (matplotlib + pypubfigs), both using the colorblind-friendly `ito_seven` palette. [Full example →](examples/scientific-plotting/)
 
 <p align="center">
@@ -59,17 +80,17 @@ Every example below was produced by the skills themselves from simulated data wi
 ### Check your installation
 
 ```bash
-examples/make_examples.sh    # regenerates every example; takes ~7 minutes on 8 threads
+examples/make_examples.sh    # regenerates every example; takes ~12 minutes on 8 threads
 ```
 
-If the script finishes, every skill works on your machine. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
+If the script finishes, every skill works on your machine. It needs ASTER (`wastral`, `astral4`) on your `PATH` for the coalescent example. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
 
 ## Quick start
 
 ```bash
 git clone https://github.com/JLSteenwyk/science-skills.git
 mkdir -p ~/.claude/skills
-cp -r science-skills/{scientific-writing,single-gene-phylogeny,ortholog-screening,genewise-diagnostics,scientific-plotting} ~/.claude/skills/
+cp -r science-skills/{scientific-writing,single-gene-phylogeny,ortholog-screening,genewise-diagnostics,concatenation-phylogeny,coalescent-species-tree,tree-comparison,scientific-plotting} ~/.claude/skills/
 ```
 
 Or install one skill into a single project.
@@ -85,6 +106,9 @@ Claude loads a skill automatically when a request matches it. You can also call 
 > /single-gene-phylogeny build a tree from data/hsp90.fa
 > /ortholog-screening check the orthologs in alignments/ with trees in gene_trees/ and clades in clades.txt
 > /genewise-diagnostics profile the genes in alignments/ using the trees in gene_trees/
+> /concatenation-phylogeny build a partitioned species tree from alignments/ with concordance factors
+> /coalescent-species-tree run wASTRAL on gene_trees/ rooted on Species_X
+> /tree-comparison which branches differ between concat.treefile and species_tree.tre?
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
 > /scientific-writing tighten the discussion section in draft.md
 ```
@@ -110,6 +134,21 @@ science-skills/
 │   ├── references.bib              # BibTeX for PhyKIT, ggpubfigs, and each metric's source
 │   └── scripts/
 │       └── genewise_diagnostics.py   # PhyKIT metrics, outlier flags, subsets, figure, citations
+├── concatenation-phylogeny/
+│   ├── SKILL.md                    # supermatrix workflow, concordance factors, flags, citations
+│   ├── references.bib              # BibTeX for PhyKIT, IQ-TREE, partition models, ModelFinder, UFBoot2, gCF/sCF
+│   └── scripts/
+│       └── concatenation_phylogeny.py  # PhyKIT + IQ-TREE, gCF/sCFL, discordance tests, figure
+├── coalescent-species-tree/
+│   ├── SKILL.md                    # wASTRAL workflow, localPP, polytomy test, interpretation
+│   ├── references.bib              # BibTeX for ASTER, wASTRAL, ASTRAL-III, local PP, polytomy test
+│   └── scripts/
+│       └── coalescent_species_tree.py  # ASTER runs, quartet tests, gene discordance, figure
+├── tree-comparison/
+│   ├── SKILL.md                    # branch classes, moving taxa, distances, interpretation
+│   ├── references.bib              # BibTeX for PhyKIT, Robinson-Foulds, Kuhner-Felsenstein
+│   └── scripts/
+│       └── compare_trees.py          # branch-by-branch comparison, tanglegram figure
 ├── scientific-plotting/
 │   ├── SKILL.md                    # palette chooser, themes, design + export rules
 │   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
@@ -122,6 +161,10 @@ science-skills/
     ├── single-gene-phylogeny/      # input FASTA, alignment, trees, IQ-TREE report
     ├── ortholog-screening/         # 30 simulated genes with planted paralogs, contaminants, fragments
     ├── genewise-diagnostics/       # 20 simulated genes, metrics, flags, subsets, figure
+    ├── phylogenomic-data/          # 50 genes simulated under the multispecies coalescent
+    ├── concatenation-phylogeny/    # supermatrix tree, concordance factors, figure
+    ├── coalescent-species-tree/    # wASTRAL tree, quartet support, polytomy tests, figure
+    ├── tree-comparison/            # species tree vs a gene tree, and concatenation vs wASTRAL
     └── scientific-plotting/        # R and Python template figures (PNG + PDF)
 ```
 
@@ -135,11 +178,14 @@ Each skill only needs the tools for its own task.
 | single-gene-phylogeny | [MAFFT](https://mafft.cbrc.jp/alignment/software/) ≥ 7, [ClipKIT](https://github.com/JLSteenwyk/ClipKIT) ≥ 2, [IQ-TREE](https://iqtree.github.io/) 2 or 3 (v1 is supported) |
 | ortholog-screening | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3, 2.10.1 recommended (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, `biopython`, and `pypubfigs` |
 | genewise-diagnostics | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `pandas`, `matplotlib`, and `pypubfigs` |
+| concatenation-phylogeny | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), [IQ-TREE](https://iqtree.github.io/) ≥ 2.2 (3 recommended), Python with `matplotlib` and `pypubfigs` |
+| coalescent-species-tree | [ASTER](https://github.com/chaoszhang/ASTER) (`wastral`, `astral4`), Python with `matplotlib` and `pypubfigs` |
+| tree-comparison | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `matplotlib` and `pypubfigs` |
 | scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `seaborn`, and `pypubfigs` |
 
 ```bash
 # phylogenetics
-conda install -c bioconda mafft clipkit iqtree
+conda install -c bioconda mafft clipkit iqtree aster
 # ortholog screening and gene-wise diagnostics
 pip install -U "phykit>=2.10.1" pypubfigs pandas matplotlib biopython
 # plotting (Python)

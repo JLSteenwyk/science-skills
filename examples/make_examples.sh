@@ -8,6 +8,7 @@
 # Optional environment variables:
 #   PHYKIT   path to phykit >= 2.9.3        (default: phykit on PATH)
 #   THREADS  threads for IQ-TREE/diagnostics (default: 4)
+# Also needs ASTER (wastral, astral4) on PATH for the coalescent example.
 #   SKIP_R=1 skip the R plotting example
 set -euo pipefail
 
@@ -19,6 +20,7 @@ IQTREE=$(command -v iqtree3 || command -v iqtree2 || command -v iqtree || true)
 
 need() { command -v "$1" >/dev/null 2>&1 || { echo "Missing: $1" >&2; exit 1; }; }
 need mafft; need clipkit; need python3; need "$PHYKIT"
+need wastral; need astral4   # ASTER (conda install -c bioconda aster)
 [[ -n "$IQTREE" ]] || { echo "Missing: IQ-TREE (iqtree3/iqtree2/iqtree)" >&2; exit 1; }
 "$IQTREE" --help 2>&1 | grep -q -- "--alisim" || { echo "IQ-TREE >= 2.2 with AliSim is required to simulate data" >&2; exit 1; }
 
@@ -173,6 +175,89 @@ done
 ( cd "$OS" && python3 "$ROOT/ortholog-screening/scripts/ortholog_screening.py" \
     -a input/alignments -t input/gene_trees -c input/expected_clades.txt \
     -o output -p "$THREADS" --phykit "$PHYKIT" --write-cleaned --mask-regions )
+
+###############################################################################
+echo "== species trees: concatenation-phylogeny, coalescent-species-tree, tree-comparison"
+ST="$EX/phylogenomic-data"   # shared input for the three species-tree skills
+rm -rf "$ST"; mkdir -p "$ST/alignments" "$ST/gene_trees" "$TMP/st"
+# 50 gene trees simulated under the multispecies coalescent on a 12-taxon species tree (times in
+# coalescent units). Two internal branches are short, so incomplete lineage sorting makes many gene
+# trees disagree there:
+#   (A,B,C,D)  0.15 coalescent units
+#   (I,J)      0.10 coalescent units
+cat > "$ST/true_species_tree.tre" <<'TREE'
+((((Species_A,Species_B),(Species_C,Species_D)),((Species_E,Species_F),(Species_G,Species_H))),((Species_I,Species_J),Species_K),Species_L);
+TREE
+python3 -I - "$TMP/st" <<'PY'
+import random, re, sys
+random.seed(7)
+out = sys.argv[1]
+def T(*c, h): return ("", h, list(c))
+def L(n): return (n, 0.0, [])
+# node heights in coalescent units
+SP = T(T(T(T(L("Species_A"), L("Species_B"), h=0.6), T(L("Species_C"), L("Species_D"), h=0.7), h=1.6),
+         T(T(L("Species_E"), L("Species_F"), h=0.5), T(L("Species_G"), L("Species_H"), h=0.6), h=1.3), h=1.75),
+       T(T(T(L("Species_I"), L("Species_J"), h=0.5), L("Species_K"), h=0.6), L("Species_L"), h=1.5), h=2.5)
+def sim(node, top):
+    name, h, kids = node
+    lin = [(name, 0.0)] if not kids else sum((sim(k, h) for k in kids), [])
+    t = h
+    while len(lin) > 1:
+        k = len(lin)
+        t += random.expovariate(k * (k - 1) / 2)
+        if t > top:
+            break
+        i, j = random.sample(range(k), 2)
+        (a, ha), (b, hb) = lin[i], lin[j]
+        lin = [x for n_, x in enumerate(lin) if n_ not in (i, j)]
+        lin.append((f"({a}:{{{t - ha:.6f}}},{b}:{{{t - hb:.6f}}})", t))
+    return lin
+for g in range(1, 51):
+    (nwk, _), = sim(SP, float("inf"))
+    rate = random.choice([0.06, 0.09, 0.12, 0.18, 0.25])  # substitutions per site per coalescent unit
+    nwk = re.sub(r"\{([0-9.]+)\}", lambda m: "%.5f" % (float(m.group(1)) * rate * random.lognormvariate(0, 0.3)), nwk)
+    open(f"{out}/gene{g:02d}.tre", "w").write(nwk + ";\n")
+    open(f"{out}/gene{g:02d}.len", "w").write(str(random.choice([150, 200, 250, 300, 350])))
+PY
+for n in $(seq 1 50); do
+  i=$(printf %02d "$n")
+  "$IQTREE" --alisim "$TMP/st/gene$i" -t "$TMP/st/gene$i.tre" -m LG+G4 --length "$(cat "$TMP/st/gene$i.len")" \
+      -af fasta --seed "$((n + 300))" > /dev/null 2>&1
+  cp "$TMP/st/gene$i.fa" "$ST/alignments/gene$i.fa"
+done
+# gene trees with UFBoot support (as single-gene-phylogeny would make them; the model is fixed here for speed)
+for n in $(seq 1 50); do
+  i=$(printf %02d "$n")
+  "$IQTREE" -s "$ST/alignments/gene$i.fa" -m LG+G4 -B 1000 -T 1 --prefix "$TMP/st/iq$i" -seed "$n" -quiet -redo \
+      > /dev/null 2>&1 &
+  if (( n % THREADS == 0 )); then wait; fi
+done
+wait
+for n in $(seq 1 50); do i=$(printf %02d "$n"); cp "$TMP/st/iq$i.treefile" "$ST/gene_trees/gene$i.treefile"; done
+OG="Species_I,Species_J,Species_K,Species_L"
+DATA=../phylogenomic-data
+CP="$EX/concatenation-phylogeny"; rm -rf "$CP"; mkdir -p "$CP"
+( cd "$CP" && python3 "$ROOT/concatenation-phylogeny/scripts/concatenation_phylogeny.py" \
+    -a "$DATA/alignments" -t "$DATA/gene_trees" -o output -p "$THREADS" --mset LG,WAG \
+    --outgroup "$OG" --phykit "$PHYKIT" --iqtree "$IQTREE" )
+( cd "$CP/output/iqtree" && rm -f ./*.ckp.gz ./*.bionj ./*.mldist ./*.uniqueseq.phy ./*.splits.nex ./*.model.gz ./*.log \
+    && rm -f ../tool_output.log )   # raw tool output records local install paths
+CS="$EX/coalescent-species-tree"; rm -rf "$CS"; mkdir -p "$CS"
+( cd "$CS" && python3 "$ROOT/coalescent-species-tree/scripts/coalescent_species_tree.py" \
+    -t "$DATA/gene_trees" -o output -p "$THREADS" --outgroup "$OG" )
+rm -f "$CS/output/tool_output.log"
+TC="$EX/tree-comparison"; rm -rf "$TC"; mkdir -p "$TC"
+# the species tree vs one gene tree (gene01, whose simulated genealogy places Species_C with E-H)
+( cd "$TC" && python3 "$ROOT/tree-comparison/scripts/compare_trees.py" \
+    ../coalescent-species-tree/output/species_tree.tre "$DATA/gene_trees/gene01.treefile" \
+    --names wASTRAL gene01 --outgroup "$OG" -o output --phykit "$PHYKIT" > /dev/null )
+# the concatenation tree vs the wASTRAL tree, and the wASTRAL tree vs the true tree
+( cd "$TC" && python3 "$ROOT/tree-comparison/scripts/compare_trees.py" \
+    ../concatenation-phylogeny/output/concat.treefile ../coalescent-species-tree/output/species_tree.tre \
+    --names concatenation wASTRAL --outgroup "$OG" -o concatenation_vs_wastral --phykit "$PHYKIT" --no-figure > /dev/null )
+( cd "$TC" && python3 "$ROOT/tree-comparison/scripts/compare_trees.py" \
+    ../coalescent-species-tree/output/species_tree.tre "$DATA/true_species_tree.tre" \
+    --names wASTRAL true_tree --outgroup "$OG" -o wastral_vs_true --phykit "$PHYKIT" --no-figure > /dev/null )
 
 ###############################################################################
 echo "== scientific-plotting"

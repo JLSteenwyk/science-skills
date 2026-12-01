@@ -1,0 +1,24 @@
+# Concordance factor statistics
+# This file can be read in MS Excel or in R with command:
+#   tab=read.table('output/iqtree/scfl.cf.stat',header=TRUE)
+# Columns are tab-separated with following meaning:
+#   ID: Branch ID
+#   sCF: Site concordance factor averaged over 100 quartets (=sCF_N/sN %)
+#   sCF_N: sCF in absolute number of sites
+#   sDF1: Site discordance factor for alternative quartet 1 (=sDF1_N/sN %)
+#   sDF1_N: sDF1 in absolute number of sites
+#   sDF2: Site discordance factor for alternative quartet 2 (=sDF2_N/sN %)
+#   sDF2_N: sDF2 in absolute number of sites
+#   sN: Number of informative sites averaged over 100 quartets
+#   Label: Existing branch label
+#   Length: Branch length
+ID	sCF	sCF_N	sDF1	sDF1_N	sDF2	sDF2_N	sN	Label	Length
+13	53.79	116.43	27.71	59.98	18.49	40.05	216.46	100	0.126077
+14	54.82	126.89	26.82	62.02	18.36	42.46	231.37	100	0.118305
+15	34.41	15.31	34.55	15.2	31.04	13.68	44.19	100	0.0364066
+16	37.43	13	31.43	10.89	31.14	10.74	34.63	100	0.0618301
+17	65.04	150.95	17.03	39.57	17.93	41.6	232.12	100	0.13715
+18	60.1	119.12	19.22	38.04	20.68	40.97	198.13	100	0.0936822
+19	57.19	86.21	19.51	29.46	23.3	35.19	150.86	100	0.240957
+20	56.16	122.33	25.38	55.31	18.46	40.25	217.89	100	0.168845
+21	35.03	172.34	39.68	195.24	25.29	124.43	492.01	61	0.0333713

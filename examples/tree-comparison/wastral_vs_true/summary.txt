@@ -1,0 +1,13 @@
+Tree comparison: wASTRAL (../coalescent-species-tree/output/species_tree.tre) vs true_tree (../phylogenomic-data/true_species_tree.tre)
+
+Taxa: 12 in wASTRAL, 12 in true_tree, 12 shared
+Internal branches: 9 in wASTRAL, 9 in true_tree (a fully resolved tree has 9); 9 shared
+Branches only in wASTRAL: 0 (0 conflicting, 0 unresolved in true_tree)
+Branches only in true_tree: 0 (0 conflicting, 0 unresolved in wASTRAL)
+Robinson-Foulds distance (PhyKIT): 0 (normalized 0.0)
+Support thresholds for a strong conflict: wASTRAL 0.95, true_tree none (no support values; every branch treated as supported)
+Strongly supported conflicts: 0
+Taxa whose removal makes the topologies agree: none needed
+Rooting for the figure and clade names: outgroup Species_I, Species_J, Species_K, Species_L
+
+The two trees have the same topology on the shared taxa.
