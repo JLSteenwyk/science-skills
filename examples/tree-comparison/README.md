@@ -35,10 +35,12 @@ Three conflicts are well supported in both trees. The fourth is weak because the
 
 ## Two more comparisons
 
-The example also compares the two species trees and checks the result against the truth. Neither has a figure, because neither has differences.
+The example also compares the two species trees and checks one against the truth.
 
-- [`concatenation_vs_wastral/`](concatenation_vs_wastral/summary.txt). The concatenation and wASTRAL trees are identical (RF = 0), even though their support for the short branches differs greatly (UFBoot 100 vs localPP 0.67 for Species_A–D).
-- [`wastral_vs_true/`](wastral_vs_true/summary.txt). The wASTRAL tree matches the true species tree (RF = 0).
+- [`concatenation_vs_wastral/`](concatenation_vs_wastral/summary.txt). The trees differ at one branch (RF = 2). Concatenation joins Species_I with Species_K (UFBoot 51), and wASTRAL joins Species_I with Species_J (localPP 0.83). Neither is well supported, and removing any one of the three taxa makes the trees agree.
+
+  ![Concatenation vs wASTRAL](concatenation_vs_wastral/tree_comparison.png)
+- [`wastral_vs_true/`](wastral_vs_true/summary.txt). The wASTRAL tree matches the true species tree (RF = 0), so the concatenation tree is the one that is wrong here. It has no figure, because there are no differences.
 
 From [`output/summary.txt`](output/summary.txt):
 

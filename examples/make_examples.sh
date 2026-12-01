@@ -238,7 +238,7 @@ OG="Species_I,Species_J,Species_K,Species_L"
 DATA=../phylogenomic-data
 CP="$EX/concatenation-phylogeny"; rm -rf "$CP"; mkdir -p "$CP"
 ( cd "$CP" && python3 "$ROOT/concatenation-phylogeny/scripts/concatenation_phylogeny.py" \
-    -a "$DATA/alignments" -t "$DATA/gene_trees" -o output -p "$THREADS" --mset LG,WAG \
+    -a "$DATA/alignments" -t "$DATA/gene_trees" -o output -p "$THREADS" \
     --outgroup "$OG" --phykit "$PHYKIT" --iqtree "$IQTREE" )
 ( cd "$CP/output/iqtree" && rm -f ./*.ckp.gz ./*.bionj ./*.mldist ./*.uniqueseq.phy ./*.splits.nex ./*.model.gz ./*.log \
     && rm -f ../tool_output.log )   # raw tool output records local install paths
@@ -254,7 +254,7 @@ TC="$EX/tree-comparison"; rm -rf "$TC"; mkdir -p "$TC"
 # the concatenation tree vs the wASTRAL tree, and the wASTRAL tree vs the true tree
 ( cd "$TC" && python3 "$ROOT/tree-comparison/scripts/compare_trees.py" \
     ../concatenation-phylogeny/output/concat.treefile ../coalescent-species-tree/output/species_tree.tre \
-    --names concatenation wASTRAL --outgroup "$OG" -o concatenation_vs_wastral --phykit "$PHYKIT" --no-figure > /dev/null )
+    --names concatenation wASTRAL --outgroup "$OG" -o concatenation_vs_wastral --phykit "$PHYKIT" > /dev/null )
 ( cd "$TC" && python3 "$ROOT/tree-comparison/scripts/compare_trees.py" \
     ../coalescent-species-tree/output/species_tree.tre "$DATA/true_species_tree.tre" \
     --names wASTRAL true_tree --outgroup "$OG" -o wastral_vs_true --phykit "$PHYKIT" --no-figure > /dev/null )

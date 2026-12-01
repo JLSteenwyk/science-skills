@@ -1,1 +1,3 @@
 branch_in	status	strong_conflict	clade	n_taxa	support_concatenation	support_wASTRAL	n_conflicting_branches	max_conflicting_support	conflicting_clade	moving_taxa
+concatenation	conflict	False	Species_I Species_K	2	51	NA	1	0.8327	Species_I Species_J	Species_I | Species_J | Species_K
+wASTRAL	conflict	False	Species_I Species_J	2	NA	0.8327	1	51	Species_I Species_K	Species_I | Species_J | Species_K

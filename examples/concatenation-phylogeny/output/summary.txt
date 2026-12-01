@@ -1,20 +1,20 @@
 Concatenation analysis of 50 protein alignments (12 taxa, 12,500 aligned sites)
 PhyKIT v2.10.1; IQ-TREE v3.0.1
-Model option: -m MFP+MERGE (rcluster 10%), -mset LG,WAG
-Partitions after merging: 43 (from 50 genes)
-Log-likelihood: -187244.6951
+Model option: -m MFP
+Best-fit model (BIC): LG+R4
+Log-likelihood: -188251.4845
 Gene trees for gCF: 50 supplied gene trees
 sCFL: 100 quartets per branch
 Rooted on Species_I, Species_J, Species_K, Species_L
 
 Internal branches: 9; UFBoot >= 95: 8; flagged: 3
 
-  branch   15 (Species_A, Species_B, Species_C, Species_D): UFBoot 100.0, gCF 18.0 (gDF1 12.0, gDF2 6.0, gDFP 64.0), sCF 34.4  <- more sites support an alternative; UFBoot >= 95 but gCF < 33%
-  branch   16 (Species_E, Species_F, Species_G, Species_H): UFBoot 100.0, gCF 28.0 (gDF1 10.0, gDF2 2.0, gDFP 60.0), sCF 37.4  <- UFBoot >= 95 but gCF < 33%
-  branch   21 (Species_I, Species_J): UFBoot 61.0, gCF 42.0 (gDF1 30.0, gDF2 28.0, gDFP 0.0), sCF 35.0  <- more sites support an alternative
-  branch   18 (Species_G, Species_H): UFBoot 100.0, gCF 62.0 (gDF1 12.0, gDF2 10.0, gDFP 16.0), sCF 60.1
-  branch   14 (Species_C, Species_D): UFBoot 100.0, gCF 64.0 (gDF1 12.0, gDF2 6.0, gDFP 18.0), sCF 54.8
-  branch   13 (Species_A, Species_B): UFBoot 100.0, gCF 66.0 (gDF1 4.0, gDF2 0.0, gDFP 30.0), sCF 53.8
-  branch   17 (Species_E, Species_F): UFBoot 100.0, gCF 68.0 (gDF1 4.0, gDF2 16.0, gDFP 12.0), sCF 65.0
-  branch   19 (Species_A, Species_B, Species_C, Species_D +4): UFBoot 100.0, gCF 70.0 (gDF1 0.0, gDF2 0.0, gDFP 30.0), sCF 57.2
-  branch   20 (Species_I, Species_J, Species_K): UFBoot 100.0, gCF 74.0 (gDF1 4.0, gDF2 4.0, gDFP 18.0), sCF 56.2
+  branch   15 (Species_A, Species_B, Species_C, Species_D): UFBoot 100.0, gCF 18.0 (gDF1 12.0, gDF2 6.0, gDFP 64.0), sCF 33.5  <- more sites support an alternative; UFBoot >= 95 but gCF < 33%
+  branch   16 (Species_E, Species_F, Species_G, Species_H): UFBoot 100.0, gCF 28.0 (gDF1 10.0, gDF2 2.0, gDFP 60.0), sCF 37.5  <- UFBoot >= 95 but gCF < 33%
+  branch   21 (Species_I, Species_K): UFBoot 51.0, gCF 30.0 (gDF1 42.0, gDF2 28.0, gDFP 0.0), sCF 38.4  <- more gene trees support an alternative
+  branch   18 (Species_G, Species_H): UFBoot 100.0, gCF 62.0 (gDF1 12.0, gDF2 10.0, gDFP 16.0), sCF 59.2
+  branch   14 (Species_C, Species_D): UFBoot 100.0, gCF 64.0 (gDF1 12.0, gDF2 6.0, gDFP 18.0), sCF 53.9
+  branch   13 (Species_A, Species_B): UFBoot 100.0, gCF 66.0 (gDF1 4.0, gDF2 0.0, gDFP 30.0), sCF 53.2
+  branch   17 (Species_E, Species_F): UFBoot 100.0, gCF 68.0 (gDF1 4.0, gDF2 16.0, gDFP 12.0), sCF 65.8
+  branch   19 (Species_A, Species_B, Species_C, Species_D +4): UFBoot 100.0, gCF 70.0 (gDF1 0.0, gDF2 0.0, gDFP 30.0), sCF 55.7
+  branch   20 (Species_I, Species_J, Species_K): UFBoot 100.0, gCF 74.0 (gDF1 0.0, gDF2 8.0, gDFP 18.0), sCF 60.1

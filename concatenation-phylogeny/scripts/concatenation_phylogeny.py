@@ -3,10 +3,9 @@
 well each branch is supported by bootstrap, by gene trees, and by sites.
 
 Steps
-  1. PhyKIT create_concatenation_matrix builds the supermatrix, partition file, and occupancy table.
-  2. IQ-TREE infers the maximum-likelihood tree with an edge-linked proportional partition model
-     (-p), ModelFinder with partition merging (-m MFP+MERGE, relaxed clustering), and 1,000
-     ultrafast bootstrap replicates.
+  1. PhyKIT create_concatenation_matrix builds the supermatrix, gene coordinates, and occupancy table.
+  2. IQ-TREE infers the maximum-likelihood tree from the whole supermatrix under a single
+     substitution model selected by ModelFinder (-m MFP), with 1,000 ultrafast bootstrap replicates.
   3. IQ-TREE computes gene concordance factors (gCF) from gene trees (supplied, or inferred per
      locus with -S) and likelihood-based site concordance factors (sCFL).
   4. For each branch, the script tests whether the two alternative topologies are equally
@@ -51,14 +50,9 @@ REFS = {
     "iqtree2": ("Minh BQ, Schmidt HA, Chernomor O, Schrempf D, Woodhams MD, von Haeseler A, Lanfear R. 2020. IQ-TREE 2: "
                 "new models and efficient methods for phylogenetic inference in the genomic era. Molecular Biology and "
                 "Evolution 37(5):1530-1534. https://doi.org/10.1093/molbev/msaa015"),
-    "partition": ("Chernomor O, von Haeseler A, Minh BQ. 2016. Terrace aware data structure for phylogenomic "
-                  "inference from supermatrices. Systematic Biology 65(6):997-1008. "
-                  "https://doi.org/10.1093/sysbio/syw037"),
     "modelfinder": ("Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. 2017. ModelFinder: fast model "
                     "selection for accurate phylogenetic estimates. Nature Methods 14(6):587-589. "
                     "https://doi.org/10.1038/nmeth.4285"),
-    "rcluster": ("Lanfear R, Calcott B, Kainer D, Mayer C, Stamatakis A. 2014. Selecting optimal partitioning schemes "
-                 "for phylogenomic datasets. BMC Evolutionary Biology 14:82. https://doi.org/10.1186/1471-2148-14-82"),
     "ufboot": ("Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. 2018. UFBoot2: improving the ultrafast "
                "bootstrap approximation. Molecular Biology and Evolution 35(2):518-522. "
                "https://doi.org/10.1093/molbev/msx281"),
@@ -663,11 +657,9 @@ def main():
     ap.add_argument("--tree-suffix", help="only use tree files ending in this suffix (e.g., .treefile)")
     ap.add_argument("-o", "--outdir", default="concatenation_phylogeny")
     ap.add_argument("-p", "--threads", default="AUTO", help="IQ-TREE threads (default AUTO)")
-    ap.add_argument("-m", "--model", default="MFP+MERGE",
-                    help="IQ-TREE model option (default MFP+MERGE; MFP keeps one partition per gene; "
-                         "a model name such as LG+G4 fixes the model)")
-    ap.add_argument("--rcluster", type=float, default=10,
-                    help="percentage of partition pairs examined by relaxed clustering when merging (default 10)")
+    ap.add_argument("-m", "--model", default="MFP",
+                    help="IQ-TREE model option for the whole supermatrix (default MFP: ModelFinder selects one "
+                         "model; a model name such as LG+G4 fixes it)")
     ap.add_argument("--mset", help="restrict ModelFinder to these models (e.g., LG,WAG,JTT,Q.pfam)")
     ap.add_argument("-B", "--bootstrap", type=int, default=1000, help="ultrafast bootstrap replicates (default 1000)")
     ap.add_argument("--scfl", type=int, default=100, help="quartets sampled per branch for sCFL (default 100; 0 skips)")
@@ -779,21 +771,20 @@ def main():
             return True
         return False
 
-    # 2. ML tree with partition model and UFBoot
+    # 2. ML tree under one substitution model (ModelFinder by default) and UFBoot
     concat = iq_dir / "concat"
-    merge = "MERGE" in args.model.upper()
-    cmd = [iqtree, "-s", out / "supermatrix.fa", "-p", out / "partitions.nex", "-m", args.model,
+    selected = args.model.upper().startswith("MFP") or "TEST" in args.model.upper()
+    cmd = [iqtree, "-s", out / "supermatrix.fa", "-m", args.model,
            "-B", args.bootstrap, "-T", args.threads, "--prefix", concat, *seed, *redo]
-    if merge:
-        cmd += ["--rcluster", f"{args.rcluster:g}"]
     if args.mset:
         cmd += ["-mset", args.mset]
     if not done(concat):
-        print("IQ-TREE: maximum-likelihood tree with partition model and UFBoot ...", flush=True)
+        print("IQ-TREE: maximum-likelihood tree with ModelFinder and UFBoot ..." if selected else
+              f"IQ-TREE: maximum-likelihood tree under {args.model} with UFBoot ...", flush=True)
         run(cmd, log)
-    scheme = Path(str(concat) + ".best_scheme.nex")
-    if not scheme.exists():
-        scheme = out / "partitions.nex"
+    iq_report = Path(str(concat) + ".iqtree").read_text() if Path(str(concat) + ".iqtree").exists() else ""
+    mf = re.search(r"Best-fit model according to (\w+): (\S+)", iq_report)
+    best_model = mf.group(2) if (selected and mf) else args.model
 
     # 3. gene trees and concordance factors
     gene_trees_note = ""
@@ -831,11 +822,8 @@ def main():
         sp = iq_dir / "scfl"
         if not done(sp, ".cf.stat"):
             print("IQ-TREE: likelihood-based site concordance factors (sCFL) ...", flush=True)
-            scmd = [iqtree, "-te", str(concat) + ".treefile", "-s", out / "supermatrix.fa", "-p", scheme,
-                    "--scfl", args.scfl, "--prefix", sp, "-T", args.threads, *seed, *redo]
-            if scheme.name == "partitions.nex":
-                scmd += ["-m", args.model.replace("+MERGE", "")]
-            run(scmd, log)
+            run([iqtree, "-te", str(concat) + ".treefile", "-s", out / "supermatrix.fa", "-m", best_model,
+                 "--scfl", args.scfl, "--prefix", sp, "-T", args.threads, *seed, *redo], log)
 
     # 4. branch table
     branch_tree_file = (iq_dir / "gcf.cf.branch") if not args.no_gcf else (iq_dir / "scfl.cf.branch")
@@ -950,21 +938,14 @@ def main():
     (out / "concordance.tre").write_text(to_newick(ann) + "\n")
 
     # model summary
-    iq_report = Path(str(concat) + ".iqtree").read_text() if Path(str(concat) + ".iqtree").exists() else ""
-    m = re.search(r"Best-fit model according to (\w+): (.+)", iq_report)
-    n_parts = None
-    if scheme.exists() and scheme.name != "partitions.nex":
-        n_parts = scheme.read_text().count("charset")
     lnl = re.search(r"Log-likelihood of the tree: (-?[\d.]+)", iq_report)
 
     flagged = [r for r in rows if r["flag"]]
     lines = [f"Concatenation analysis of {len(kept)} {('protein' if dtype == 'AA' else 'nucleotide')} alignments "
              f"({len(taxa_all)} taxa, {sm_len:,} aligned sites)",
              f"PhyKIT v{pk_ver}; IQ-TREE v{iq_ver}",
-             f"Model option: -m {args.model}" + (f" (rcluster {args.rcluster:g}%)" if merge else "")
-             + (f", -mset {args.mset}" if args.mset else ""),
-             (f"Partitions after merging: {n_parts} (from {len(kept)} genes)" if merge and n_parts else
-              f"Partitions: {len(kept)}"),
+             f"Model option: -m {args.model}" + (f", -mset {args.mset}" if args.mset else ""),
+             (f"Best-fit model ({mf.group(1)}): {best_model}" if selected and mf else f"Model: {best_model}"),
              (f"Log-likelihood: {lnl.group(1)}" if lnl else ""),
              f"Gene trees for gCF: {gene_trees_note}" if gene_trees_note else "gCF: skipped",
              f"sCFL: {args.scfl} quartets per branch" if args.scfl > 0 else "sCFL: skipped",
@@ -992,11 +973,9 @@ def main():
         make_figure(idtree, rows, node_of_id, out / "concatenation_phylogeny", args.palette, rooted_note)
 
     # citations and methods
-    keys = ["phykit", "iqtree3" if iq_major >= 3 else "iqtree2", "partition"]
-    if args.model.upper().startswith("MFP") or "TEST" in args.model.upper():
+    keys = ["phykit", "iqtree3" if iq_major >= 3 else "iqtree2"]
+    if selected:
         keys.append("modelfinder")
-    if merge:
-        keys.append("rcluster")
     if args.bootstrap:
         keys.append("ufboot")
     if not args.no_gcf or args.scfl:
@@ -1010,25 +989,16 @@ def main():
     (out / "citations.txt").write_text("Citations for this analysis (cite all that apply):\n\n"
                                        + "".join(f"- {REFS[k]}\n" for k in keys))
     iq_cite = "Wong et al. 2026" if iq_major >= 3 else "Minh et al. 2020"
-    crit = m.group(1) if m else "BIC"
+    crit = mf.group(1) if mf else "BIC"
     parts = [f"A concatenated data matrix of {len(kept)} gene alignments ({sm_len:,} sites, {len(taxa_all)} taxa) "
              f"was constructed using PhyKIT v{pk_ver} (Steenwyk et al. 2021)."]
-    if merge:
-        parts.append(f"The maximum-likelihood phylogeny was inferred using IQ-TREE v{iq_ver} ({iq_cite}) with an "
-                     "edge-linked proportional partition model (Chernomor et al. 2016), in which partitions with "
-                     "similar models were merged and the best-fitting model for each merged partition was selected "
-                     f"using ModelFinder (Kalyaanamoorthy et al. 2017) according to the {crit}, examining the top "
-                     f"{args.rcluster:g}% of partition pairs with the relaxed clustering algorithm (Lanfear et al. 2014)"
-                     + (f"; the best-fitting scheme had {n_parts} partitions." if n_parts else "."))
-    elif args.model.upper().startswith("MFP"):
-        parts.append(f"The maximum-likelihood phylogeny was inferred using IQ-TREE v{iq_ver} ({iq_cite}) with an "
-                     "edge-linked proportional partition model with one partition per gene (Chernomor et al. 2016); "
-                     "the best-fitting model for each partition was selected using ModelFinder (Kalyaanamoorthy "
-                     f"et al. 2017) according to the {crit}.")
+    if selected:
+        parts.append(f"The maximum-likelihood phylogeny was inferred from the concatenated matrix using IQ-TREE "
+                     f"v{iq_ver} ({iq_cite}) under a single substitution model, {best_model}, selected using "
+                     f"ModelFinder (Kalyaanamoorthy et al. 2017) according to the {crit}.")
     else:
-        parts.append(f"The maximum-likelihood phylogeny was inferred using IQ-TREE v{iq_ver} ({iq_cite}) with an "
-                     f"edge-linked proportional partition model with one partition per gene (Chernomor et al. 2016) "
-                     f"and the {args.model} model.")
+        parts.append(f"The maximum-likelihood phylogeny was inferred from the concatenated matrix using IQ-TREE "
+                     f"v{iq_ver} ({iq_cite}) under the {best_model} model.")
     if args.mset:
         ms = args.mset.split(",")
         parts.append("Candidate substitution models were restricted to "

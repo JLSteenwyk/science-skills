@@ -24,7 +24,7 @@
 | 🌳 | [**single-gene-phylogeny**](single-gene-phylogeny/SKILL.md) | Takes an unaligned FASTA file through **MAFFT** (`--auto`), **ClipKIT** (default smart-gap mode), and **IQ-TREE** (ModelFinder with 1,000 ultrafast bootstraps) to a tree. It also produces ready-to-paste methods text and a complete reference list. | [tree + methods](examples/single-gene-phylogeny/) |
 | 🧬 | [**genewise-diagnostics**](genewise-diagnostics/SKILL.md) | Profiles every gene in a phylogenomic data matrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT). It covers information content, compositional bias, saturation, clock-likeness, long branches, spurious sequences, and distance from the species tree. It flags outlier genes, writes top-fraction subsets for sensitivity analyses, draws a three-panel summary figure, and reports every citation needed. | [figure + tables](examples/genewise-diagnostics/) |
 | 🔍 | [**ortholog-screening**](ortholog-screening/SKILL.md) | Screens single-copy ortholog alignments and gene trees for hidden paralogs, contaminants, fragments, and non-homologous segments with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) (long-branch, TreeShrink-like diameter-impact, outlier-taxon, and TAPER-style outlier-region tests), plus duplicate-taxon, length, and expected-clade checks. Sequences supported by several lines of evidence go on a removal list. It also writes per-taxon totals, optional cleaned alignments, a three-panel figure, and every citation. | [figure + removal list](examples/ortholog-screening/) |
-| 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (merged partition models, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
+| 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (one ModelFinder-selected substitution model, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
 | 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
 | ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
 | 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Builds publication-quality figures with colorblind-friendly palettes and themes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
@@ -47,7 +47,7 @@ Every example below was produced by the skills themselves from simulated data wi
   <img src="examples/ortholog-screening/output/ortholog_screening.png" alt="Ortholog screening: flagged sequences by gene and taxon, flags per taxon, and terminal branch length ratios" width="88%">
 </p>
 
-**concatenation-phylogeny.** Fifty genes simulated under the multispecies coalescent, with three short internal branches. The partitioned tree matches the true tree with UFBoot 100 almost everywhere, but only 18% of gene trees contain the short-branched Species_A–D clade (gCF, panels A and C), so the skill flags it. [Full example →](examples/concatenation-phylogeny/)
+**concatenation-phylogeny.** Fifty genes simulated under the multispecies coalescent, with three short internal branches. The concatenated tree has UFBoot 100 almost everywhere, but only 18% of gene trees contain the short-branched Species_A–D clade (gCF, panels A and C), so the skill flags it. It also flags the one wrong branch, Species_I + Species_K, which fewer genes support than an alternative. [Full example →](examples/concatenation-phylogeny/)
 
 <p align="center">
   <img src="examples/concatenation-phylogeny/output/concatenation_phylogeny.png" alt="Concatenation phylogeny: tree with UFBoot/gCF/sCF, gCF vs sCF, and gene-tree discordance per branch" width="88%">
@@ -80,7 +80,7 @@ Every example below was produced by the skills themselves from simulated data wi
 ### Check your installation
 
 ```bash
-examples/make_examples.sh    # regenerates every example; takes ~12 minutes on 8 threads
+examples/make_examples.sh    # regenerates every example; takes ~20 minutes on 8 threads
 ```
 
 If the script finishes, every skill works on your machine. It needs ASTER (`wastral`, `astral4`) on your `PATH` for the coalescent example. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
@@ -106,7 +106,7 @@ Claude loads a skill automatically when a request matches it. You can also call 
 > /single-gene-phylogeny build a tree from data/hsp90.fa
 > /ortholog-screening check the orthologs in alignments/ with trees in gene_trees/ and clades in clades.txt
 > /genewise-diagnostics profile the genes in alignments/ using the trees in gene_trees/
-> /concatenation-phylogeny build a partitioned species tree from alignments/ with concordance factors
+> /concatenation-phylogeny build a concatenated species tree from alignments/ with concordance factors
 > /coalescent-species-tree run wASTRAL on gene_trees/ rooted on Species_X
 > /tree-comparison which branches differ between concat.treefile and species_tree.tre?
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
@@ -136,7 +136,7 @@ science-skills/
 │       └── genewise_diagnostics.py   # PhyKIT metrics, outlier flags, subsets, figure, citations
 ├── concatenation-phylogeny/
 │   ├── SKILL.md                    # supermatrix workflow, concordance factors, flags, citations
-│   ├── references.bib              # BibTeX for PhyKIT, IQ-TREE, partition models, ModelFinder, UFBoot2, gCF/sCF
+│   ├── references.bib              # BibTeX for PhyKIT, IQ-TREE, ModelFinder, UFBoot2, gCF/sCF
 │   └── scripts/
 │       └── concatenation_phylogeny.py  # PhyKIT + IQ-TREE, gCF/sCFL, discordance tests, figure
 ├── coalescent-species-tree/
