@@ -22,6 +22,15 @@ Sketch at the final width. Try the strongest comparison first, a common overview
 - Use shared axes for comparisons of magnitude. For a tighter local range retain a common ruler with the selected span and show a common-scale comparison as well. Keep repeated icons the same size when they indicate identity. Scale them from data only when geometry is the measurement.
 - For a heatmap, freeze the row and column keys before ordering. State the ordering statistic and direction, give a signed or quantitative scale and carry selected cases into a labeled detail. Separate zero, unknown and inapplicable cells. When an aggregate hides an exception, show the individual marks or an indexed companion view.
 
+### Combine different tests in one row
+
+In the [three-study example](https://github.com/JLSteenwyk/science-skills/tree/main/examples/scientific-plotting/three-studies) the flower column ends with counts, maize with paired differences, and oak with rank connections. Readers can compare the structure of the questions. The values have different units. Avoid a common axis, a shared numeric legend or rules running between unrelated axes. Give each case its own baseline, unit and sample size.
+
+1. Divide the available rectangle with [`Box.split`](../templates/plates/series.py). At 183 mm, 1.5 mm outside margins and two 6 mm gaps leave three 56 mm columns. Reserve more width for a dense assay or longer taxon names. At 89 mm stack whole cases.
+2. Use `case_header(canvas, box, subject, count, cue)`. The optional illustration function receives a canvas and a square in millimetres. Simplify its internal features at that size. The helper returns the remaining box. Show a larger view below whenever the relationship matters more than recognition.
+3. Attach dimensions to the actual geometry and put the example ID on both sides of the comparison. State how the example was chosen. A physical resize changes the length scale. Recompute the transformation and verify it at the new placement.
+4. Align transitions across columns when the contents fit. A short rule can separate a worked measurement from the full set of records. Keep color meanings local when the cases differ. Repeat specimen IDs and directional conventions. If a symbol changes meaning between studies, define it again locally.
+
 ## Build the companion at the same time
 
 Keep one source table for both figures. Persist the group, specimen, panel, raw value, transformation, unit, selection rule and plotted location. Use a specimen ID in the drawing and beside the result. Reuse that ID and its geometry in the companion. If there is a counterexample, missing control, tie, discrepancy or close decision, show what it does to the conclusion. Include illustrative extremes only with a stated rule and the full distribution.

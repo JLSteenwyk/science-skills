@@ -58,7 +58,9 @@ footer{border-top:1px solid #c5d4dc;margin-top:25px}
 <article><small>03 &nbsp; Build a paper</small><h3>Do the same units mean the same thing?</h3><p>See three related figures with shared terminology and scales. The editable input tables and project settings are in <code>study</code>.</p><a href="manuscript/index.html">Review the manuscript figures</a></article>
 </section>
 <section aria-labelledby="real"><h2 id="real">Follow a specimen across panels</h2>
-<p>These figures use public observations from the UCI Leaf and Iris collections. Open a figure to inspect the individual records.</p>
+<p>See how one observation in each study relates to the full group. Pair I-02 from the maize figure above appears again in the middle column.</p>
+<figure style="margin:0 auto 20px;max-width:970px"><a href="examples/scientific-plotting/three-studies/proof/figure.pdf"><img src="examples/scientific-plotting/three-studies/proof/figure.png" alt="Three columns connect flower widths, paired seedling heights and two leaf silhouettes to their respective data."></a>
+<figcaption><strong>Three studies on one page.</strong> Open the full figure or inspect the <a href="examples/scientific-plotting/three-studies/proof/figure.svg">editable SVG</a>, <a href="examples/scientific-plotting/three-studies/proof/records.csv">records</a> and <a href="examples/scientific-plotting/three-studies/README.md">rebuild instructions</a>.</figcaption></figure>
 <div class="grid">
 <figure><a href="examples/scientific-plotting/leaves/proof/cases/figure.pdf"><img src="examples/scientific-plotting/leaves/proof/cases/figure.png" alt="Six species with 70 individual measurements and a pair of leaf outlines for each species."></a>
 <figcaption><strong>Six cases.</strong> Find leaf 06-08. The solid diamond identifies the same specimen below the drawing. <a href="examples/scientific-plotting/leaves/proof/cases/figure.svg">Editable SVG</a></figcaption></figure>

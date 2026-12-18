@@ -2,6 +2,12 @@
 
 Browse the finished figures here. Open a study for the inputs, editable artwork and commands to rebuild it. [Use the skill](../../scientific-plotting/SKILL.md) · [Browse the illustrated atlas](atlas/) · [Download 22 practice projects](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
 
+## Three studies on one page
+
+[![Iris flowers with identical lengths, two maize seedlings sharing a pot and two oak leaves that change rank. Each case combines a measurement drawing and a different view of the whole group.](three-studies/proof/figure.png)](three-studies/)
+
+Read down a column, then check the original observations. Follow [flowers 073 and 124](iris/), [pot I, pair 02](benchmark/botany/) or [leaves 05-03 and 05-05](leaves/). [Open the comparison](three-studies/) · [PDF](three-studies/proof/figure.pdf) · [Editable SVG](three-studies/proof/figure.svg) · [Data](three-studies/proof/records.csv) · [Code](three-studies/compose.py)
+
 ## Follow one observation across two figures
 
 [![Six species with actual specimen outlines, gold convex hulls and points for 70 leaves.](leaves/proof/cases/figure.png)](leaves/)

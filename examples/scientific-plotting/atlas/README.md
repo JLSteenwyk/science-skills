@@ -1,6 +1,6 @@
 # Illustrated figures you can rebuild
 
-Pick a question, open a proof and follow one observation. Every example on this page is simulated or schematic. For real observations, see the [six-species leaf study](../leaves/), [interactive iris example](../iris/), [Darwin maize pairs](../benchmark/botany/) and [Palmer penguin study](../journals/).
+Pick a question, open a proof and follow one observation. Every example on this page is simulated or schematic. For real observations, see [three studies on one page](../three-studies/), the [six-species leaf study](../leaves/), [interactive iris example](../iris/), [Darwin maize pairs](../benchmark/botany/) and [Palmer penguin study](../journals/).
 
 **[Download all 22 editable atlas projects](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)** · [View the archive in this checkout](editable-projects.zip)
 

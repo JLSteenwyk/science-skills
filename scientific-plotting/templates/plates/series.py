@@ -46,6 +46,22 @@ def tag(p, x, y):
     return letter
 
 
+def case_header(p, box, subject, count, cue=None, height=9):
+    """Label a case with its unit. A cue receives a square in mm for the subject drawing."""
+    require(0 < height < box.h, "Reserve space for the evidence under each header.")
+    cy = box.y + height / 2
+    letter = tag(p, box.x, cy)
+    left = box.x + p.s.extent(letter, p.s.panel, True) + 2
+    right = box.x + box.w
+    if cue:
+        cue(p, Box(left, box.y, height, height))
+        left += height + 1.2
+    room = right - left - p.s.extent(count, p.s.small) - 2
+    p.text(left, cy, subject, align="left", bold=True, span=room)
+    p.text(right, cy, count, p.s.small, "right")
+    return Box(box.x, box.y + height, box.w, box.h - height)
+
+
 def bracket(p, x, end, y, label):
     """Group a set of steps or cases without implying a causal arrow."""
     center = (x + end) / 2

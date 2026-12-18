@@ -166,10 +166,11 @@ def lengths(p, groups, pair):
 
 
 @component
-def scaled_outline(p, x, y, length, width, color, organ):
+def scaled_outline(p, x, y, length, width, color, organ, mm_per_cm=SCALE):
     """Bézier tangents at the widest points fix the bounding box to the two measurements."""
-    l = length * SCALE
-    h = width * SCALE / 2
+    require(mm_per_cm > 0, "Choose a positive physical scale for both dimensions.")
+    l = length * mm_per_cm
+    h = width * mm_per_cm / 2
     a = 0.61 if organ == "petal" else 0.68
 
     def pt(u, v):

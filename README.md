@@ -65,13 +65,13 @@ The examples include seeded simulations and [illustrated studies](examples/scien
   <img src="examples/tree-comparison/output/tree_comparison.png" alt="Tree comparison: species tree and gene tree facing each other with conflicting branches highlighted" width="80%">
 </p>
 
-**[scientific-plotting](examples/scientific-plotting/)** turns a measurement into a drawing and a plot. Each panel below shows two actual leaf outlines and the full set of measurements for that species. Find **06-08** in the hawthorn panel, then follow it to the [companion figure](examples/scientific-plotting/leaves/proof/companion/figure.pdf) to see how the calculation compares with the published table.
+**[scientific-plotting](examples/scientific-plotting/)** pairs biological drawings with the observations behind them. Follow the two flowers with identical lengths, the maize pair that reverses the pattern in its pot, or the two oak leaves that exchange ranks. [See the three studies →](examples/scientific-plotting/three-studies/)
 
 <p align="center">
-  <a href="examples/scientific-plotting/leaves/"><img src="examples/scientific-plotting/leaves/proof/cases/figure.png" alt="Six species and 70 individual leaves. Blue silhouettes sit inside gold convex hulls. Diamonds identify the two illustrated leaves on each local axis." width="94%"></a>
+  <a href="examples/scientific-plotting/three-studies/"><img src="examples/scientific-plotting/three-studies/proof/figure.png" alt="Iris petal and sepal widths with counts of shared measurements, a pair of maize seedlings with differences by pot, and two measured oak outlines with all twelve ranks." width="98%"></a>
 </p>
 
-[**Explore the leaf study**](examples/scientific-plotting/leaves/) · [**Try the interactive iris plot**](examples/scientific-plotting/iris/) · [**Browse all examples**](examples/scientific-plotting/) · [**Download 22 practice projects**](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
+[**Explore 70 leaves**](examples/scientific-plotting/leaves/) · [**Try the interactive iris plot**](examples/scientific-plotting/iris/) · [**Trace a maize pair**](examples/scientific-plotting/benchmark/botany/) · [**Browse all examples**](examples/scientific-plotting/) · [**Download 22 practice projects**](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
 
 The [illustrated atlas](examples/scientific-plotting/atlas/) includes [competing receptor models](examples/scientific-plotting/atlas/#which-model-fits-the-control) and [exon, signal and protein tracks](examples/scientific-plotting/atlas/#one-locus-two-coordinate-systems). Both use simulated data. The [composition guide](scientific-plotting/references/illustrated-series.md) shows how to plan a main figure and a supplement together.
 
