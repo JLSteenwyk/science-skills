@@ -31,6 +31,16 @@ PLACEMENTS = [
 
 
 def render(root, all_profiles=False, font=None):
+    inputs = HERE.parents[1]
+    partitions = inputs / "concatenation-phylogeny/output/partitions.nex"
+    trees = inputs / "phylogenomic-data/gene_trees"
+    if not partitions.is_file() or len(list(trees.glob("gene*.treefile"))) < 50:
+        raise ValueError(
+            "The atlas checks gene trees against two other example folders. "
+            "Keep examples/concatenation-phylogeny/output/partitions.nex and "
+            "examples/phylogenomic-data/gene_trees from the checkout alongside this example. "
+            "To draw a single example without these checks, use scientific-plotting/scripts/figures.py."
+        )
     cards = {}
     count = 0
     for journal, width in PLACEMENTS if all_profiles else PLACEMENTS[:2]:
