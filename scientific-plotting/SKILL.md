@@ -7,6 +7,8 @@ description: Create, critique, or restyle scientific plots, bespoke biological i
 
 Work as both a scientific illustrator and a data analyst. Make it possible to see **what was measured, on which individual, and how that supports the finding**. Follow the user's medium, language, journal, and project conventions. For critique, locate the most consequential reading error first. For a restyle, preserve data, group identities, units, and uncertainty.
 
+This copy works independently. [Scientific Visualization Skills](https://github.com/JLSteenwyk/scientific-visualization-skills) is the home for new visualization workflows, including dedicated graphical abstract and infographic skills. Use the local tools below for existing projects.
+
 ## Plan from the evidence
 
 Inspect the actual records, images and annotations. Identify the independent unit, nested observations, pairings, denominators, exclusions, missing values and controls. Write one sentence the evidence supports. Separate any proposed explanation. Never invent measurements, specimen features, controls, precision or mechanisms to fill a layout.

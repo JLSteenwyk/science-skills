@@ -31,6 +31,8 @@
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
+**Scientific visualization has a dedicated [collection of 16 skills](https://github.com/JLSteenwyk/scientific-visualization-skills).** The [interactive gallery](https://jlsteenwyk.com/scientific-visualization-skills/) pairs each task with example figures, editable source files and a prompt. The `scientific-plotting` folder here continues to work on its own. Keep one active copy of that skill per assistant.
+
 ## Gallery
 
 The examples include seeded simulations and [illustrated studies](examples/scientific-plotting/) using real leaf, flower, maize and penguin measurements. See [`examples/`](examples/) for inputs and outputs.

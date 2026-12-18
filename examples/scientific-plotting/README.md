@@ -2,6 +2,8 @@
 
 Browse the finished figures here. Open a study for the inputs, editable artwork and commands to rebuild it. [Use the skill](../../scientific-plotting/SKILL.md) · [Browse the illustrated atlas](atlas/) · [Download 22 practice projects](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
 
+For more worked examples, open the [Scientific Visualization Skills gallery](https://jlsteenwyk.com/scientific-visualization-skills/). Compare a [penguin graphical abstract](https://jlsteenwyk.com/scientific-visualization-skills/graphical-abstract.html), a [Venus infographic](https://jlsteenwyk.com/scientific-visualization-skills/infographic.html) and a [figure audit](https://jlsteenwyk.com/scientific-visualization-skills/review-figure.html). All examples below still run from this checkout.
+
 ## Three studies on one page
 
 [![Iris flowers with identical lengths, two maize seedlings sharing a pot and two oak leaves that change rank. Each case combines a measurement drawing and a different view of the whole group.](three-studies/proof/figure.png)](three-studies/)
