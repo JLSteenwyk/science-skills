@@ -9,7 +9,7 @@
 #   PHYKIT   path to phykit >= 2.9.3        (default: phykit on PATH)
 #   THREADS  threads for IQ-TREE/diagnostics (default: 4)
 # Also needs ASTER (wastral, astral4) on PATH for the coalescent example.
-#   SKIP_R=1 skip the R plotting example
+#   SKIP_R=1 skip the R plotting examples
 set -euo pipefail
 
 EX="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -263,14 +263,24 @@ TC="$EX/tree-comparison"; rm -rf "$TC"; mkdir -p "$TC"
 echo "== scientific-plotting"
 SP="$EX/scientific-plotting"
 mkdir -p "$SP"
-( cd "$TMP" && python3 "$ROOT/scientific-plotting/templates/plot_template.py" \
-    && mv figure.pdf "$SP/figure_python.pdf" && mv figure.png "$SP/figure_python.png" )
+# Run in the scratch directory so each template can use its standalone filenames.
+render_plots() {
+  local runner=$1 extension=$2 language=$3 template stem
+  for template in plot evidence rows; do
+    stem=$template
+    if [[ "$template" == plot ]]; then stem=figure; fi
+    ( cd "$TMP"
+      "$runner" "$ROOT/scientific-plotting/templates/${template}_template.$extension"
+      mv "$stem.pdf" "$SP/${stem}_$language.pdf"
+      mv "$stem.png" "$SP/${stem}_$language.png" )
+  done
+}
+render_plots python3 py python
 if [[ "${SKIP_R:-0}" != "1" ]] && command -v Rscript >/dev/null && \
    Rscript -e 'quit(status = !all(sapply(c("ggplot2","ggpubfigs"), requireNamespace, quietly = TRUE)))' 2>/dev/null; then
-  ( cd "$TMP" && Rscript "$ROOT/scientific-plotting/templates/plot_template.R" \
-      && mv figure.pdf "$SP/figure_r.pdf" && mv figure.png "$SP/figure_r.png" )
+  render_plots Rscript R r
 else
-  echo "   (R example skipped: needs Rscript with ggplot2 and ggpubfigs)"
+  echo "   (R examples skipped: needs Rscript with ggplot2 and ggpubfigs)"
 fi
 
 echo "All examples regenerated in $EX"
