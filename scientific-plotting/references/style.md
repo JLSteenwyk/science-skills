@@ -20,6 +20,8 @@ import seaborn as sns
 from pypubfigs import friendly_pal, theme_simple
 ```
 
+The full gallery was tested with Python 3.12 and R 4.6. The spore illustration in R uses grid clipping paths, which require a capable graphics device such as Cairo.
+
 Check the project environment first. Tell the user before installing packages. Use only the packages needed for this figure.
 
 ## Palettes

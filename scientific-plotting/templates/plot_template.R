@@ -20,15 +20,34 @@ df <- data.frame(
 group_cols <- setNames(friendly_pal("ito_seven")[seq_len(nlevels(df$group))],
                        levels(df$group))
 
-# ---- Plot: show the data (box + jittered points) ----------------------------
-p <- ggplot(df, aes(x = group, y = value, fill = group)) +
-  geom_boxplot(width = 0.5, outlier.shape = NA, alpha = 0.6) +
-  geom_jitter(aes(color = group), width = 0.12, height = 0, size = 1.5, alpha = 0.8) +
+# ---- Plot: box and observations side by side ---------------------------------
+# A dot takes up roughly 1/26 of the usable height at this print size.
+# Stack close observations horizontally. Keep all measured y coordinates exact.
+point_lanes <- function(values, gap) {
+  ends <- rep(-Inf, 5)
+  lanes <- integer(length(values))
+  for (i in order(values)) {
+    lane <- which(values[i] - ends >= gap)[1]
+    if (is.na(lane)) stop("Points need more space. Widen the group or split it into panels.")
+    ends[lane] <- values[i]
+    lanes[i] <- lane - 1
+  }
+  lanes
+}
+observed <- df[!is.na(df$value), ]
+span <- diff(range(observed$value))
+gap <- if (span > 0) span / 26 else 1
+observed$lane <- ave(observed$value, observed$group, FUN = function(v) point_lanes(v, gap))
+observed$index <- as.numeric(observed$group)
+labels <- paste0(levels(df$group), "\nn = ", table(observed$group))
+p <- ggplot(observed, aes(x = index, y = value, group = group, fill = group)) +
+  geom_boxplot(width = .26, outlier.shape = NA, alpha = .6, linewidth = .32) +
+  geom_point(aes(x = index + .24 + .085*lane, color = group), size = 1.25, shape = 16) +
   scale_fill_manual(values = group_cols) +
   scale_color_manual(values = group_cols) +
-  scale_x_discrete(labels = function(x) paste0(x, "\nn = ", table(df$group[!is.na(df$value)])[x])) +
-  # plotmath superscripts render on every device (Unicode superscripts fail in pdf())
-  labs(x = NULL, y = expression("Growth rate (h"^-1*")")) +
+  scale_x_continuous(breaks = seq_along(labels) + .12, labels = labels,
+                     limits = c(.62, length(labels) + .62), expand = c(0, 0)) +
+  labs(x = NULL, y = expression("Simulated growth rate (h"^-1*")")) +
   theme_simple() +
   theme(legend.position = "none",
         axis.text.x = element_text(size = 9), axis.text.y = element_text(size = 9),
