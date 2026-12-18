@@ -39,9 +39,15 @@ p <- ggplot(rows, aes(y = y)) +
         axis.ticks = element_line(linewidth = .2), axis.ticks.length = grid::unit(.7, "mm"),
         legend.position = "none", plot.margin = margin(7, 5, 2, 37, unit = "mm"))
 
+# Compute the label and axis layout once so both devices inherit the same
+# spacing. A null device measures text without writing a separate Rplots.pdf.
+pdf(NULL, width = 89/25.4, height = 34/25.4)
+drawing <- ggplotGrob(p)
+invisible(dev.off())
+
 # Keep palette RGB values consistent across raster and vector exports.
 if (capabilities("cairo")) options(bitmapType = "cairo")
 pdf_device <- if (capabilities("cairo")) cairo_pdf else pdf
-ggsave("rows.pdf", p, device = pdf_device, width = 89, height = 34, units = "mm")
-ggsave("rows.png", p, width = 89, height = 34, units = "mm", dpi = 300, bg = "white")
+ggsave("rows.pdf", drawing, device = pdf_device, width = 89, height = 34, units = "mm")
+ggsave("rows.png", drawing, width = 89, height = 34, units = "mm", dpi = 300, bg = "white")
 message("ggplot2 ", packageVersion("ggplot2"), ", ggpubfigs ", packageVersion("ggpubfigs"))
