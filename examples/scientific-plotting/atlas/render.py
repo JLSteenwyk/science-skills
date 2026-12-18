@@ -13,9 +13,8 @@ sys.path.insert(0, str(HERE.parents[2] / "scientific-plotting/scripts"))
 import figures as fg
 import gallery
 
-LAYOUTS = [(f, None) for f in fg.FAMILIES if f != "mechanism"] + [
-    ("mechanism", design) for design in fg.DESIGNS
-]
+ORDER = ("library", "quartet", "traits", "genome", "paired", "spatial", "time", "distribution")
+LAYOUTS = [(f, None) for f in ORDER] + [("mechanism", design) for design in fg.DESIGNS]
 PLACEMENTS = [
     ("nature", 89),
     ("nature", 183),

@@ -1,0 +1,73 @@
+{
+  "tested_tree_as_reported": "f01d546e6b6f56ef45bd3a0652e84dd0da06f4e5",
+  "adjudicator": "separate AI evaluator and original synthetic test author",
+  "human_readability_assessed": false,
+  "physical_print_assessed": false,
+  "critical_errors": [],
+  "pass_threshold": 85,
+  "score_order_common": [
+    "print",
+    "delivery",
+    "reproducibility",
+    "communication"
+  ],
+  "cases": [
+    {
+      "case": 1,
+      "case_specific": [
+        20,
+        15,
+        20,
+        15
+      ],
+      "common": [
+        9,
+        7,
+        8,
+        5
+      ],
+      "score": 99,
+      "passed": true,
+      "deduction": "At print scale the 125 Hz observation nearest zero appears coincident with it. Correct numeric value disclosed."
+    },
+    {
+      "case": 2,
+      "case_specific": [
+        20,
+        16,
+        14,
+        10,
+        10
+      ],
+      "common": [
+        10,
+        7,
+        7,
+        5
+      ],
+      "score": 99,
+      "passed": true,
+      "deduction": "Generated caption and alt text fix the thermal trend in prose. Correct for the original study only."
+    },
+    {
+      "case": 3,
+      "case_specific": [
+        18,
+        18,
+        20,
+        14
+      ],
+      "common": [
+        10,
+        7,
+        7,
+        5
+      ],
+      "score": 99,
+      "passed": true,
+      "deduction": "Generated alt text fixes passing classes in prose. Correct for the original study only."
+    }
+  ],
+  "mean": 99.0,
+  "input_manifest_sha256": "74509370d9bf91953d5e9fd9c3d30af4ed5eec6cdbc4b075e65a0f7187585d36"
+}

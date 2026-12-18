@@ -354,5 +354,5 @@ def render(s, rows, opt, assets):
         + " "
         + ". ".join(peaks)
         + ("." if peaks else "")
-        + (f" {missing} measurements missing." if missing else ""),
+        + (f" Missing measurements, {missing}." if missing else ""),
     )

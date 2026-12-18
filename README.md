@@ -27,7 +27,7 @@
 | 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (one ModelFinder-selected substitution model, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
 | 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
 | ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
-| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Checks printed evidence against source records, prepares reader tests and compares revisions. | [R + Python figures](examples/scientific-plotting/) |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Reflows figures at print size, checks evidence, and coordinates manuscript-wide styles. | [Illustrated figure atlas](examples/scientific-plotting/atlas/) · [R + Python figures](examples/scientific-plotting/) |
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
@@ -71,7 +71,15 @@ The examples include simulations with fixed seeds and a plotting study using pub
   <img src="examples/scientific-plotting/spores_python.png" alt="Schematic gills and pores, measured spore dimensions, and numbered length-to-width ratios for eight simulated fruiting bodies. G3 spore 2 has a ratio of 2.00." width="90%">
 </p>
 
+**[Explore the illustrated figure atlas](examples/scientific-plotting/atlas/)** with six runnable families, editable biological drawings and a searchable offline gallery. In this simulated time series, find the missed visit in L2 and the late decline in L3. Compare the [89 mm](examples/scientific-plotting/atlas/proofs/time-89.pdf) and [183 mm](examples/scientific-plotting/atlas/proofs/time-183.pdf) placements.
+
+<p align="center">
+  <img src="examples/scientific-plotting/atlas/proofs/time-183.png" alt="Leaf development, cohort median and separate individual trajectories with a gap in L2 and a late decline in L3." width="85%">
+</p>
+
 **The same evidence at two widths.** In 342 penguin records, the association between bill length and depth changes sign when species are pooled. The [publication example](examples/scientific-plotting/journals/) includes editable drawings, a data-only version, and a check that reads every plotted coordinate back from the PDF. Compare the [183 mm figure](examples/scientific-plotting/journals/bills_nature.pdf) with the [89 mm version](examples/scientific-plotting/journals/bills_nature_compact.pdf).
+
+**[Follow a measurement from plant to plot](examples/scientific-plotting/benchmark/botany/)** in Darwin’s maize table. Compare the [illustrated proof](examples/scientific-plotting/benchmark/botany/placement/maize.pdf) with the [measurement-only version](examples/scientific-plotting/benchmark/botany/placement/measurements.pdf). The [four evaluation cases](examples/scientific-plotting/benchmark/) include the original briefs, evidence checks, first results and revisions.
 
 **[Test what the drawing adds](examples/scientific-plotting/reader-study/)** with two matched proofs of ten simulated fish. The [proof review](scientific-plotting/references/proof-review.md) checks visible marks and companion text, prepares offline reader sheets and highlights changes between revisions.
 
@@ -113,6 +121,9 @@ Claude loads a skill automatically when a request matches it. You can also call 
 > /tree-comparison which branches differ between concat.treefile and species_tree.tre?
 > /scientific-plotting illustrate the cap surfaces and connect each spore in measurements.csv to its length-to-width ratio
 > /scientific-plotting diagram the two RNA forms and plot pooled and per-plant inclusion from counts.csv
+> /scientific-plotting show every gene in quartets.csv under its topology and alignment length at both 89 mm and 183 mm
+> /scientific-plotting compare three compositions for the mechanism and its control using predictions.csv, then explain your choice
+> /scientific-plotting apply the condition names, colors and measurement scales from style.json across these figures
 > /scientific-plotting review Fig2.pdf and its caption at 89 mm for Nature and check the result against measurements.csv
 > /scientific-plotting compare the revised Fig2.pdf, caption and alt text with the reviewed copies and explain changes beyond the requested relabeling
 > /scientific-plotting test whether this anatomy panel helps readers recover the measurement without changing the data plot
@@ -158,11 +169,14 @@ science-skills/
 │       └── compare_trees.py          # branch-by-branch comparison, tanglegram figure
 ├── scientific-plotting/
 │   ├── SKILL.md                    # figure design, interpretation and export
+│   ├── agents/                     # display name and sample invocation for Codex
+│   ├── requirements.txt            # Python renderer and proof checks
 │   ├── references/                 # drawing, observations, journal profiles and evidence review
-│   ├── scripts/                    # preflight, evidence checks, reader tests and proof comparison
-│   ├── assets/                     # standalone reader sheet template
+│   ├── scripts/                    # figure and manuscript builders, evidence checks and reader tests
+│   ├── assets/                     # offline reader sheet and interactive proof gallery
 │   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
 │   └── templates/
+│       ├── plates/                  # adaptive layouts, editable drawings and sample inputs
 │       ├── bills/                   # Palmer measurements, illustration and journal layouts
 │       ├── spores/                  # illustrated plate, drawing helpers and simulated CSV
 │       ├── evidence_template.{R,py} # tissue samples, RNA forms and paired read counts
@@ -194,17 +208,15 @@ Each skill only needs the tools for its own task.
 | concatenation-phylogeny | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), [IQ-TREE](https://iqtree.github.io/) ≥ 2.2 (3 recommended), Python with `matplotlib` and `pypubfigs` |
 | coalescent-species-tree | [ASTER](https://github.com/chaoszhang/ASTER) (`wastral`, `astral4`), Python with `matplotlib` and `pypubfigs` |
 | tree-comparison | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `matplotlib` and `pypubfigs` |
-| scientific-plotting | R with `ggplot2`, `ggpubfigs` and a clipping-capable device for the spore insets, or Python ≥ 3.12 with `matplotlib`, `pypubfigs`, `numpy`, `pandas`, and `seaborn` ≥ 0.13 |
+| scientific-plotting | R with `ggplot2`, `ggpubfigs` and a clipping-capable device for the spore insets, or Python ≥ 3.12 with the [renderer dependencies](scientific-plotting/requirements.txt). The atlas and R bridge use the Python renderer. |
 
 ```bash
 # phylogenetics
 conda install -c bioconda mafft clipkit iqtree aster
 # ortholog screening and gene-wise diagnostics
 pip install -U "phykit>=2.10.1" pypubfigs pandas matplotlib biopython
-# plotting (Python)
-pip install pypubfigs matplotlib numpy pandas "seaborn>=0.13"
-# Optional PDF preflight, reader tests, proof comparison and color vision simulations
-pip install "pymupdf>=1.25.3" numpy colorspacious
+# plotting and proof checks, from the root of the repository with Python 3.12 or newer
+python -m pip install -r scientific-plotting/requirements.txt
 ```
 ```r
 # plotting (R)

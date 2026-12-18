@@ -216,10 +216,17 @@ def render(style, rows, opt, assets):
         p.text(left + width / 2, top + h + 2.5 + 1.72 * (len(t.splitlines()) - 1), t)
         p.text(left + width / 2, top + h + foot - 3.7, f"n = {len(vector)}", style.small)
         left += width
-        summaries.append(f"{named[i]} has {len(vector)} observations with median {num(median, 4)}")
+        summaries.append(f"{named[i]} has a median of {num(median, 4)} (n = {len(vector)})")
     caption = (
         f"{title} by group. The boxes span the first and third quartiles with medians marked. Whiskers reach the most extreme values within 1.5 interquartile ranges. Horizontal offsets separate observations. "
         + ("Multipliers give counts at exactly equal values. " if combined else "")
         + f"The plot includes {len(xs)} of {len(rows)} observations after excluding missing values."
     )
-    return p, caption, f"{title}. " + ". ".join(summaries) + f". Missing values excluded, {absent}."
+    return (
+        p,
+        caption,
+        f"{title}. "
+        + ". ".join(summaries)
+        + "."
+        + (f" Missing values excluded, {absent}." if absent else ""),
+    )

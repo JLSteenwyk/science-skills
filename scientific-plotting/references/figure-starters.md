@@ -17,6 +17,10 @@ On Windows use `py -3.12 -m venv .venv` and `.venv\Scripts\python.exe` in place 
 
 Open `first-proof/figure.pdf` at its intended size. Look at the incomplete unit, the counts and the direction of the difference. Compare `units.csv` with `records.csv`. The SVG has editable text and named groups. Every generated folder is new. Use another name for revisions.
 
+### If you have the offline example gallery
+
+Choose **Download editable project**, unzip it and open `START-HERE.txt`. The included recipe works with `scripts/paper.py`. The gallery’s data examples use simulated records, and the library contains named, editable drawings. Each portable project has the selected width. Build it unchanged once, then edit a copy. For project-wide changes see [manuscript styles](manuscripts.md).
+
 ## Replace the example
 
 1. Run `python "$S/scripts/paper.py" init my-study --family paired`. See [Manuscripts](manuscripts.md) for the multi-figure version. Open `my-study/paired.csv` and `paired.json` together.
@@ -29,7 +33,7 @@ python "$S/scripts/figures.py" paired --data my-study/paired.csv \
   --settings my-study/paired.json --journal nature --width-mm 89 --out revision-1
 ```
 
-UTF-8 CSV and tab-delimited `.tsv` files use one header row. Extra columns stay in the original file. Map the required columns in settings. Retain any additional fields that change the interpretation in the script and explanation. Blank and `NA` denote missing quantitative values where supported. Zero stays zero. Duplicate keys, non-finite values, clipped ranges and unknown options stop the build. Do not invent replacement data or silently accept a dropped row.
+UTF-8 CSV and tab-delimited `.tsv` files use one header row. Extra columns stay in the original file. Map the required columns in settings. Retain any additional fields that change the interpretation in the script and explanation. Blank and `NA` denote missing quantitative values where supported. Zero stays zero. Duplicate keys, non-finite values, clipped ranges and unknown options stop the build. Do not invent replacement data or silently accept a dropped row. The renderer checks for whole copies of the demonstration rows even after sorting or header mapping, and for a copy of the calibration image with identical pixels. Partial copies or edited simulations can escape these checks. Confirm actual provenance before changing the simulation status.
 
 For a table with `plant,visit,leaf,width_mm` use a settings file like this. Condition order always matters.
 

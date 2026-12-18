@@ -87,9 +87,9 @@ distribution <- function(df, width=89, ylab="Value", large=FALSE) {
   if (any(m$count>1)) message("Multipliers indicate exact ties. The boxes use every nonmissing observation.")
   p <- ggplot(layout$values,aes(x=box,y=value,group=group,fill=group)) +
     geom_boxplot(width=4.5,outlier.shape=NA,alpha=.48,linewidth=.3) +
-    geom_point(data=m[m$count==1,,drop=FALSE],aes(x=x,color=group),size=if (large) 3.2 else 1.55,shape=16,stroke=0) +
+    (if (any(m$count==1)) geom_point(data=m[m$count==1,,drop=FALSE],aes(x=x,color=group),size=if (large) 3.2 else 1.55,shape=16,stroke=0)) +
     geom_text(data=m[m$count>1,,drop=FALSE],aes(x=x,label=paste0("×",count)),size=2.4) +
-    scale_fill_manual(values=cols) + scale_color_manual(values=cols) +
+    scale_fill_manual(values=cols) + (if (any(m$count==1)) scale_color_manual(values=cols)) +
     scale_x_continuous(limits=c(0,area),breaks=layout$centers,labels=labels,expand=c(0,0)) +
     scale_y_continuous(limits=limits,breaks=breaks,labels=tick_text,expand=c(0,0)) +
     labs(x=NULL,y=ylab) + theme_simple() +
@@ -146,7 +146,10 @@ run_template <- function(args) {
   for (device in c("pdf","png")) {
     if (device=="pdf") {
       maker <- if(capabilities("cairo")) cairo_pdf else pdf
-      maker("figure.pdf",width=width/25.4,height=obj$height/25.4)
+      # These devices quantize page dimensions to whole points. Round instead of truncating.
+      inches <- function(mm) (round(mm*72/25.4)+1e-6)/72
+      maker("figure.pdf",width=inches(width),height=inches(obj$height))
+      message(sprintf("PDF page %.2f mm wide. Place at %.2f mm in the manuscript.",inches(width)*25.4,width))
     } else png("figure.png",width=width,height=obj$height,units="mm",res=300)
     tryCatch(obj$draw(), finally=dev.off())
   }

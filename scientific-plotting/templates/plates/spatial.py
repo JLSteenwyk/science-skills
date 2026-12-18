@@ -104,7 +104,15 @@ def read_field(opt, assets):
             and "transparency" not in f.info,
             "This template accepts one opaque, upright 8-bit grayscale PNG or TIFF field. Retain original acquisition files. Adapt for other formats without silently converting them.",
         )
-        return np.asarray(f).copy()
+        image = np.asarray(f).copy()
+    # An exported gallery field can be recompressed or renamed and remain a simulation.
+    if not assets["simulated"] and image.shape == (1500, 2400):
+        with Image.open(io.BytesIO(target())) as teaching:
+            require(
+                not np.array_equal(image, np.asarray(teaching)),
+                "The image matches the simulated calibration field. Replace the field or mark it simulated.",
+            )
+    return image
 
 
 def vector(opt, key, n, kind):

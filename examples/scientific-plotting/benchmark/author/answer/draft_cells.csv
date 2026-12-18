@@ -1,0 +1,17 @@
+reference,mapped,points,column_n,draft_pct
+Sand,Sand,222,250,88.8
+Sand,Gravel,5,124,4.0
+Sand,Mud,2,60,3.3
+Sand,Bedrock,1,30,3.3
+Gravel,Sand,12,250,4.8
+Gravel,Gravel,109,124,87.9
+Gravel,Mud,0,60,0.0
+Gravel,Bedrock,4,30,13.3
+Mud,Sand,9,250,3.6
+Mud,Gravel,2,124,1.6
+Mud,Mud,58,60,96.7
+Mud,Bedrock,1,30,3.3
+Bedrock,Sand,7,250,2.8
+Bedrock,Gravel,8,124,6.5
+Bedrock,Mud,0,60,0.0
+Bedrock,Bedrock,24,30,80.0

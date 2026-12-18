@@ -1,13 +1,18 @@
 """Exercise source checks, adaptive layouts, proof bundles and the manuscript audit."""
 
+import base64
 import copy
 import csv
+import io
 import json
+import re
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 from xml.etree import ElementTree as ET
+
+import pymupdf
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2] / "scientific-plotting/scripts"))
@@ -30,6 +35,58 @@ class Atlas(unittest.TestCase):
         filename = self.root / f"{family}.csv"
         fg.save_rows(filename, rows)
         return {"data": filename, "settings": fg.sample(family)}
+
+    def test_prose_tracks_counterexamples_and_missing_values(self):
+        # Change a conclusion on a copy. Check the exported prose, not just the joined data.
+        def reverse(rows):
+            for r in rows:
+                if r["value"] != "NA":
+                    r["value"] = str(30 - float(r["value"]))
+                elif r["id"] == "L2":
+                    r["value"] = "16"
+
+        baseline = fg.build("time", width=89)[3]
+        self.assertIn("L3 falls from 14 to 11 as the median rises", baseline)
+        self.assertIn("L2 at 5", baseline)
+        updated = self.data("time", reverse)
+        out = self.root / "opposite"
+        fg.render(out, "time", width=89, **updated)
+        alt = (out / "figure.alt.txt").read_text(encoding="utf-8").strip()
+        self.assertIn("L3 rises from 16 to 19 as the median falls", alt)
+        self.assertNotIn("median rises", alt)
+        self.assertNotIn("L2 at 5", alt)
+        self.assertNotIn("Crosses", (out / "figure.caption.txt").read_text(encoding="utf-8"))
+        with pymupdf.open(out / "figure.pdf") as doc:
+            self.assertEqual(doc.metadata["subject"], alt)
+        self.assertEqual(ET.parse(out / "figure.svg").find("{*}desc").text, alt)
+        updated["settings"]["options"]["max_gap"] = 1
+        self.assertNotIn("as the median", fg.build("time", **updated)[3])
+
+    def test_sign_precision_and_unit_names(self):
+        def tiny_change(rows):
+            for r in rows:
+                if r["unit"] == "P5" and r["condition"] == "late":
+                    r["value"] = "11.9999"
+
+        baseline = fg.build("paired")[3]
+        self.assertIn("(P5) unchanged", baseline)
+        edited = self.data("paired", tiny_change)
+        page, _, _, alt, *_ = fg.build("paired", **edited)
+        self.assertIn("(P3, P5) decreased", alt)
+        self.assertIn(
+            "−0.0001",
+            [
+                item.get_text()
+                for item in page.fig.findobj()
+                if isinstance(item, fg.matplotlib.text.Text)
+            ],
+        )
+        cfg = fg.sample("distribution")
+        cfg["options"].update(label="Simulated DNA copies", unit="nM")
+        _, _, caption, alt, *_ = fg.build("distribution", cfg)
+        self.assertIn("DNA copies (nM)", caption)
+        self.assertIn("The boxes", caption)
+        self.assertNotIn("Simulated example. Simulated", alt)
 
     def test_joins_and_structure(self):
         cases = [
@@ -63,6 +120,45 @@ class Atlas(unittest.TestCase):
         cfg.write_text('{"unit":"mm","unit":"cm"}')
         with self.assertRaisesRegex(ValueError, "Repeated"):
             fg.json_file(cfg)
+
+    def test_repackaging_examples_does_not_turn_them_into_measurements(self):
+        # A spreadsheet export can change row order, encoding, names and line endings.
+        import distribution
+        import spatial
+        from PIL import Image
+
+        for family in (
+            "traits",
+            "genome",
+            "time",
+            "mechanism",
+            "paired",
+            "quartet",
+            "distribution",
+        ):
+            with self.subTest(family=family):
+                if family == "distribution":
+                    records = distribution.demo()
+                else:
+                    with (fg.INPUT / (family + ".csv")).open() as stream:
+                        records = list(csv.DictReader(stream))
+                columns = {name: f"col_{name}" for name in records[0]}
+                target = self.root / f"{family}.tsv"
+                with target.open("w", encoding="utf-8-sig", newline="") as stream:
+                    writer = csv.writer(stream, delimiter="\t")
+                    writer.writerow(columns.values())
+                    writer.writerows(r.values() for r in reversed(records))
+                with self.assertRaisesRegex(ValueError, "bundled simulation"):
+                    fg.build(family, {"columns": columns, "simulated": False}, data=target)
+        path = self.root / "field.tif"
+        with Image.open(io.BytesIO(spatial.target())) as im:
+            im.save(path)
+        opt = fg.sample("spatial")
+        opt["simulated"] = False
+        opt["options"]["image"] = path.name
+        fake = self.data("spatial", lambda rows: rows[0].update(id="renamed"))
+        with self.assertRaisesRegex(ValueError, "simulated calibration"):
+            fg.build("spatial", opt, data=fake["data"])
 
     def test_ambiguous_and_mapped_input(self):
         source = self.root / "records.tsv"
@@ -202,6 +298,22 @@ class Atlas(unittest.TestCase):
             self.assertNotIn("integrated.pdf", html)
             self.assertNotIn("SHA-256", html)
             self.assertNotIn("@WIDTH@", html)
+        dimensions = set()
+        for line in (sealed / "key.txt").read_text().splitlines()[3:]:
+            letter, filename, _, digest = line.split()
+            path = root / filename
+            self.assertEqual(fg.sha(path), digest)
+            html = (sealed / (letter + ".html")).read_text()
+            png = re.search(r'base64,([^"]+)', html).group(1)
+            image = pymupdf.Pixmap(base64.b64decode(png))
+            dimensions.add((image.width, image.height))
+            with pymupdf.open(path) as doc:
+                z = 300 / 72
+                page = doc[0].get_pixmap(matrix=pymupdf.Matrix(z, z), alpha=False, annots=True)
+                self.assertEqual(image.width, page.width)
+                a = (image.height - page.height) // 2 * image.stride
+                self.assertEqual(image.samples[a : a + page.height * page.stride], page.samples)
+        self.assertEqual(len(dimensions), 1)
         self.assertEqual(len({fg.sha(root / k / "figure.pdf") for k in fg.DESIGNS}), 3)
         self.assertEqual(len({fg.sha(root / k / "records.csv") for k in fg.DESIGNS}), 1)
 

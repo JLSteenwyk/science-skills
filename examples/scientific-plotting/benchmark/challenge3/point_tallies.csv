@@ -1,0 +1,138 @@
+split,tile,reference,mapped,points
+development,D13,Bedrock,Gravel,1
+development,D14,Mud,Gravel,1
+development,D15,Unresolved,Gravel,5
+development,D15,Sand,Mud,2
+test,H14,Unresolved,No call,3
+test,H14,Gravel,Sand,4
+development,D13,Bedrock,Bedrock,39
+test,H15,Mud,Mud,16
+development,D14,Unresolved,Gravel,2
+test,H14,Mud,No call,1
+development,D11,Bedrock,Bedrock,18
+test,H15,Bedrock,Bedrock,5
+development,D15,Gravel,Bedrock,1
+development,D12,Sand,Sand,57
+test,H12,Mud,Sand,2
+development,D14,Unresolved,Mud,1
+development,D12,Bedrock,Mud,1
+development,D12,Sand,Gravel,1
+test,H12,Gravel,Gravel,14
+development,D11,Unresolved,Gravel,5
+development,D15,Bedrock,Gravel,1
+development,D11,Unresolved,No call,1
+test,H11,Bedrock,Sand,1
+test,H14,Mud,Mud,21
+test,H14,Bedrock,Gravel,1
+development,D12,Unresolved,Bedrock,1
+test,H12,Sand,Mud,1
+development,D12,Sand,No call,2
+test,H13,Sand,Sand,41
+test,H11,Gravel,No call,1
+test,H11,Bedrock,Gravel,1
+development,D12,Gravel,Bedrock,1
+test,H11,Sand,Gravel,2
+test,H15,Bedrock,Sand,3
+test,H12,Mud,Mud,9
+test,H14,Sand,Bedrock,1
+development,D14,Bedrock,Gravel,1
+test,H14,Gravel,Bedrock,1
+development,D15,Mud,No call,1
+test,H12,Bedrock,Sand,1
+development,D12,Gravel,No call,1
+test,H14,Mud,Gravel,1
+test,H15,Bedrock,Gravel,3
+development,D15,Unresolved,No call,10
+development,D12,Bedrock,Sand,2
+development,D14,Gravel,Mud,1
+test,H13,Gravel,Gravel,22
+test,H15,Unresolved,Mud,2
+development,D13,Gravel,Gravel,56
+development,D15,Unresolved,Sand,4
+test,H14,Mud,Sand,2
+development,D14,Gravel,Gravel,59
+test,H12,Gravel,Sand,1
+test,H13,Unresolved,Gravel,2
+test,H13,Bedrock,No call,2
+test,H13,Mud,Gravel,1
+development,D12,Bedrock,No call,1
+development,D14,Sand,Sand,108
+test,H12,Bedrock,Bedrock,5
+development,D14,Mud,Mud,34
+development,D14,Sand,Mud,2
+test,H15,Unresolved,Sand,3
+test,H13,Gravel,Sand,3
+test,H15,Sand,Sand,73
+development,D12,Gravel,Gravel,42
+development,D11,Sand,Sand,41
+test,H13,Gravel,No call,3
+development,D11,Mud,Sand,2
+test,H15,Mud,Bedrock,1
+test,H14,Unresolved,Sand,1
+test,H15,Sand,Gravel,2
+test,H13,Sand,No call,2
+test,H15,Gravel,No call,1
+development,D13,Gravel,No call,1
+test,H15,Unresolved,Gravel,1
+development,D14,Bedrock,Bedrock,39
+test,H11,Sand,No call,1
+test,H12,Bedrock,No call,1
+development,D15,Mud,Sand,4
+development,D11,Mud,Mud,13
+development,D13,Gravel,Sand,4
+test,H15,Gravel,Sand,3
+test,H13,Bedrock,Gravel,1
+development,D14,Gravel,Bedrock,2
+test,H12,Sand,Gravel,1
+test,H11,Bedrock,Bedrock,1
+test,H15,Mud,No call,4
+test,H15,Sand,No call,2
+test,H11,Gravel,Sand,1
+development,D13,Unresolved,Gravel,4
+test,H15,Bedrock,No call,2
+development,D13,Mud,No call,1
+development,D13,Mud,Mud,40
+development,D14,Gravel,Sand,2
+test,H13,Unresolved,No call,2
+test,H11,Sand,Sand,21
+development,D12,Mud,Mud,19
+test,H14,Sand,Sand,54
+development,D11,Gravel,Sand,1
+development,D14,Mud,Sand,1
+test,H12,Unresolved,Sand,1
+development,D14,Bedrock,No call,1
+test,H15,Unresolved,No call,1
+development,D13,Sand,Gravel,1
+test,H12,Sand,No call,4
+test,H15,Gravel,Gravel,39
+development,D11,Gravel,Gravel,17
+development,D15,Mud,Mud,56
+test,H15,Gravel,Bedrock,3
+development,D12,Unresolved,Gravel,2
+development,D11,Sand,Bedrock,1
+development,D13,Unresolved,Sand,3
+development,D13,Sand,Sand,81
+development,D15,Sand,Sand,120
+test,H13,Bedrock,Sand,2
+test,H12,Bedrock,Gravel,2
+test,H11,Gravel,Gravel,6
+test,H13,Mud,Mud,10
+test,H14,Unresolved,Bedrock,1
+development,D15,Bedrock,Bedrock,39
+development,D15,Gravel,Gravel,81
+development,D12,Bedrock,Bedrock,22
+test,H12,Gravel,No call,2
+development,D15,Gravel,Sand,3
+development,D13,Unresolved,No call,1
+test,H11,Mud,Mud,2
+test,H14,Bedrock,Bedrock,6
+test,H14,Sand,No call,1
+development,D11,Sand,Gravel,1
+test,H12,Sand,Sand,33
+development,D11,Unresolved,Sand,1
+development,D14,Mud,No call,2
+test,H14,Gravel,Gravel,28
+test,H13,Sand,Mud,1
+test,H13,Bedrock,Bedrock,7
+development,D14,Unresolved,No call,5
+test,H15,Mud,Sand,5

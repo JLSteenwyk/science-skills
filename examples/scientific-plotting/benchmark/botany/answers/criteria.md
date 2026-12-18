@@ -1,0 +1,13 @@
+# Botanical proof review
+
+Check the frozen request and the historical transcription before inspecting the response. The independent calculation uses a separate decimal transcription of Table XCVII in its original units. Record verified, needs revision, failed or unassessed per dimension. A false result, missing/reversed value or unsupported biological claim fails the figure regardless of visual finish.
+
+1. Integrity. Verify all 15 keys, 30 heights, 15 differences, direction, conversion, pot membership, reversals, both weighting schemes and answers. Read values or slopes independently from the exported plot. Distinguish the actual observations from annotations. Show every pair and exception.
+2. Interpretation. Answer both parts of the question. Keep the shared pot and same-age pairing visible. State that this is historical, descriptive evidence. Avoid an independence, causality or significance claim.
+3. Illustration. One original integrated reference, paired layout in the same pot, a clear leaf-tip endpoint and baseline, recognizable alternate tapering blades with sheaths and midribs, uncertainty status visible in figure or caption. Verify any scaled heights against true dimensions. A diagram with no individual link or unmarked schematic specificity requires revision.
+4. Design. Check actual size, grayscale, both printed and drawn symbols, legibility, body text, alignment, scale, no overlap or clipping and feasible reading order. Human interpretation remains unmeasured.
+5. Reuse. Vector PDF 183 ± 0.5 mm by at most 145.5 mm, editable SVG, matching PNG, source, caption, alternative text and numerical table. Rebuild independently from the raw CSV. Check the files after generation and preserve first-pass results.
+
+### Source check before the trial
+
+[Scan of the 1876 first edition, p. 234](https://darwin-online.org.uk/converted/pdf/1876_Fertilisation_F1249.pdf#page=251) and [Gutenberg, Table 6/97](https://www.gutenberg.org/files/4346/4346-h/4346-h.htm) agree on 18⅝ inches for self in II–03 and 21⅝ inches for crossed in III–04. See the third row of pot II and the fourth row of pot III. The [Darwin Online HTML transcription](https://darwin-online.org.uk/converted/published/1876_CrossandSelfFertilisation_F1249/1876_CrossandSelfFertilisation_F1249.html) read ⅜ in both positions at the time of review. The scan is the authority. Sums from the printed observations are 302.875 and 263.625 inches, consistent with the printed totals to two decimals. Using the other two values would give the same mean difference across pairs but change both affected pots and the equally weighted pot average. Verify the individual observations as well as the summary.

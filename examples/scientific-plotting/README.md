@@ -2,9 +2,19 @@
 
 The four R and Python starters below use simulated data and original vector drawings. Both R and Python produce a print PDF and a 300 dpi PNG. [Regenerate the figures](#reproduce-the-examples) or [open the skill](../../scientific-plotting/SKILL.md).
 
+**[Open the illustrated figure atlas →](atlas/)** Choose among six scientific figure families, adapt the editable drawings, compare three designs and trace individual marks across print widths. Start from a table in Python or R, or build a coordinated set of manuscript figures.
+
+**[Follow a real plant measurement →](benchmark/botany/)** A young maize pair in a shared pot illustrates the exception that changes the mean. Compare [illustrated](benchmark/botany/placement/maize.pdf) and [measurement-only](benchmark/botany/placement/measurements.pdf) proofs or run the [four evaluation cases](benchmark/).
+
 **[Explore the real-data journal example →](journals/)** Follow 342 penguin measurements from bill landmarks to individual points, a reversal in the pooled association and checks by breeding season. Compare full-width and single-column PDFs and verify the marks in the exported file.
 
 **[Does the illustration help? →](reader-study/)** Compare two matched proofs of the same simulated fish measurements. Prepare independent reader sheets, check signed differences and see how to detect an observation covered in the final PDF.
+
+## From a leaf tip to a signed difference
+
+![Maize pair I–02 beside 15 height comparisons and their pot means. The crossed plant is shorter in only two pairs.](benchmark/botany/proof/figure.png)
+
+This [historical case](benchmark/botany/) uses the height of an actual pair for the two tip guides. Find the two negative differences. In which pot does the negative difference reverse the group mean? Compare the [measurement-only figure](benchmark/botany/placement/measurements.pdf) and check the [exact values](benchmark/botany/proof/differences.csv).
 
 ## From mushroom anatomy to individual spores
 
@@ -64,7 +74,7 @@ These previews use the general defaults. For a journal-sized distribution, run e
 | ![R growth rates by treatment](figure_r.png) | ![Python growth rates by treatment](figure_python.png) |
 | [plot_template.R](../../scientific-plotting/templates/plot_template.R) · [PDF](figure_r.pdf) | [plot_template.py](../../scientific-plotting/templates/plot_template.py) · [PDF](figure_python.pdf) |
 
-**Simulated growth rates.** Each group has 20 individual observations. Close points stack beside the box, retaining their measured vertical positions. Boxes span the first and third quartiles with the median marked inside. Whiskers extend to the most extreme observations within 1.5 interquartile ranges of the box. Both versions use `ito_seven`. The random draws differ between languages.
+**Simulated growth rates.** Each group has 20 individual observations. Close points stack beside the box, retaining their measured vertical positions. Boxes span the first and third quartiles with the median marked inside. Whiskers extend to the most extreme observations within 1.5 interquartile ranges of the box. Both versions use `ito_seven`. The random draws differ between languages. The native R PDF device rounds the page to a whole point. Use the reported intended width in the final document.
 
 ## Reproduce the examples
 
@@ -81,4 +91,4 @@ Run [render.sh](render.sh) from the repository root to generate the four simulat
 bash examples/scientific-plotting/render.sh /path/to/output
 ```
 
-For all R examples use ggplot2, ggpubfigs and base R's grid graphics. The spore insets need a device with clipping paths, such as a current Cairo device. Python uses matplotlib, pypubfigs, NumPy, pandas and seaborn. See [installation and palette choices](../../scientific-plotting/references/style.md). Cite [Steenwyk and Rokas (2021)](https://doi.org/10.1128/MRA.00871-21) for the palettes and themes in either language and the [plotting libraries](../../scientific-plotting/references.bib) used.
+For all R examples use ggplot2, ggpubfigs and base R's grid graphics. The spore insets need a device with clipping paths, such as a current Cairo device. For the Python examples use the [renderer dependencies](../../scientific-plotting/requirements.txt), including PyMuPDF for print checks. See [installation and palette choices](../../scientific-plotting/references/style.md). Cite [Steenwyk and Rokas (2021)](https://doi.org/10.1128/MRA.00871-21) for the palettes and themes in either language and the [plotting libraries](../../scientific-plotting/references.bib) used.

@@ -1,0 +1,1 @@
+Shoreline classification on the synthetic test set. The map correctly classified 413/491 (84.1%) held-out points with resolved references. Row percentages include all 27 abstentions (No call). Only sand (92.5%) and gravel (82.6%) met the 80% recall criterion. Recall was lower for mud (77.3%) and bedrock (54.5%).

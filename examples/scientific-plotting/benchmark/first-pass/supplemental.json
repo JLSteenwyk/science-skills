@@ -1,0 +1,16 @@
+{
+  "2": {
+    "transformation": "exchange T2 and T5 series",
+    "generated_excerpts": {
+      "caption.txt": "Temperature response of glass to one simulated infrared pulse. (a) Arrows show normal incidence on the left face. Only depth is to scale. (b) Shading marks the 180 s exposure. After correction for the 13 s logger lead, each trace shows the change from its own median over the 90 s before switch-on. Lines join unsmoothed readings at most 25 s apart. Sampled peaks (larger symbols) were smaller and later with depth, from T5 (5.00 °C at 483 s) to T8 (8.13 °C at 206 s) to T2 (15.30 °C at 178 s). Gaps may conceal higher peaks. One run cannot establish repeatability.\n",
+      "alt.txt": "The left face of a 30 mm glass slab receives infrared light, and room air contacts the right face. A circle marks T5 at 2 mm. A square marks T8 at 10 mm. A triangle marks T2 at 24 mm. Three aligned traces span −90 to 900 seconds. The lamp is on from 0 to 180 seconds. Sampled peaks are smaller and later with depth in this simulation, from T5 (5.00 °C at 483 s) to T8 (8.13 °C at 206 s) to T2 (15.30 °C at 178 s). The traces converge toward the end of the run. T5 has a gap of 42 s. T8 has gaps of 79 s and 42 s. T2 has gaps of 46 s and 42 s.\n"
+    }
+  },
+  "3": {
+    "transformation": "relabel Sand and Mud consistently on both axes",
+    "generated_excerpts": {
+      "matrix.alt.txt": "Confusion matrix of synthetic test points. Rows group points by reference shore type, columns by map output, including 27 no calls. Darker blue indicates a larger share of the row. The diagonal gives recall for sand 58/75 (77.3%), gravel 109/132 (82.6%), mud 222/240 (92.5%), bedrock 24/44 (54.5%). Only sand and gravel reached 80%. The map classified 413/491 (84.1%) points correctly overall.\n",
+      "matrix.caption.txt": "Shoreline classification on the synthetic test set. The map correctly classified 413/491 (84.1%) held-out points with resolved references. Row percentages include all 27 abstentions (No call). Only gravel (82.6%) and mud (92.5%) met the 80% recall criterion. Recall was lower for sand (77.3%) and bedrock (54.5%).\n"
+    }
+  }
+}

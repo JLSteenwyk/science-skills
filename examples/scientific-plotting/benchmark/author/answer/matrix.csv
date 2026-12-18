@@ -1,0 +1,21 @@
+reference,mapped,points,row_n,row_pct
+Sand,Sand,222,240,92.500000000
+Sand,Gravel,5,240,2.083333333
+Sand,Mud,2,240,0.833333333
+Sand,Bedrock,1,240,0.416666667
+Sand,No call,10,240,4.166666667
+Gravel,Sand,12,132,9.090909091
+Gravel,Gravel,109,132,82.575757576
+Gravel,Mud,0,132,0.000000000
+Gravel,Bedrock,4,132,3.030303030
+Gravel,No call,7,132,5.303030303
+Mud,Sand,9,75,12.000000000
+Mud,Gravel,2,75,2.666666667
+Mud,Mud,58,75,77.333333333
+Mud,Bedrock,1,75,1.333333333
+Mud,No call,5,75,6.666666667
+Bedrock,Sand,7,44,15.909090909
+Bedrock,Gravel,8,44,18.181818182
+Bedrock,Mud,0,44,0.000000000
+Bedrock,Bedrock,24,44,54.545454545
+Bedrock,No call,5,44,11.363636364

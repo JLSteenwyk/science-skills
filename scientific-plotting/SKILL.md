@@ -24,7 +24,7 @@ For publication or substantive critique, use [Evidence review](references/eviden
 
 1. Give each panel one job. Try a mechanism above aligned tests, a detail beside each row, or a shared coordinate axis. Use short sentence-case headings and bold lowercase **a**, **b**, **c** in reading order unless the venue specifies otherwise. Omit redundant headings.
 2. Draw the relevant view of this subject. Build the silhouette, internal landmarks and local detail from the supplied evidence or checked references. Write a reusable drawing function. Use its landmarks to attach leaders, measurement brackets, insets or simplified copies. Keep corresponding features aligned across views. Distinguish scaled geometry from schematic context.
-3. Preserve individual variation. Build marks, illustrations, counts and summaries from the same keyed records. Show exceptions, ties, missingness and important controls. Put values or denominators where they help the reader check a comparison.
+3. Preserve individual variation. Build marks, illustrations, counts and summaries from the same keyed records. Show exceptions, ties, missingness and important controls. If a point or interval end appears to touch a consequential threshold at print size, preserve its position and state the comparison with adequate precision. Put values or denominators where they help the reader check a comparison.
 4. Distinguish observation from inference locally. For example, draw measured forms solid and proposed products dashed with a nearby explanation. Give every arrow a defined direction or operation. Use undirected links for paired observations.
 5. Use **ggpubfigs** in R or **pypubfigs** in Python for both art and data. Preserve named mappings. Otherwise start with `contrast_three` and `theme_simple()`. Reuse palette colors for fills, strokes, keys and gradients. Use neutral ink for text and scaffolding. Reinforce color with shape, position, pattern or labels. See [Style and attribution](references/style.md) for installation, continuous scales, themes and citations.
 
@@ -38,7 +38,7 @@ For publication or substantive critique, use [Evidence review](references/eviden
 
 ## Make a runnable figure
 
-Prefer the user’s existing analysis and language. When a question fits a family below, open [Figure starters](references/figure-starters.md) and the corresponding example input. Use the original records and replace example settings. Adapt the code to the science. A template is optional. Never misrepresent a subject to fit a preset drawing.
+Prefer the user’s existing analysis and language. When a question fits a family below, open [Figure starters](references/figure-starters.md) and the corresponding example input. Use the original records and replace example settings. Adapt the code to the science. For reusable analyses, derive conclusions in all generated text from those records. [Test a changed result](references/proof-review.md#test-a-changed-result) on an isolated copy. A template is optional. Never misrepresent a subject to fit a preset drawing.
 
 | Need | Family and result |
 |---|---|

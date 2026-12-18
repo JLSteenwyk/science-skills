@@ -1,0 +1,4 @@
+sketch,comparison,exception,artwork,decision
+1,Shared horizontal axes with one row for each pot and pair,Negative differences align with reversed height marks,Full-height key retains a real pair and room for guides,Select after adjusting spacing and adding headers
+2,Vertical heights over changes by ID,Negative bars clear but tracing an ID between plots crosses the pair labels,Can align tip level to the height scale,Reject because the column pitch leaves insufficient room for both measurements and a signed label
+3,Four small multiples by pot,Reversals in two corners require readers to look across facets,Restricted key area above facets,Reject because the tightest pairs collide and the shared zero is lost

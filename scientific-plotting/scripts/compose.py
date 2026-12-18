@@ -5,12 +5,10 @@ import argparse
 import csv
 import json
 import sys
-import tempfile
 from pathlib import Path
 
 import figures as fg
 import paper
-import pymupdf
 import reader_test
 from canvas import require
 
@@ -23,25 +21,9 @@ QUESTIONS = [
 
 
 def materials(root, keys, caption):
-    """Match page dimensions without scaling marks or revealing the design name."""
-    with tempfile.TemporaryDirectory() as d:
-        heights = []
-        widths = []
-        for key in keys:
-            with pymupdf.open(root / key / "figure.pdf") as doc:
-                heights.append(doc[0].rect.height)
-                widths.append(doc[0].rect.width)
-        require(max(widths) - min(widths) < 0.01, "Compare proofs at one physical width.")
-        paths = []
-        for key, h, w in zip(keys, heights, widths, strict=True):
-            filename = Path(d) / (key + ".pdf")
-            with pymupdf.open(root / key / "figure.pdf") as src, pymupdf.open() as dest:
-                page = dest.new_page(width=w, height=max(heights))
-                y = (max(heights) - h) / 2
-                page.show_pdf_page(pymupdf.Rect(0, y, w, y + h), src, 0)
-                dest.save(filename, garbage=4)
-            paths.append(filename)
-        reader_test.prepare_set(paths, caption, QUESTIONS, root / "private-study")
+    """Make neutral sheets that map to the actual source proofs."""
+    files = [root / key / "figure.pdf" for key in keys]
+    reader_test.prepare_set(files, caption, QUESTIONS, root / "private-study", pad_height=True)
 
 
 def identity(folder):

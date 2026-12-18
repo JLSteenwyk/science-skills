@@ -214,8 +214,13 @@ def render(s, rows, opt, assets):
     return (
         p,
         caption,
-        f"Each labeled mark is one tree. Of {n} trees, {summary}. The {len(sites)} length groups contain "
+        f"Each labeled mark is one tree. Of {n} trees, {summary}. "
+        + (
+            "Tree counts by alignment length in sites are "
+            if bin_size == 1
+            else f"Tree counts by the first site count in each {bin_size}-site bin are "
+        )
         + ", ".join(f"{totals[L]} at {L}" for L in sites)
-        + " trees. "
+        + ". "
         + interpretation,
     )

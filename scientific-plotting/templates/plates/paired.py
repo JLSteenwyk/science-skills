@@ -127,10 +127,11 @@ def render(s, rows, opt, assets):
     def signed(v):
         return num(v, decimals, True) if v is not None else "NA"
 
-    while any(v != 0 and round(v, decimals) == 0 for v in vals + [estimate]) and decimals < 6:
+    reported = vals + [estimate] + (ci or [])
+    while any(v != 0 and round(v, decimals) == 0 for v in reported) and decimals < 6:
         decimals += 1
     require(
-        not any(v != 0 and round(v, decimals) == 0 for v in vals + [estimate]),
+        not any(v != 0 and round(v, decimals) == 0 for v in reported),
         "Rescale small differences before plotting.",
     )
     last = w - 2 - max(s.extent(signed(v), s.small, True) for v in vals + [estimate, None]) - 1.6
@@ -247,7 +248,23 @@ def render(s, rows, opt, assets):
     if len(vals) != len(results):
         p.text(w - 1.3, foot + 19, "NA = incomplete", s.small, "right", c=MID)
     missing = len(rows) - sum(len(g) for g in groups.values())
-    summary = f"{count} of {len(results)} units have complete pairs. The mean change from {names[0]} to {names[1]} is {signed(estimate)} {s.used['measures'][key]['unit']}."
+    summary = f"Both conditions were observed in {count} of {len(results)} units. The mean change from {names[0]} to {names[1]} is {signed(estimate)} {s.used['measures'][key]['unit']}."
+
+    # Name uncommon outcomes when this can be done concisely without selecting by effect.
+    def group(predicate):
+        members = [r["unit"] for r in results if predicate(r["change"])]
+        return str(len(members)) + (f" ({', '.join(members)})" if 0 < len(members) <= 3 else "")
+
+    changes = [
+        (term, group(test))
+        for term, test in (
+            ("increased", lambda d: d is not None and d > 0),
+            ("unchanged", lambda d: d == 0),
+            ("decreased", lambda d: d is not None and d < 0),
+            ("incomplete", lambda d: d is None),
+        )
+    ]
+    directions = ", ".join(f"{n} {term}" for term, n in changes)
     info = (
         f" The interval is a 95% percentile bootstrap of the mean change, resampling {count} independent units with replacement 10,000 times using seed {opt.get('seed', 21)}."
         if ci
@@ -263,7 +280,5 @@ def render(s, rows, opt, assets):
             f"{title} by paired unit. {summary} Observations are stacked within unit and condition. Ticks below each set mark within-unit means. Counts give observed values in key order. The counts exclude missing observations ({missing} of {len(rows)}). Squares show paired differences of means. The diamond weights complete units equally."
             + info
         ),
-        (
-            f"{summary} {sum(v > 0 for v in vals)} positive, {sum(v == 0 for v in vals)} tied and {sum(v < 0 for v in vals)} negative changes. {final}."
-        ),
+        (f"{title}. {summary} By unit, {directions}. {final}."),
     )

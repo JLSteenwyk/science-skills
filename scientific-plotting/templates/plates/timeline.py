@@ -128,6 +128,37 @@ def stages(s, opt, clock, limits, w):
     )
 
 
+def exceptions(series, names, summary, missing, gap):
+    """Name traceable exceptions without interpolating gaps or assuming a cohort trend."""
+    details = []
+    if 0 < len(missing) <= 4:
+        absent = ", ".join(f"{names[r['id']]} at {num(r['time'], 4)}" for r in missing)
+        details.append(f"Missing observations include {absent}.")
+    # Only compare adjacent observations shown as linked in the plot. Do not compare
+    # to a median carried forward across a visit without measurements.
+    counter = []
+    for a, b in itertools.pairwise(summary):
+        left, right = a["time"], b["time"]
+        if right - left > gap or a["median"] is None or b["median"] is None:
+            continue
+        for key in names:
+            start, end = series[key].get(left), series[key].get(right)
+            if start is None or end is None:
+                continue
+            if (end - start) * (b["median"] - a["median"]) < 0:
+                counter.append((abs(end - start), names[key], left, right, start, end))
+    if counter:
+        _, name, a, b, start, end = max(counter, key=lambda entry: entry[0])
+        # A small difference should never read as an increase from x to x.
+        if num(start, 4) != num(end, 4) and num(a, 4) != num(b, 4):
+            verb, other = ("rises", "falls") if start < end else ("falls", "rises")
+            details.append(
+                f"From {num(a, 4)} to {num(b, 4)}, {name} {verb} from "
+                f"{num(start, 4)} to {num(end, 4)} as the median {other}."
+            )
+    return " ".join(details)
+
+
 def render(s, rows, opt, assets):
     ids, series, schedule, gap, summary, missing = prepare(s, rows, opt, assets)
     w = s.width
@@ -264,9 +295,15 @@ def render(s, rows, opt, assets):
     )
     info = f"{len(ids)} individuals at {len(schedule)} scheduled times. {len(values)} of {len(ids) * len(schedule)} scheduled values were observed."
     description = " ".join(
-        f"{num(r['time'], 4)} has median {num(r['median'], 4) if r['median'] is not None else 'NA'} (n = {r['n']})."
+        f"At {num(r['time'], 4)}, "
+        + (
+            f"the median is {num(r['median'], 4)} (n = {r['n']})."
+            if r["median"] is not None
+            else "no observations are available."
+        )
         for r in summary
     )
+    detail = exceptions(series, names, summary, missing, gap)
     caption = (
         f"{title} over time. {info} Counts and medians use available observations at each visit. Lines join adjacent observed visits only."
         + extra
@@ -274,4 +311,13 @@ def render(s, rows, opt, assets):
         + " Individual rows use common limits."
         + (" Stages provide schematic context at the indicated times." if plan else "")
     )
-    return p, caption, f"{title} by {axis}. {info} {description}"
+    stage_info = (
+        (" Schematic stages in order are " + ", ".join(item[2] for item in plan) + ".")
+        if plan
+        else ""
+    )
+    return (
+        p,
+        caption,
+        " ".join(f"{title} by {axis}. {info} {detail} {description}{stage_info}".split()),
+    )

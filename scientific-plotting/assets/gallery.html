@@ -28,6 +28,7 @@ figure{margin:0;padding:18px;overflow:auto;min-height:170px}
 section,details{padding:16px 18px;border-bottom:1px solid var(--line)}details:last-child{border:0}details p,section p{margin:7px 0}
 #choose,#query{width:100%;margin:7px 0 2px}#focus{background:#f3f7fa;padding:12px;white-space:pre-wrap;margin-top:9px;border-left:3px solid var(--blue);font-size:14px;overflow-wrap:anywhere}
 #links{display:flex;flex-wrap:wrap;gap:7px 14px;margin-top:10px}a{color:var(--blue);text-underline-offset:3px;overflow-wrap:anywhere}
+#adapt{background:#f6fafc}#adapt #starter{display:inline-block;color:white;background:var(--blue);font-size:14px;font-weight:600;border-radius:5px;padding:8px 13px;line-height:1.5;text-decoration:none}#adapt #starter:hover{text-decoration:underline}#collection{display:inline-block;font-size:13px}
 li{margin:7px 0}ul{padding-left:17px;margin:10px 0 0}.critical{color:#962943;font-weight:700}button:disabled{opacity:.5;cursor:default}
 .swatch{display:inline-block;vertical-align:-2px;margin-right:7px;width:12px;height:12px;border:1px solid #30455233;border-radius:2px}
 #facts{font-size:14px;overflow-wrap:anywhere}#facts p{margin-top:8px}#status{font-size:13px}.stamp{font-size:12px;color:var(--muted)}
@@ -53,6 +54,7 @@ li{margin:7px 0}ul{padding-left:17px;margin:10px 0 0}.critical{color:#962943;fon
 <select id="choose" aria-label="Choose a mark"></select>
 <div id="focus" aria-live="polite"></div>
 </section>
+<section id="adapt" hidden><h3>Use this example</h3><p class="small" id="tip"></p><a id="starter" download>Download editable project</a><p id="contents" class="small"></p><a id="collection" download="scientific-plotting-projects.zip">Get all editable projects</a></section>
 <section><h3>Files</h3><div id="links"></div></section>
 <details open><summary>Review before use</summary><p id="status"></p><ul class="small" id="notes"></ul></details>
 <details><summary>Shared style and scales</summary><div id="facts"></div></details>
@@ -68,6 +70,7 @@ const make=(tag,t)=>{let e=document.createElement(tag);e.textContent=t;return e}
 render("title",doc.title); document.title=doc.title+" · Figure review";render("total",doc.mode==="examples"?doc.cards.length/2+" layouts at two widths":doc.cards.length+" "+(doc.mode==="compare"?"compositions":doc.cards.length===1?"figure":"figures"));
 let curr=null;
 const widths=[...new Set(doc.cards.map(c=>c.width))].sort((a,b)=>b-a);
+if(doc.collection)el("collection").href="data:application/zip;base64,"+doc.collection;
 const variants=doc.mode==="examples"&&widths.length>1;
 const same=(c,k)=>c.family===k.family&&c.design===k.design;
 function list(){
@@ -103,7 +106,7 @@ function highlight(){
  el("ring").hidden=!m;el("clear").disabled=!m&&!el("query").value;
  if(!m){render("focus",curr.marks.length+" reference points in this proof");return;}
  const ring=el("ring");ring.style.left=(100*m.x_mm/curr.width)+"%";ring.style.top=(100*m.y_mm/curr.height)+"%";
- const lines=Object.entries(m).filter(([k])=>!["svg_id","x_mm","y_mm"].includes(k)).map(([k,t])=>(k==="length_mm"?"printed length (mm)":k==="unit"&&curr.family==="paired"?"unit ID":k.replaceAll("_"," "))+"   "+(Array.isArray(t)?t.join(", "):typeof t==="number"?String(Number(t.toPrecision(8))):t??"NA"));
+ const lines=Object.entries(m).filter(([k])=>!["svg_id","x_mm","y_mm"].includes(k)).map(([k,t])=>(k==="value"&&m.kind==="gene"?"display ID":k==="length_mm"?"printed length (mm)":k==="unit"&&curr.family==="paired"?"unit ID":k.replaceAll("_"," "))+"   "+(Array.isArray(t)?t.join(", "):typeof t==="number"?String(Number(t.toPrecision(8))):t??"NA"));
  render("focus",lines.join("\n"));
 }
 function options(auto){
@@ -121,10 +124,16 @@ function show(i){
  el("image").alt=c.alt;el("image").src="data:image/png;base64,"+c.src;
  size();el("stage").parentElement.scrollLeft=0;
  render("caption",c.caption);render("alt",c.alt);el("trace").hidden=!c.marks.length;reset();
+ el("adapt").hidden=!c.starter;
+ if(c.starter){
+   render("tip",c.tip);render("contents",c.family==="library"?"ZIP with SVG, landmarks and a rebuild guide.":"ZIP with example data, settings and a rebuild guide.");
+   el("starter").href="data:application/zip;base64,"+c.starter;
+   el("starter").download=c.id+"-project.zip";
+ }
  const priority=["figure.pdf","figure.svg","figure.png","records.csv","marks.json","art.json","preflight.json"];
  el("links").replaceChildren();
  for(const f of [...new Set(priority.concat(c.files))].filter(f=>c.files.includes(f))){
- const a=make("a",f.startsWith("figure.")?f.slice(7).replace(".txt","").replace(/^pdf$|^png$|^svg$/,t=>t.toUpperCase()):f);a.href=encodeURIComponent(c.id)+"/"+encodeURIComponent(f);a.download=f;el("links").append(a)}
+ const a=make("a",f.startsWith("figure.")?f.slice(7).replace(".txt","").replace(/^pdf$|^png$|^svg$/,t=>t.toUpperCase()):f);a.href=c.attachments?.[f]?"data:application/octet-stream;base64,"+c.attachments[f]:encodeURIComponent(c.id)+"/"+encodeURIComponent(f);a.download=c.id+"-"+f;el("links").append(a)}
  render("status",c.issues.length?c.issues.length+" preflight issues":"No automatic fixes flagged. Manual review remains open.");
  el("status").className=c.issues.length?"critical":"small";
  el("notes").replaceChildren(...c.issues.concat(c.notes).map(t=>make("li",t)));

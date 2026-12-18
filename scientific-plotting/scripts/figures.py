@@ -111,6 +111,24 @@ def sample(family):
     return json_file(INPUT / (family + ".json")) if (INPUT / (family + ".json")).exists() else {}
 
 
+def matches_example(family, mod, rows):
+    """Protect copies of teaching data after CSV export, column mapping or a sort."""
+
+    def same(candidate):
+        if len(candidate) != len(rows):
+            return False
+
+        def keys(table):
+            return sorted(tuple(record[k] for k in mod.FIELDS) for record in table)
+
+        return keys(rows) == keys(candidate)
+
+    if family == "distribution":
+        return same(mod.demo())
+    names = ("genome", "protein") if family == "genome" else (family,)
+    return any(same(read_rows(INPUT / (name + ".csv"), mod.FIELDS)) for name in names)
+
+
 def build(
     family, settings=None, *, data=None, style=None, width=None, journal="general", design=None
 ):
@@ -157,10 +175,7 @@ def build(
         assets["inputs"]["data"] = sha(path)
         if not simulated:
             require(
-                all(
-                    sha(sample_file) != assets["inputs"]["data"]
-                    for sample_file in INPUT.glob("*.csv")
-                ),
+                not matches_example(family, mod, rows),
                 "The input matches a bundled simulation. Mark it simulated in settings.",
             )
     s = Style(journal, width, style)
@@ -168,8 +183,15 @@ def build(
     prefix = "Simulated example. " if simulated else ""
     if family == "library":
         prefix = "Schematic illustrations. "
-    elif simulated and caption.startswith("Simulated "):
-        caption = caption.removeprefix("Simulated ").capitalize()
+    elif simulated:
+        # Shorten duplicate status text without downcasing assay names, genes or units.
+        def trim_status(text):
+            if text.startswith("Simulated "):
+                text = text.removeprefix("Simulated ")
+                return text[:1].upper() + text[1:]
+            return text
+
+        caption, alt = map(trim_status, (caption, alt))
     p.check()
     return (
         p,
