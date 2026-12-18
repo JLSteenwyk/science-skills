@@ -1,6 +1,6 @@
 ---
 name: scientific-plotting
-description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and dense multi-panel figures in R or Python. Use to show individual observations, pair anatomy or molecular diagrams with measurements, and prepare publication graphics with ggpubfigs or pypubfigs palettes.
+description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, review figure evidence, or preflight journal figures including Nature, Science and Cell at final print size.
 ---
 
 # Scientific plotting and illustration
@@ -10,6 +10,8 @@ Work as both a scientific illustrator and a data analyst. Make it possible to se
 ## Plan from the evidence
 
 Inspect the actual records, images and annotations. Identify the independent unit, nested observations, pairings, denominators, exclusions, missing values and controls. Write one sentence the evidence supports. Separate any proposed explanation. Never invent measurements, specimen features, controls, precision or mechanisms to fill a layout.
+
+For publication or substantive critique, use [Evidence review](references/evidence-review.md). Identify the most plausible alternative reading and make a decisive check visible when the evidence permits. For a named journal or submission, read [Journal preparation](references/journals.md) **before drawing**. Confirm the article type, stage, placement and artwork policy. Account separately for primary images, data graphics and AI-assisted schematics. Preserve a data-only alternative when needed.
 
 - **Plot alone.** When labels explain the measurement, give the data the space. Honor simple requests such as a histogram or palette change.
 - **Illustration alone.** For an organism, structure, process or graphical abstract, construct an original drawing around the distinguishing anatomy and relationships. Identify conjecture and schematic scale. Use [Biological illustration](references/illustration.md).
@@ -34,7 +36,7 @@ Inspect the actual records, images and annotations. Identify the independent uni
 
 ## Adapt a starter
 
-Use the project's workflow. Otherwise favor R for tabular statistics and Python for Python-based analyses. Open only the closest relevant example. Run it from the desired output directory. For complex illustrations, inspect the rendered starter to see how much detail survives at print size. Each uses **simulated** data.
+Use the project's workflow. Otherwise favor R for tabular statistics and Python for Python-based analyses. Open only the closest relevant example. Run it from the desired output directory. For complex illustrations, inspect the rendered starter to see how much detail survives at print size. These four starters use **simulated** data.
 
 | Starting point | R | Python |
 |---|---|---|
@@ -43,11 +45,14 @@ Use the project's workflow. Otherwise favor R for tabular statistics and Python 
 | Single-column sketches aligned with data rows | [rows_template.R](templates/rows_template.R) | [rows_template.py](templates/rows_template.py) |
 | Single-column distribution | [plot_template.R](templates/plot_template.R) | [plot_template.py](templates/plot_template.py) |
 
-Keep the [spores folder](templates/spores/) together. Its reader checks the example's specific layout. Adapt the expected keys, geometry and limits to the real study. Replace example data, assumptions, headings and simulation labels together. Keep demonstrations explicitly labeled as simulated.
+Both distribution starters accept `--journal nature`, `science`, `science-art` or `cell` with the [profiles](references/journal-profiles.csv) in place. For the other simulated starters, set the target dimensions and type in the source. Keep the [spores folder](templates/spores/) together. Its reader checks the example's specific layout. Adapt the expected keys, geometry and limits to the real study. Replace example data, assumptions, headings and simulation labels together. Keep demonstrations explicitly labeled as simulated.
+
+For **real observations**, see the [Palmer study](references/palmer-study.md) and [Python figure](templates/bills/figure.py). It pairs a bill diagram with two measured traits, preserves coincident points, checks a pooled association by species and season, and recomposes the same evidence at two widths.
 
 ## Render, test and deliver
 
-- Set the final width before drawing, typically 85–89 mm for one column or 170–180 mm for two. Aim for 8–10 pt labels at that size. Use journal conventions for italic gene and species names. Use plotmath or mathtext for superscripts. Reflow crowded panels before shrinking type.
-- Export line art and plots as PDF or SVG with embedded fonts or editable text. Check R font embedding, especially without Cairo. Avoid tight cropping when dimensions matter. Supply PNG/TIFF when needed at 300 dpi or higher, 600 dpi or higher for raster line art.
+- Set the final width before drawing. Use the journal's sizes and panel case. Without a target, try 89 or 178 mm and 8–10 pt labels. Use appropriate italics and mathematical notation. Reflow crowded panels before shrinking type.
+- Export plots and line art as PDF with embedded fonts or SVG with editable text. Keep an editable source and avoid automatic tight cropping. Supply raster formats at the venue's effective resolution. Preserve original pixels for primary images.
+- For manuscript PDFs run [preflight.py](scripts/preflight.py) with the intended width, expected panel letters and caption. Follow [the commands and limits](references/journals.md#preflight-the-actual-pdf). If unavailable, check manually and state what remains unverified. Never certify submission readiness from a file check.
 - **Inspect the saved figure** at final size and in grayscale. Check anatomy, label bounds, overlaps, leader endpoints, axis alignment and scale bars. Trace an ordinary observation and an exception from source to drawing, mark and denominator. Reconcile every summary with its contributing rows. Correct errors and render again.
-- Deliver rerunnable source, inputs or their locations, transformations, relevant seeds and requested exports. Provide a concise caption and accessible description where appropriate. Explain sampling units, panel sequence, summaries, uncertainty, schematic parts, evidence limits and artwork provenance. Credit Steenwyk and Rokas (2021) for either palette package and cite plotting libraries actually used. Report actual versions. See [references.bib](references.bib) and [methods examples](references/style.md#methods-and-acknowledgment-text).
+- Deliver rerunnable source, shareable inputs or their locations, transformations, seeds and requested exports. For publication include a caption, alt text and outstanding review items. Explain sampling units, summaries, uncertainty, schematic parts, evidence limits and artwork provenance. Credit Steenwyk and Rokas (2021) for either palette package and cite plotting libraries actually used. Report actual versions and AI assistance. See [references.bib](references.bib) and [methods examples](references/style.md#methods-and-acknowledgment-text).

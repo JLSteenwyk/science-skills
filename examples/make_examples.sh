@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Regenerate every example in examples/ from simulated data (fixed seeds).
+# Regenerate the examples that use simulated data (fixed seeds).
+# The real-data journal figures have their own scientific-plotting/journals/render.sh.
 # Doubles as an installation check: if this script finishes, the skills work on your machine.
 #
 # Usage (from the repository root or anywhere):
@@ -262,4 +263,4 @@ TC="$EX/tree-comparison"; rm -rf "$TC"; mkdir -p "$TC"
 ###############################################################################
 bash "$EX/scientific-plotting/render.sh"
 
-echo "All examples regenerated in $EX"
+echo "Simulated examples regenerated in $EX"

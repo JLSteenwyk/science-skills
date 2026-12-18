@@ -1,6 +1,8 @@
 # Scientific plotting and illustration
 
-These examples use simulated data and original vector drawings. Both R and Python produce a print PDF and a 300 dpi PNG. [Regenerate the figures](#reproduce-the-examples) or [open the skill](../../scientific-plotting/SKILL.md).
+The four R and Python starters below use simulated data and original vector drawings. Both R and Python produce a print PDF and a 300 dpi PNG. [Regenerate the figures](#reproduce-the-examples) or [open the skill](../../scientific-plotting/SKILL.md).
+
+**[Explore the real-data journal example →](journals/)** Follow 342 penguin measurements from bill landmarks to individual points, a reversal in the pooled association and checks by breeding season. Compare full-width and single-column PDFs and verify the marks in the exported file.
 
 ## From mushroom anatomy to individual spores
 
@@ -51,6 +53,8 @@ The plant drawing uses the basic root and shoot organization described in [OpenS
 
 > /scientific-plotting Plot growth rate by treatment and show the observations.
 
+These previews use the general defaults. For a journal-sized distribution, run either script with `--journal nature`, `--journal science`, `--journal science-art` or `--journal cell`. See [profile choices and PDF checks](../../scientific-plotting/references/journals.md). The Cell profile is provisional.
+
 | R | Python |
 |---|---|
 | ![R growth rates by treatment](figure_r.png) | ![Python growth rates by treatment](figure_python.png) |
@@ -67,7 +71,7 @@ python /path/to/scientific-plotting/templates/spores/plate.py
 Rscript /path/to/scientific-plotting/templates/evidence_template.R
 ```
 
-Run [render.sh](render.sh) from the repository root to generate this gallery alone. A destination argument keeps the results separate. Without a destination it updates the gallery in place. Set `SKIP_R=1` to render only the Python versions.
+Run [render.sh](render.sh) from the repository root to generate the four simulated layouts. A destination argument keeps the results separate. Without a destination it updates the gallery in place. Set `SKIP_R=1` to render only the Python versions.
 
 ```bash
 bash examples/scientific-plotting/render.sh /path/to/output

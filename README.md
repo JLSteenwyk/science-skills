@@ -27,13 +27,13 @@
 | 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (one ModelFinder-selected substitution model, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
 | 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
 | ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
-| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Checks saved PDFs at their intended journal width. | [R + Python figures](examples/scientific-plotting/) |
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
 ## Gallery
 
-Every example below was produced by the skills themselves from simulated data with fixed seeds. The inputs and full outputs are in [`examples/`](examples/).
+The examples include simulations with fixed seeds and a plotting study using public Palmer Station LTER measurements. See [`examples/`](examples/) for inputs and outputs.
 
 **genewise-diagnostics.** This is the summary figure for 20 simulated genes. Two problems were planted: a long branch in gene07 and saturation in gene13. Both were recovered, and they are the only genes flagged by three or more metrics (panel C). [Full example →](examples/genewise-diagnostics/)
 
@@ -71,6 +71,8 @@ Every example below was produced by the skills themselves from simulated data wi
   <img src="examples/scientific-plotting/spores_python.png" alt="Schematic gills and pores, measured spore dimensions, and numbered length-to-width ratios for eight simulated fruiting bodies. G3 spore 2 has a ratio of 2.00." width="90%">
 </p>
 
+**The same evidence at two widths.** In 342 penguin records, the association between bill length and depth changes sign when species are pooled. The [publication example](examples/scientific-plotting/journals/) includes editable drawings, a data-only version, and a check that reads every plotted coordinate back from the PDF. Compare the [183 mm figure](examples/scientific-plotting/journals/bills_nature.pdf) with the [89 mm version](examples/scientific-plotting/journals/bills_nature_compact.pdf).
+
 **single-gene-phylogeny.** Twelve unaligned sequences go in. The skill returns the trimmed alignment, an IQ-TREE tree with ultrafast bootstrap support that recovers the simulated topology, the best-fit model (Q.PFAM+G4), and a methods paragraph with every citation. [Full example →](examples/single-gene-phylogeny/)
 
 **scientific-writing.** A draft paragraph full of AI-style filler is rewritten into precise scientific prose. A table explains each change, and the self-audit score rises from 13 to 43 out of 50. [Full example →](examples/scientific-writing/)
@@ -78,10 +80,10 @@ Every example below was produced by the skills themselves from simulated data wi
 ### Check your installation
 
 ```bash
-examples/make_examples.sh    # regenerates every example; takes ~20 minutes on 8 threads
+examples/make_examples.sh    # regenerates the simulations in ~20 minutes on 8 threads
 ```
 
-If the script finishes, every skill works on your machine. It needs ASTER (`wastral`, `astral4`) on your `PATH` for the coalescent example. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
+The [real-data plotting example](examples/scientific-plotting/journals/#build-and-verify) has a separate build and PDF check. The simulations need ASTER (`wastral`, `astral4`) on your `PATH` for the coalescent example. Set `PHYKIT=/path/to/phykit` if PhyKIT ≥ 2.9.3 lives in a separate Python 3.12 environment, or set `SKIP_R=1` to skip the R figure.
 
 ## Quick start
 
@@ -109,6 +111,7 @@ Claude loads a skill automatically when a request matches it. You can also call 
 > /tree-comparison which branches differ between concat.treefile and species_tree.tre?
 > /scientific-plotting illustrate the cap surfaces and connect each spore in measurements.csv to its length-to-width ratio
 > /scientific-plotting diagram the two RNA forms and plot pooled and per-plant inclusion from counts.csv
+> /scientific-plotting review Fig2.pdf and its caption at 89 mm for Nature and check the result against measurements.csv
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
 > /scientific-writing tighten the discussion section in draft.md
 ```
@@ -151,15 +154,17 @@ science-skills/
 │       └── compare_trees.py          # branch-by-branch comparison, tanglegram figure
 ├── scientific-plotting/
 │   ├── SKILL.md                    # figure design, interpretation and export
-│   ├── references/                 # biological drawing, individual observations, cartoons and style
+│   ├── references/                 # drawing, observations, journal profiles and evidence review
+│   ├── scripts/preflight.py        # PDF checks at final placement, color and grayscale proofs
 │   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
 │   └── templates/
+│       ├── bills/                   # Palmer measurements, illustration and journal layouts
 │       ├── spores/                  # illustrated plate, drawing helpers and simulated CSV
 │       ├── evidence_template.{R,py} # tissue samples, RNA forms and paired read counts
 │       ├── rows_template.{R,py}     # sketches beside quantitative rows
 │       └── plot_template.{R,py}     # distribution with individual observations
 └── examples/
-    ├── make_examples.sh            # regenerates all examples; doubles as an install check
+    ├── make_examples.sh            # regenerates the simulated examples and checks the installation
     ├── scientific-writing/         # before/after paragraph with an explanation of each edit
     ├── single-gene-phylogeny/      # input FASTA, alignment, trees, IQ-TREE report
     ├── ortholog-screening/         # 30 simulated genes with planted paralogs, contaminants, fragments
@@ -168,7 +173,7 @@ science-skills/
     ├── concatenation-phylogeny/    # supermatrix tree, concordance factors, figure
     ├── coalescent-species-tree/    # wASTRAL tree, quartet support, polytomy tests, figure
     ├── tree-comparison/            # species tree vs a gene tree, and concatenation vs wASTRAL
-    └── scientific-plotting/        # R and Python figures, editable spore SVG and render.sh
+    └── scientific-plotting/        # R and Python figures, editable SVGs and journal examples
 ```
 
 ## Requirements
@@ -193,6 +198,8 @@ conda install -c bioconda mafft clipkit iqtree aster
 pip install -U "phykit>=2.10.1" pypubfigs pandas matplotlib biopython
 # plotting (Python)
 pip install pypubfigs matplotlib numpy pandas "seaborn>=0.13"
+# Optional PDF preflight and color vision simulations
+pip install "pymupdf>=1.25.3" colorspacious
 ```
 ```r
 # plotting (R)

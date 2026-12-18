@@ -1,0 +1,1157 @@
+<?xml version="1.0" ?><!DOCTYPE svg  PUBLIC '-//W3C//DTD SVG 1.1//EN'  'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'><svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="252.283465pt" height="442.204724pt" viewBox="0 0 252.283465 442.204724" version="1.1">
+ <title>Bill length and depth correlate positively within each species and negatively when pooled.</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Bill length and depth correlate positively within each species and negatively when pooled.</dc:title>
+    <dc:description>A schematic shows bill length from base to tip and depth near the base. Bill length and depth correlate positively within each species and negatively when pooled. For 342 complete records pooled r is −0.24. Within species, correlations are Adélie +0.39, Chinstrap +0.65, Gentoo +0.64. The direction of each correlation persists across all three seasons.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:source>https://doi.org/10.5281/zenodo.3960218</dc:source>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 442.204724  L 252.283465 442.204724  L 252.283465 0  L 0 0  z " style="fill: #ffffff"/>
+  </g>
+  <g id="labels-and-key">
+   <g id="line2d_1">
+    <defs>
+     <path id="m2209c43892" d="M 0 2.35  C 0.623227 2.35 1.221013 2.102389 1.661701 1.661701  C 2.102389 1.221013 2.35 0.623227 2.35 0  C 2.35 -0.623227 2.102389 -1.221013 1.661701 -1.661701  C 1.221013 -2.102389 0.623227 -2.35 0 -2.35  C -0.623227 -2.35 -1.221013 -2.102389 -1.661701 -1.661701  C -2.102389 -1.221013 -2.35 -0.623227 -2.35 0  C -2.35 0.623227 -2.102389 1.221013 -1.661701 1.661701  C -1.221013 2.102389 -0.623227 2.35 0 2.35  z " style="stroke: #004488; stroke-width: 0.55"/>
+    </defs>
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m2209c43892" x="158.740157" y="14.173228" style="fill: #004488; stroke: #004488; stroke-width: 0.55"/>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <defs>
+     <path id="mfe777efa07" d="M 0 -2.35  L -2.35 2.35  L 2.35 2.35  z " style="stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#mfe777efa07" x="158.740157" y="28.346457" style="fill: #bb5566; stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="m31a234f4f3" d="M -2.35 2.35  L 2.35 2.35  L 2.35 -2.35  L -2.35 -2.35  z " style="stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m31a234f4f3" x="158.740157" y="42.519685" style="fill: #ddaa33; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <path d="M 155.905512 59.527559  L 178.582677 59.527559  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke-dasharray: 4,2.5; stroke-dashoffset: 0; stroke: #1f1f1f"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 155.905512 73.700787  L 178.582677 73.700787  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <defs>
+     <path id="m889dd77f1c" d="M 0 3.7  C 0.981251 3.7 1.922446 3.310145 2.616295 2.616295  C 3.310145 1.922446 3.7 0.981251 3.7 0  C 3.7 -0.981251 3.310145 -1.922446 2.616295 -2.616295  C 1.922446 -3.310145 0.981251 -3.7 0 -3.7  C -0.981251 -3.7 -1.922446 -3.310145 -2.616295 -2.616295  C -3.310145 -1.922446 -3.7 -0.981251 -3.7 0  C -3.7 0.981251 -3.310145 1.922446 -2.616295 2.616295  C -1.922446 3.310145 -0.981251 3.7 0 3.7  z " style="stroke: #1f1f1f; stroke-width: 0.76"/>
+    </defs>
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m889dd77f1c" x="158.740157" y="93.543307" style="fill-opacity: 0; stroke: #1f1f1f; stroke-width: 0.76"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="5.952756" y="12.841966" transform="rotate(-0 5.952756 12.841966)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="165.259843" y="15.984752" transform="rotate(-0 165.259843 15.984752)">Adélie</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="165.259843" y="30.15798" transform="rotate(-0 165.259843 30.15798)">Chinstrap</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="165.259843" y="44.331208" transform="rotate(-0 165.259843 44.331208)">Gentoo</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="184.251969" y="61.339082" transform="rotate(-0 184.251969 61.339082)">Pooled fit</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="184.251969" y="75.512311" transform="rotate(-0 184.251969 75.512311)">Species fits</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; fill: #1f1f1f" transform="translate(167.244094 91.545504)">Two records</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; fill: #1f1f1f" transform="translate(167.244094 99.164157)">at one coordinate</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="5.952756" y="123.960076" transform="rotate(-0 5.952756 123.960076)">b</text>
+   </g>
+  </g>
+  <g id="bill-landmarks">
+   <g id="patch_2">
+    <path d="M 7.086614 102.047244  C 17.007874 86.456693 12.755906 66.614173 21.259843 49.606299  C 29.76378 31.181102 51.023622 25.511811 66.614173 32.598425  C 76.535433 36.850394 75.11811 45.354331 87.874016 49.606299  C 92.125984 53.858268 92.125984 60.944882 89.291339 65.19685  C 82.204724 70.866142 68.031496 70.866142 68.031496 82.204724  C 66.614173 92.125984 77.952756 93.543307 85.03937 102.047244  C 62.362205 102.047244 35.433071 102.047244 7.086614 102.047244  " clip-path="url(#p8d40ed9ce2)" style="fill: #f2f6f9; stroke: #202020; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.086614 102.047244  C 17.007874 86.456693 12.755906 66.614173 21.259843 49.606299  C 29.76378 31.181102 51.023622 25.511811 66.614173 32.598425  C 76.535433 36.850394 75.11811 45.354331 87.874016 49.606299  C 92.125984 53.858268 92.125984 60.944882 89.291339 65.19685  C 82.204724 70.866142 68.031496 70.866142 68.031496 82.204724  C 66.614173 86.456693 68.031496 86.456693 69.448819 89.291339  C 65.19685 87.874016 65.19685 85.03937 62.362205 87.874016  C 60.944882 85.03937 58.110236 85.03937 56.692913 87.874016  C 53.858268 86.456693 52.440945 87.874016 51.023622 90.708661  C 46.771654 90.708661 42.519685 94.96063 39.685039 102.047244  C 29.76378 102.047244 17.007874 102.047244 7.086614 102.047244  " clip-path="url(#p8d40ed9ce2)" style="fill: #004488; stroke: #202020; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 15.590551 89.291339  C 21.259843 70.866142 18.425197 49.606299 36.850394 39.685039  C 43.937008 35.433071 56.692913 31.181102 66.614173 35.433071  C 58.110236 34.015748 45.354331 39.685039 38.267717 45.354331  C 24.094488 58.110236 25.511811 76.535433 15.590551 89.291339  " clip-path="url(#p8d40ed9ce2)" style="fill: #2e669d"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 25.511811 99.212598  C 31.181102 85.03937 29.76378 79.370079 38.267717 69.448819  C 46.771654 60.944882 52.440945 63.779528 65.19685 59.527559  C 55.275591 69.448819 42.519685 65.19685 35.433071 83.622047  C 32.598425 90.708661 31.181102 94.96063 25.511811 99.212598  " clip-path="url(#p8d40ed9ce2)" style="fill: #215c97"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 26.929134 59.527559  C 28.062992 56.692913 29.76378 53.858268 32.598425 52.440945  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #7398be; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 29.76378 53.858268  C 30.897638 51.023622 32.598425 48.188976 35.433071 46.771654  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #7398be; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.015748 49.606299  C 35.149606 46.771654 36.850394 43.937008 39.685039 42.519685  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #7398be; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 24.094488 68.031496  C 25.228346 65.19685 26.929134 62.362205 29.76378 60.944882  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #7398be; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 31.181102 60.944882  C 32.314961 58.110236 34.015748 55.275591 36.850394 53.858268  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #7398be; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 34.015748 56.692913  C 35.149606 53.858268 36.850394 51.023622 39.685039 49.606299  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #7398be; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 57.685039 46.133858  C 59.32011 46.133858 60.888433 46.783479 62.044603 47.939649  C 63.200773 49.095819 63.850394 50.664142 63.850394 52.299213  C 63.850394 53.934284 63.200773 55.502607 62.044603 56.658776  C 60.888433 57.814946 59.32011 58.464567 57.685039 58.464567  C 56.049968 58.464567 54.481645 57.814946 53.325476 56.658776  C 52.169306 55.502607 51.519685 53.934284 51.519685 52.299213  C 51.519685 50.664142 52.169306 49.095819 53.325476 47.939649  C 54.481645 46.783479 56.049968 46.133858 57.685039 46.133858  z " clip-path="url(#p8d40ed9ce2)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 57.685039 47.707087  C 58.902885 47.707087 60.071016 48.190942 60.932163 49.052089  C 61.79331 49.913236 62.277165 51.081367 62.277165 52.299213  C 62.277165 53.517059 61.79331 54.685189 60.932163 55.546336  C 60.071016 56.407483 58.902885 56.891339 57.685039 56.891339  C 56.467193 56.891339 55.299063 56.407483 54.437916 55.546336  C 53.576769 54.685189 53.092913 53.517059 53.092913 52.299213  C 53.092913 51.081367 53.576769 49.913236 54.437916 49.052089  C 55.299063 48.190942 56.467193 47.707087 57.685039 47.707087  z " clip-path="url(#p8d40ed9ce2)" style="fill: #202020"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 58.110236 48.755906  C 59.049932 48.755906 59.951267 49.129251 60.615733 49.793716  C 61.280198 50.458182 61.653543 51.359517 61.653543 52.299213  C 61.653543 53.238909 61.280198 54.140244 60.615733 54.804709  C 59.951267 55.469174 59.049932 55.84252 58.110236 55.84252  C 57.17054 55.84252 56.269205 55.469174 55.60474 54.804709  C 54.940274 54.140244 54.566929 53.238909 54.566929 52.299213  C 54.566929 51.359517 54.940274 50.458182 55.60474 49.793716  C 56.269205 49.129251 57.17054 48.755906 58.110236 48.755906  z " clip-path="url(#p8d40ed9ce2)" style="fill: #7398be"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 58.677165 49.634646  C 59.383817 49.634646 60.061621 49.915401 60.561299 50.415079  C 61.060977 50.914757 61.341732 51.592561 61.341732 52.299213  C 61.341732 53.005864 61.060977 53.683668 60.561299 54.183346  C 60.061621 54.683024 59.383817 54.96378 58.677165 54.96378  C 57.970514 54.96378 57.29271 54.683024 56.793032 54.183346  C 56.293354 53.683668 56.012598 53.005864 56.012598 52.299213  C 56.012598 51.592561 56.293354 50.914757 56.793032 50.415079  C 57.29271 49.915401 57.970514 49.634646 58.677165 49.634646  z " clip-path="url(#p8d40ed9ce2)" style="fill: #202020"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 59.527559 50.35748  C 59.74181 50.35748 59.947314 50.442603 60.098812 50.594101  C 60.25031 50.745599 60.335433 50.951104 60.335433 51.165354  C 60.335433 51.379605 60.25031 51.585109 60.098812 51.736608  C 59.947314 51.888106 59.74181 51.973228 59.527559 51.973228  C 59.313308 51.973228 59.107804 51.888106 58.956306 51.736608  C 58.804808 51.585109 58.719685 51.379605 58.719685 51.165354  C 58.719685 50.951104 58.804808 50.745599 58.956306 50.594101  C 59.107804 50.442603 59.313308 50.35748 59.527559 50.35748  z " clip-path="url(#p8d40ed9ce2)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 70.866142 56.976378  C 75.11811 55.275591 76.535433 49.606299 77.952756 47.76378  C 89.291339 47.905512 110.551181 51.023622 113.385827 57.685039  C 102.047244 55.275591 92.125984 55.275591 70.866142 56.976378  " clip-path="url(#p8d40ed9ce2)" style="fill: #202020; stroke: #202020; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 70.866142 56.976378  C 83.622047 55.275591 100.629921 54.708661 113.385827 57.685039  C 109.133858 61.228346 99.212598 64.913386 87.874016 64.913386  C 80.787402 63.779528 75.11811 59.527559 70.866142 56.976378  " clip-path="url(#p8d40ed9ce2)" style="fill: #202020; stroke: #202020; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 76.535433 55.700787  C 77.952756 52.440945 79.370079 50.173228 80.787402 49.606299  C 93.543307 50.173228 104.88189 52.440945 109.133858 54.992126  C 97.795276 52.440945 85.03937 53.858268 76.535433 55.700787  " clip-path="url(#p8d40ed9ce2)" style="fill: #6b93ba"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 77.952756 58.251969  C 86.456693 56.976378 99.212598 57.543307 107.716535 58.535433  C 94.96063 59.527559 93.543307 63.212598 86.456693 62.503937  C 83.622047 62.07874 80.787402 60.519685 77.952756 58.251969  " clip-path="url(#p8d40ed9ce2)" style="fill: #5985b2"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 72.283465 57.11811  C 83.622047 55.133858 100.629921 55.559055 111.968504 57.826772  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #ffffff; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 82.204724 51.874016  C 84.047244 51.023622 86.456693 51.023622 89.433071 51.590551  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #202020; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="length-bracket">
+    <path d="M 77.952756 44.929134  L 77.952756 35.433071  L 113.385827 35.433071  L 113.385827 53.858268  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #202020; stroke-width: 0.55"/>
+   </g>
+   <g id="depth-bracket">
+    <path d="M 90.708661 47.76378  L 120.472441 47.76378  L 120.472441 64.913386  L 93.543307 64.913386  " clip-path="url(#p8d40ed9ce2)" style="fill: none; stroke: #202020; stroke-width: 0.55"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="95.669291" y="30.866573" transform="rotate(-0 95.669291 30.866573)">Bill length</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; fill: #1f1f1f" transform="translate(127.852107 54.34078)">Bill</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; fill: #1f1f1f" transform="translate(123.762029 61.959432)">depth</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; fill: #1f1f1f" transform="translate(88.811629 87.293399)">Adélie penguin</text>
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; fill: #1f1f1f" transform="translate(93.883348 94.912188)">(schematic)</text>
+   </g>
+  </g>
+  <g id="by-species">
+   <g id="patch_23">
+    <path d="M 34.015748 280.629921  L 240.944882 280.629921  L 240.944882 121.889764  L 34.015748 121.889764  L 34.015748 280.629921  z " style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="mf9a56abf57" d="M 0 0  L 0 2.3  " style="stroke: #262626; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf9a56abf57" x="61.606299" y="280.629921" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #262626" x="61.606299" y="289.676113" transform="rotate(-0 61.606299 289.676113)">35</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mf9a56abf57" x="96.094488" y="280.629921" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #262626" x="96.094488" y="289.676113" transform="rotate(-0 96.094488 289.676113)">40</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mf9a56abf57" x="130.582677" y="280.629921" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #262626" x="130.582677" y="289.676113" transform="rotate(-0 130.582677 289.676113)">45</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mf9a56abf57" x="165.070866" y="280.629921" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #262626" x="165.070866" y="289.676113" transform="rotate(-0 165.070866 289.676113)">50</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mf9a56abf57" x="199.559055" y="280.629921" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #262626" x="199.559055" y="289.676113" transform="rotate(-0 199.559055 289.676113)">55</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf9a56abf57" x="234.047244" y="280.629921" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #262626" x="234.047244" y="289.676113" transform="rotate(-0 234.047244 289.676113)">60</text>
+     </g>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="137.480315" y="299.245449" transform="rotate(-0 137.480315 299.245449)">Bill length (mm)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="mbfca7b96c0" d="M 0 0  L -2.3 0  " style="stroke: #262626; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mbfca7b96c0" x="34.015748" y="257.112861" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #262626" x="30.065748" y="259.660957" transform="rotate(-0 30.065748 259.660957)">14</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mbfca7b96c0" x="34.015748" y="223.51706" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #262626" x="30.065748" y="226.065156" transform="rotate(-0 30.065748 226.065156)">16</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mbfca7b96c0" x="34.015748" y="189.92126" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #262626" x="30.065748" y="192.469356" transform="rotate(-0 30.065748 192.469356)">18</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mbfca7b96c0" x="34.015748" y="156.325459" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #262626" x="30.065748" y="158.873555" transform="rotate(-0 30.065748 158.873555)">20</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mbfca7b96c0" x="34.015748" y="122.729659" style="fill: #262626; stroke: #262626; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #262626" x="30.065748" y="125.277754" transform="rotate(-0 30.065748 125.277754)">22</text>
+     </g>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="17.807154" y="201.259843" transform="rotate(-90 17.807154 201.259843)">Bill depth (mm)</text>
+    </g>
+   </g>
+   <g id="points-Adelie">
+    <defs>
+     <path id="mf7680a79f6" d="M 0 1.8  C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792  C 1.610341 0.935244 1.8 0.477366 1.8 0  C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792  C 0.935244 -1.610341 0.477366 -1.8 0 -1.8  C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792  C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0  C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792  C -0.935244 1.610341 -0.477366 1.8 0 1.8  z " style="stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55"/>
+    </defs>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#mf7680a79f6" x="89.886614" y="178.16273" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-1"><title>Adélie 1 (PAL0708, N1A1). Length 39.1 mm, depth 18.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="92.645669" y="200" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-2"><title>Adélie 2 (PAL0708, N1A2). Length 39.5 mm, depth 17.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="98.16378" y="189.92126" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-3"><title>Adélie 3 (PAL0708, N2A1). Length 40.3 mm, depth 18.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="73.332283" y="168.08399" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-5"><title>Adélie 5 (PAL0708, N3A1). Length 36.7 mm, depth 19.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="91.266142" y="146.246719" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-6"><title>Adélie 6 (PAL0708, N3A2). Length 39.3 mm, depth 20.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="88.507087" y="193.28084" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-7"><title>Adélie 7 (PAL0708, N4A1). Length 38.9 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="90.576378" y="163.044619" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-8"><title>Adélie 8 (PAL0708, N4A2). Length 39.2 mm, depth 19.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="55.398425" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-9"><title>Adélie 9 (PAL0708, N5A1). Length 34.1 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="109.889764" y="152.965879" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-10"><title>Adélie 10 (PAL0708, N5A2). Length 42.0 mm, depth 20.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.919685" y="205.03937" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-11"><title>Adélie 11 (PAL0708, N6A1). Length 37.8 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.919685" y="201.67979" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-12"><title>Adélie 12 (PAL0708, N6A2). Length 37.8 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="196.64042" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-13"><title>Adélie 13 (PAL0708, N7A1). Length 41.1 mm, depth 17.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="86.437795" y="136.167979" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-14"><title>Adélie 14 (PAL0708, N7A2). Length 38.6 mm, depth 21.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="58.847244" y="137.847769" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-15"><title>Adélie 15 (PAL0708, N8A1). Length 34.6 mm, depth 21.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="72.64252" y="193.28084" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-16"><title>Adélie 16 (PAL0708, N8A2). Length 36.6 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="87.127559" y="173.12336" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-17"><title>Adélie 17 (PAL0708, N9A1). Length 38.7 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="113.338583" y="144.566929" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-18"><title>Adélie 18 (PAL0708, N9A2). Length 42.5 mm, depth 20.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="57.467717" y="183.2021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-19"><title>Adélie 19 (PAL0708, N10A1). Length 34.4 mm, depth 18.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="137.480315" y="131.128609" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-20"><title>Adélie 20 (PAL0708, N10A2). Length 46.0 mm, depth 21.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.919685" y="184.88189" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-21"><title>Adélie 21 (PAL0708, N11A1). Length 37.8 mm, depth 18.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.229921" y="178.16273" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-22"><title>Adélie 22 (PAL0708, N11A2). Length 37.7 mm, depth 18.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="67.814173" y="169.76378" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-23"><title>Adélie 23 (PAL0708, N12A1). Length 35.9 mm, depth 19.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="83.67874" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-24"><title>Adélie 24 (PAL0708, N12A2). Length 38.2 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="87.817323" y="203.35958" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-25"><title>Adélie 25 (PAL0708, N13A1). Length 38.8 mm, depth 17.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="63.675591" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-26"><title>Adélie 26 (PAL0708, N13A2). Length 35.3 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="100.233071" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-27"><title>Adélie 27 (PAL0708, N17A1). Length 40.6 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="99.543307" y="191.60105" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-28"><title>Adélie 28 (PAL0708, N17A2). Length 40.5 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="81.609449" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-29"><title>Adélie 29 (PAL0708, N18A1), Adélie 105 (PAL0910, N51A1). Length 37.9 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="99.543307" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-30"><title>Adélie 30 (PAL0708, N18A2). Length 40.5 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="92.645669" y="211.75853" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-31"><title>Adélie 31 (PAL0708, N21A1). Length 39.5 mm, depth 16.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="76.781102" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-32"><title>Adélie 32 (PAL0708, N21A2). Length 37.2 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="92.645669" y="193.28084" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-33"><title>Adélie 33 (PAL0708, N22A1). Length 39.5 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="102.302362" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-34"><title>Adélie 34 (PAL0708, N22A2). Length 40.9 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="71.262992" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-35"><title>Adélie 35 (PAL0708, N23A1). Length 36.4 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="90.576378" y="137.847769" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-36"><title>Adélie 36 (PAL0708, N23A2). Length 39.2 mm, depth 21.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="87.817323" y="156.325459" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-37"><title>Adélie 37 (PAL0708, N24A1). Length 38.8 mm, depth 20.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="111.269291" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-38"><title>Adélie 38 (PAL0708, N24A2). Length 42.2 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="79.540157" y="168.08399" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-39"><title>Adélie 39 (PAL0708, N25A1). Length 37.6 mm, depth 19.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="94.714961" y="171.44357" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-40"><title>Adélie 40 (PAL0708, N25A2). Length 39.8 mm, depth 19.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="71.952756" y="189.92126" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-41"><title>Adélie 41 (PAL0708, N26A1). Length 36.5 mm, depth 18.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="101.612598" y="183.2021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-42"><title>Adélie 42 (PAL0708, N26A2). Length 40.8 mm, depth 18.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="68.503937" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-43"><title>Adélie 43 (PAL0708, N27A1). Length 36.0 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="124.374803" y="161.364829" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-44"><title>Adélie 44 (PAL0708, N27A2). Length 44.1 mm, depth 19.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="75.401575" y="208.39895" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-45"><title>Adélie 45 (PAL0708, N28A1). Length 37.0 mm, depth 16.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="93.335433" y="176.48294" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-46"><title>Adélie 46 (PAL0708, N28A2). Length 39.6 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="173.12336" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-47"><title>Adélie 47 (PAL0708, N29A1). Length 41.1 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="78.850394" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-48"><title>Adélie 48 (PAL0708, N29A2). Length 37.5 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="68.503937" y="191.60105" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-49"><title>Adélie 49 (PAL0708, N30A1). Length 36.0 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="111.959055" y="136.167979" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-50"><title>Adélie 50 (PAL0708, N30A2). Length 42.3 mm, depth 21.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="93.335433" y="194.96063" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-51"><title>Adélie 51 (PAL0809, N21A1). Length 39.6 mm, depth 17.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="96.784252" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-52"><title>Adélie 52 (PAL0809, N21A2). Length 40.1 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="61.606299" y="191.60105" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-53"><title>Adélie 53 (PAL0809, N22A1), Adélie 101 (PAL0910, N47A1). Length 35.0 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="109.889764" y="164.724409" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-54"><title>Adélie 54 (PAL0809, N22A2). Length 42.0 mm, depth 19.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="58.15748" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-55"><title>Adélie 55 (PAL0809, N23A1). Length 34.5 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="105.751181" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-56"><title>Adélie 56 (PAL0809, N23A2). Length 41.4 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="89.19685" y="198.32021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-57"><title>Adélie 57 (PAL0809, N24A1). Length 39.0 mm, depth 17.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="100.233071" y="176.48294" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-58"><title>Adélie 58 (PAL0809, N24A2). Length 40.6 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="71.952756" y="213.43832" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-59"><title>Adélie 59 (PAL0809, N25A1). Length 36.5 mm, depth 16.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="79.540157" y="171.44357" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-60"><title>Adélie 60 (PAL0809, N25A2). Length 37.6 mm, depth 19.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="66.434646" y="208.39895" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-61"><title>Adélie 61 (PAL0809, N27A1). Length 35.7 mm, depth 16.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="105.061417" y="137.847769" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-62"><title>Adélie 62 (PAL0809, N27A2). Length 41.3 mm, depth 21.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="79.540157" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-63"><title>Adélie 63 (PAL0809, N28A1). Length 37.6 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="186.56168" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-64"><title>Adélie 64 (PAL0809, N28A2). Length 41.1 mm, depth 18.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="71.262992" y="205.03937" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-65"><title>Adélie 65 (PAL0809, N29A1). Length 36.4 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="107.130709" y="189.92126" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-66"><title>Adélie 66 (PAL0809, N29A2). Length 41.6 mm, depth 18.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="65.055118" y="220.15748" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-67"><title>Adélie 67 (PAL0809, N30A1). Length 35.5 mm, depth 16.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="171.44357" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-68"><title>Adélie 68 (PAL0809, N30A2). Length 41.1 mm, depth 19.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="67.814173" y="213.43832" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-69"><title>Adélie 69 (PAL0809, N32A1). Length 35.9 mm, depth 16.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="108.510236" y="166.404199" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-70"><title>Adélie 70 (PAL0809, N32A2). Length 41.8 mm, depth 19.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="51.259843" y="173.12336" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-71"><title>Adélie 71 (PAL0809, N34A1). Length 33.5 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="94.025197" y="183.2021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-72"><title>Adélie 72 (PAL0809, N34A2). Length 39.7 mm, depth 18.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="93.335433" y="203.35958" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-73"><title>Adélie 73 (PAL0809, N35A1). Length 39.6 mm, depth 17.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="136.100787" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-74"><title>Adélie 74 (PAL0809, N35A2). Length 45.8 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="65.055118" y="198.32021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-75"><title>Adélie 75 (PAL0809, N36A1). Length 35.5 mm, depth 17.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="115.407874" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-76"><title>Adélie 76 (PAL0809, N36A2). Length 42.8 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="102.302362" y="210.07874" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-77"><title>Adélie 77 (PAL0809, N37A1). Length 40.9 mm, depth 16.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="76.781102" y="166.404199" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-78"><title>Adélie 78 (PAL0809, N37A2). Length 37.2 mm, depth 19.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="69.883465" y="221.83727" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-79"><title>Adélie 79 (PAL0809, N38A1). Length 36.2 mm, depth 16.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="110.579528" y="171.44357" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-80"><title>Adélie 80 (PAL0809, N38A2). Length 42.1 mm, depth 19.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="58.847244" y="203.35958" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-81"><title>Adélie 81 (PAL0809, N39A1). Length 34.6 mm, depth 17.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="116.097638" y="196.64042" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-82"><title>Adélie 82 (PAL0809, N39A2). Length 42.9 mm, depth 17.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="73.332283" y="176.48294" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-83"><title>Adélie 83 (PAL0809, N40A1). Length 36.7 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="62.296063" y="166.404199" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-84"><title>Adélie 84 (PAL0809, N40A2). Length 35.1 mm, depth 19.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="77.470866" y="193.28084" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-85"><title>Adélie 85 (PAL0809, N41A1). Length 37.3 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="105.061417" y="151.286089" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-86"><title>Adélie 86 (PAL0809, N41A2). Length 41.3 mm, depth 20.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="70.573228" y="164.724409" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-87"><title>Adélie 87 (PAL0809, N42A1). Length 36.3 mm, depth 19.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="74.711811" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-88"><title>Adélie 88 (PAL0809, N42A2). Length 36.9 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="84.368504" y="169.76378" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-89"><title>Adélie 89 (PAL0809, N44A1). Length 38.3 mm, depth 19.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="88.507087" y="176.48294" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-90"><title>Adélie 90 (PAL0809, N44A2). Length 38.9 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="66.434646" y="189.92126" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-91"><title>Adélie 91 (PAL0809, N45A1). Length 35.7 mm, depth 18.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-92"><title>Adélie 92 (PAL0809, N45A2). Length 41.1 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="54.708661" y="205.03937" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-93"><title>Adélie 93 (PAL0809, N46A1). Length 34.0 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="93.335433" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-94"><title>Adélie 94 (PAL0809, N46A2). Length 39.6 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="69.883465" y="201.67979" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-95"><title>Adélie 95 (PAL0809, N48A1). Length 36.2 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="101.612598" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-96"><title>Adélie 96 (PAL0809, N48A2). Length 40.8 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="82.988976" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-97"><title>Adélie 97 (PAL0809, N49A1). Length 38.1 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="98.16378" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-98"><title>Adélie 98 (PAL0809, N49A2). Length 40.3 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="48.500787" y="221.83727" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-99"><title>Adélie 99 (PAL0809, N50A1). Length 33.1 mm, depth 16.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="118.166929" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-100"><title>Adélie 100 (PAL0809, N50A2). Length 43.2 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="61.606299" y="191.60105" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-101"><title>Adélie 53 (PAL0809, N22A1), Adélie 101 (PAL0910, N47A1). Length 35.0 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="102.992126" y="156.325459" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-102"><title>Adélie 102 (PAL0910, N47A2). Length 41.0 mm, depth 20.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.229921" y="223.51706" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-103"><title>Adélie 103 (PAL0910, N49A1). Length 37.7 mm, depth 16.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.919685" y="156.325459" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-104"><title>Adélie 104 (PAL0910, N49A2). Length 37.8 mm, depth 20.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="81.609449" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-105"><title>Adélie 29 (PAL0708, N18A1), Adélie 105 (PAL0910, N51A1). Length 37.9 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="94.025197" y="174.80315" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-106"><title>Adélie 106 (PAL0910, N51A2). Length 39.7 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="86.437795" y="203.35958" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-107"><title>Adélie 107 (PAL0910, N53A1). Length 38.6 mm, depth 17.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="83.67874" y="156.325459" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-108"><title>Adélie 108 (PAL0910, N53A2). Length 38.2 mm, depth 20.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="82.988976" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-109"><title>Adélie 109 (PAL0910, N55A1). Length 38.1 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="118.166929" y="173.12336" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-110"><title>Adélie 110 (PAL0910, N55A2). Length 43.2 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="82.988976" y="215.11811" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-111"><title>Adélie 111 (PAL0910, N58A1). Length 38.1 mm, depth 16.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="134.72126" y="151.286089" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-112"><title>Adélie 112 (PAL0910, N58A2). Length 45.6 mm, depth 20.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="94.025197" y="194.96063" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-113"><title>Adélie 113 (PAL0910, N60A1). Length 39.7 mm, depth 17.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="111.269291" y="164.724409" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-114"><title>Adélie 114 (PAL0910, N60A2). Length 42.2 mm, depth 19.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="93.335433" y="144.566929" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-115"><title>Adélie 115 (PAL0910, N61A1). Length 39.6 mm, depth 20.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="114.71811" y="184.88189" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-116"><title>Adélie 116 (PAL0910, N61A2). Length 42.7 mm, depth 18.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="86.437795" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-117"><title>Adélie 117 (PAL0910, N63A1). Length 38.6 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="77.470866" y="147.926509" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-118"><title>Adélie 118 (PAL0910, N63A2). Length 37.3 mm, depth 20.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="66.434646" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-119"><title>Adélie 119 (PAL0910, N64A1). Length 35.7 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-120"><title>Adélie 120 (PAL0910, N64A2). Length 41.1 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="69.883465" y="203.35958" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-121"><title>Adélie 121 (PAL0910, N66A1). Length 36.2 mm, depth 17.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.229921" y="159.685039" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-122"><title>Adélie 122 (PAL0910, N66A2). Length 37.7 mm, depth 19.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="97.474016" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-123"><title>Adélie 123 (PAL0910, N67A1). Length 40.2 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="105.751181" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-124"><title>Adélie 124 (PAL0910, N67A2). Length 41.4 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="62.985827" y="225.19685" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-125"><title>Adélie 125 (PAL0910, N69A1). Length 35.2 mm, depth 15.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="100.233071" y="173.12336" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-126"><title>Adélie 126 (PAL0910, N69A2). Length 40.6 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="87.817323" y="196.64042" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-127"><title>Adélie 127 (PAL0910, N71A1). Length 38.8 mm, depth 17.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="106.440945" y="184.88189" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-128"><title>Adélie 128 (PAL0910, N71A2). Length 41.5 mm, depth 18.3 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="89.19685" y="205.03937" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-129"><title>Adélie 129 (PAL0910, N72A1). Length 39.0 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="124.374803" y="189.92126" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-130"><title>Adélie 130 (PAL0910, N72A2). Length 44.1 mm, depth 18.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="85.748031" y="191.60105" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-131"><title>Adélie 131 (PAL0910, N73A1). Length 38.5 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="117.477165" y="169.76378" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-132"><title>Adélie 132 (PAL0910, N73A2). Length 43.1 mm, depth 19.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="74.022047" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-133"><title>Adélie 133 (PAL0910, N76A1). Length 36.8 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="78.850394" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-134"><title>Adélie 134 (PAL0910, N76A2). Length 37.5 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="82.988976" y="196.64042" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-135"><title>Adélie 135 (PAL0910, N77A1). Length 38.1 mm, depth 17.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="103.68189" y="198.32021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-136"><title>Adélie 136 (PAL0910, N77A2). Length 41.1 mm, depth 17.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="65.744882" y="198.32021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-137"><title>Adélie 137 (PAL0910, N78A1). Length 35.6 mm, depth 17.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="97.474016" y="154.645669" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-138"><title>Adélie 138 (PAL0910, N78A2). Length 40.2 mm, depth 20.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="75.401575" y="215.11811" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-139"><title>Adélie 139 (PAL0910, N79A1). Length 37.0 mm, depth 16.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="94.025197" y="191.60105" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-140"><title>Adélie 140 (PAL0910, N79A2). Length 39.7 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="97.474016" y="205.03937" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-141"><title>Adélie 141 (PAL0910, N80A1). Length 40.2 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="100.233071" y="203.35958" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-142"><title>Adélie 142 (PAL0910, N80A2). Length 40.6 mm, depth 17.2 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="41.60315" y="231.91601" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-143"><title>Adélie 143 (PAL0910, N81A1). Length 32.1 mm, depth 15.5 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="100.922835" y="206.71916" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-144"><title>Adélie 144 (PAL0910, N81A2). Length 40.7 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="77.470866" y="210.07874" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-145"><title>Adélie 145 (PAL0910, N82A1). Length 37.3 mm, depth 16.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="89.19685" y="178.16273" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-146"><title>Adélie 146 (PAL0910, N82A2). Length 39.0 mm, depth 18.7 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="90.576378" y="179.84252" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-147"><title>Adélie 147 (PAL0910, N83A1). Length 39.2 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="72.64252" y="183.2021" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-148"><title>Adélie 148 (PAL0910, N83A2). Length 36.6 mm, depth 18.4 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="68.503937" y="193.28084" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-149"><title>Adélie 149 (PAL0910, N84A1). Length 36.0 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="80.919685" y="188.24147" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-150"><title>Adélie 150 (PAL0910, N84A2). Length 37.8 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="68.503937" y="205.03937" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-151"><title>Adélie 151 (PAL0910, N85A1). Length 36.0 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mf7680a79f6" x="106.440945" y="181.52231" style="fill: #004488; fill-opacity: 0.3; stroke: #004488; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Adelie-152"><title>Adélie 152 (PAL0910, N85A2). Length 41.5 mm, depth 18.5 mm.</title></use>
+    </g>
+   </g>
+   <g id="points-Chinstrap">
+    <defs>
+     <path id="m62df06076c" d="M 0 -1.8  L -1.8 1.8  L 1.8 1.8  z " style="stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55"/>
+    </defs>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#m62df06076c" x="140.929134" y="191.60105" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-1"><title>Chinstrap 1 (PAL0708, N61A1). Length 46.5 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="165.070866" y="164.724409" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-2"><title>Chinstrap 2 (PAL0708, N61A2). Length 50.0 mm, depth 19.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="174.037795" y="169.76378" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-3"><title>Chinstrap 3 (PAL0708, N62A1). Length 51.3 mm, depth 19.2 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="133.341732" y="178.16273" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-4"><title>Chinstrap 4 (PAL0708, N62A2). Length 45.4 mm, depth 18.7 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="183.694488" y="159.685039" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-5"><title>Chinstrap 5 (PAL0708, N64A1). Length 52.7 mm, depth 19.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="131.962205" y="193.28084" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-6"><title>Chinstrap 6 (PAL0708, N64A2). Length 45.2 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="138.170079" y="186.56168" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-7"><title>Chinstrap 7 (PAL0708, N66A1). Length 46.1 mm, depth 18.2 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="174.037795" y="186.56168" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-8"><title>Chinstrap 8 (PAL0708, N66A2). Length 51.3 mm, depth 18.2 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="137.480315" y="174.80315" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-9"><title>Chinstrap 9 (PAL0708, N67A1). Length 46.0 mm, depth 18.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="174.037795" y="158.005249" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-10"><title>Chinstrap 10 (PAL0708, N67A2). Length 51.3 mm, depth 19.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="141.618898" y="193.28084" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-11"><title>Chinstrap 11 (PAL0708, N68A1). Length 46.6 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="176.79685" y="151.286089" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-12"><title>Chinstrap 12 (PAL0708, N68A2). Length 51.7 mm, depth 20.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="144.377953" y="201.67979" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-13"><title>Chinstrap 13 (PAL0708, N69A1). Length 47.0 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="178.866142" y="188.24147" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-14"><title>Chinstrap 14 (PAL0708, N69A2). Length 52.0 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="136.790551" y="205.03937" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-15"><title>Chinstrap 15 (PAL0708, N70A1). Length 45.9 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="168.519685" y="163.044619" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-16"><title>Chinstrap 16 (PAL0708, N70A2). Length 50.5 mm, depth 19.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="167.140157" y="156.325459" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-17"><title>Chinstrap 17 (PAL0708, N71A1). Length 50.3 mm, depth 20.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="220.251969" y="193.28084" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-18"><title>Chinstrap 18 (PAL0708, N71A2). Length 58.0 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="140.23937" y="179.84252" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-19"><title>Chinstrap 19 (PAL0708, N72A1). Length 46.4 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="159.552756" y="186.56168" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-20"><title>Chinstrap 20 (PAL0708, N72A2). Length 49.2 mm, depth 18.2 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="112.648819" y="201.67979" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-21"><title>Chinstrap 21 (PAL0708, N73A1). Length 42.4 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="154.724409" y="198.32021" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-22"><title>Chinstrap 22 (PAL0708, N73A2). Length 48.5 mm, depth 17.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="118.166929" y="213.43832" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-23"><title>Chinstrap 23 (PAL0708, N85A1). Length 43.2 mm, depth 16.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="169.209449" y="166.404199" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-24"><title>Chinstrap 24 (PAL0708, N85A2). Length 50.6 mm, depth 19.4 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="142.308661" y="191.60105" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-25"><title>Chinstrap 25 (PAL0708, N89A1). Length 46.7 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="178.866142" y="173.12336" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-26"><title>Chinstrap 26 (PAL0708, N89A2). Length 52.0 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="168.519685" y="183.2021" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-27"><title>Chinstrap 27 (PAL0809, N61A1). Length 50.5 mm, depth 18.4 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="161.622047" y="173.12336" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-28"><title>Chinstrap 28 (PAL0809, N61A2). Length 49.5 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="140.23937" y="193.28084" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-29"><title>Chinstrap 29 (PAL0809, N62A1). Length 46.4 mm, depth 17.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="184.384252" y="156.325459" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-30"><title>Chinstrap 30 (PAL0809, N62A2). Length 52.8 mm, depth 20.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="102.302362" y="213.43832" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-31"><title>Chinstrap 31 (PAL0809, N63A1). Length 40.9 mm, depth 16.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="194.040945" y="142.887139" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-32"><title>Chinstrap 32 (PAL0809, N63A2). Length 54.2 mm, depth 20.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="113.338583" y="211.75853" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-33"><title>Chinstrap 33 (PAL0809, N65A1). Length 42.5 mm, depth 16.7 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="171.968504" y="176.48294" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-34"><title>Chinstrap 34 (PAL0809, N65A2). Length 51.0 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="163.001575" y="179.84252" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-35"><title>Chinstrap 35 (PAL0809, N67A1). Length 49.7 mm, depth 18.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="147.826772" y="210.07874" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-36"><title>Chinstrap 36 (PAL0809, N67A2). Length 47.5 mm, depth 16.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="148.516535" y="184.88189" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-37"><title>Chinstrap 37 (PAL0809, N69A1). Length 47.6 mm, depth 18.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="178.866142" y="144.566929" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-38"><title>Chinstrap 38 (PAL0809, N69A2). Length 52.0 mm, depth 20.7 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="143.688189" y="213.43832" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-39"><title>Chinstrap 39 (PAL0809, N72A1). Length 46.9 mm, depth 16.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="189.212598" y="158.005249" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-40"><title>Chinstrap 40 (PAL0809, N72A2). Length 53.5 mm, depth 19.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="158.173228" y="164.724409" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-41"><title>Chinstrap 41 (PAL0809, N74A1). Length 49.0 mm, depth 19.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="138.859843" y="198.32021" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-42"><title>Chinstrap 42 (PAL0809, N74A2). Length 46.2 mm, depth 17.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="171.27874" y="171.44357" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-43"><title>Chinstrap 43 (PAL0809, N75A1). Length 50.9 mm, depth 19.1 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="134.031496" y="206.71916" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-44"><title>Chinstrap 44 (PAL0809, N75A2). Length 45.5 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="171.27874" y="191.60105" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-45"><title>Chinstrap 45 (PAL0910, N86A1). Length 50.9 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="170.588976" y="181.52231" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-46"><title>Chinstrap 46 (PAL0910, N86A2). Length 50.8 mm, depth 18.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="165.76063" y="191.60105" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-47"><title>Chinstrap 47 (PAL0910, N87A1). Length 50.1 mm, depth 17.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="158.173228" y="163.044619" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-48"><title>Chinstrap 48 (PAL0910, N87A2). Length 49.0 mm, depth 19.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="175.417323" y="178.16273" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-49"><title>Chinstrap 49 (PAL0910, N88A1). Length 51.5 mm, depth 18.7 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="163.691339" y="201.67979" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-50"><title>Chinstrap 50 (PAL0910, N88A2). Length 49.8 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="151.965354" y="216.7979" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-51"><title>Chinstrap 51 (PAL0910, N90A1). Length 48.1 mm, depth 16.4 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="174.727559" y="173.12336" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-52"><title>Chinstrap 52 (PAL0910, N90A2). Length 51.4 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="135.411024" y="201.67979" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-53"><title>Chinstrap 53 (PAL0910, N92A1). Length 45.7 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="169.899213" y="161.364829" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-54"><title>Chinstrap 54 (PAL0910, N92A2). Length 50.7 mm, depth 19.7 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="113.338583" y="201.67979" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-55"><title>Chinstrap 55 (PAL0910, N93A1). Length 42.5 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="180.245669" y="176.48294" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-56"><title>Chinstrap 56 (PAL0910, N93A2). Length 52.2 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="131.962205" y="213.43832" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-57"><title>Chinstrap 57 (PAL0910, N94A1). Length 45.2 mm, depth 16.6 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="160.24252" y="158.005249" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-58"><title>Chinstrap 58 (PAL0910, N94A2). Length 49.3 mm, depth 19.9 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="166.450394" y="176.48294" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-59"><title>Chinstrap 59 (PAL0910, N95A1). Length 50.2 mm, depth 18.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="134.72126" y="166.404199" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-60"><title>Chinstrap 60 (PAL0910, N95A2). Length 45.6 mm, depth 19.4 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="178.176378" y="164.724409" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-61"><title>Chinstrap 61 (PAL0910, N96A1). Length 51.9 mm, depth 19.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="142.998425" y="215.11811" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-62"><title>Chinstrap 62 (PAL0910, N96A2). Length 46.8 mm, depth 16.5 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="135.411024" y="206.71916" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-63"><title>Chinstrap 63 (PAL0910, N98A1). Length 45.7 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="205.077165" y="159.685039" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-64"><title>Chinstrap 64 (PAL0910, N98A2). Length 55.8 mm, depth 19.8 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="120.23622" y="188.24147" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-65"><title>Chinstrap 65 (PAL0910, N99A1). Length 43.5 mm, depth 18.1 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="162.311811" y="186.56168" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-66"><title>Chinstrap 66 (PAL0910, N99A2). Length 49.6 mm, depth 18.2 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="170.588976" y="173.12336" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-67"><title>Chinstrap 67 (PAL0910, N100A1). Length 50.8 mm, depth 19.0 mm.</title></use>
+     <use xlink:href="#m62df06076c" x="166.450394" y="178.16273" style="fill: #bb5566; fill-opacity: 0.3; stroke: #bb5566; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Chinstrap-68"><title>Chinstrap 68 (PAL0910, N100A2). Length 50.2 mm, depth 18.7 mm.</title></use>
+    </g>
+   </g>
+   <g id="points-Gentoo">
+    <defs>
+     <path id="mbf150202c5" d="M -1.8 1.8  L 1.8 1.8  L 1.8 -1.8  L -1.8 -1.8  z " style="stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55"/>
+    </defs>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#mbf150202c5" x="138.170079" y="270.551181" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-1"><title>Gentoo 1 (PAL0708, N31A1). Length 46.1 mm, depth 13.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="165.070866" y="218.47769" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-2"><title>Gentoo 2 (PAL0708, N31A2). Length 50.0 mm, depth 16.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="156.103937" y="255.433071" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-3"><title>Gentoo 3 (PAL0708, N32A1). Length 48.7 mm, depth 14.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="165.070866" y="236.955381" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-4"><title>Gentoo 4 (PAL0708, N32A2). Length 50.0 mm, depth 15.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="148.516535" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-5"><title>Gentoo 5 (PAL0708, N33A1). Length 47.6 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="140.929134" y="265.511811" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-6"><title>Gentoo 6 (PAL0708, N33A2). Length 46.5 mm, depth 13.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="133.341732" y="247.034121" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-7"><title>Gentoo 7 (PAL0708, N34A1). Length 45.4 mm, depth 14.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="142.308661" y="235.275591" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-8"><title>Gentoo 8 (PAL0708, N34A2). Length 46.7 mm, depth 15.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="118.856693" y="267.191601" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-9"><title>Gentoo 9 (PAL0708, N35A1). Length 43.3 mm, depth 13.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="142.998425" y="233.595801" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-10"><title>Gentoo 10 (PAL0708, N35A2). Length 46.8 mm, depth 15.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="102.302362" y="262.152231" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-11"><title>Gentoo 11 (PAL0708, N36A1). Length 40.9 mm, depth 13.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="158.173228" y="221.83727" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-12"><title>Gentoo 12 (PAL0708, N36A2). Length 49.0 mm, depth 16.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="134.031496" y="262.152231" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-13"><title>Gentoo 13 (PAL0708, N37A1). Length 45.5 mm, depth 13.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="154.034646" y="247.034121" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-14"><title>Gentoo 14 (PAL0708, N37A2). Length 48.4 mm, depth 14.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="136.100787" y="247.034121" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-15"><title>Gentoo 15 (PAL0708, N38A1). Length 45.8 mm, depth 14.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="160.24252" y="228.55643" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-16"><title>Gentoo 16 (PAL0708, N38A2). Length 49.3 mm, depth 15.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="109.889764" y="265.511811" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-17"><title>Gentoo 17 (PAL0708, N39A1). Length 42.0 mm, depth 13.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="159.552756" y="236.955381" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-18"><title>Gentoo 18 (PAL0708, N39A2). Length 49.2 mm, depth 15.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="138.859843" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-19"><title>Gentoo 19 (PAL0708, N40A1). Length 46.2 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="156.103937" y="238.635171" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-20"><title>Gentoo 20 (PAL0708, N40A2). Length 48.7 mm, depth 15.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="166.450394" y="252.073491" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-21"><title>Gentoo 21 (PAL0708, N41A1). Length 50.2 mm, depth 14.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.272441" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-22"><title>Gentoo 22 (PAL0708, N41A2), Gentoo 33 (PAL0708, N56A1). Length 45.1 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="140.929134" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-23"><title>Gentoo 23 (PAL0708, N42A1). Length 46.5 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="139.549606" y="226.87664" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-24"><title>Gentoo 24 (PAL0708, N42A2). Length 46.3 mm, depth 15.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="116.097638" y="272.230971" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-25"><title>Gentoo 25 (PAL0708, N44A1). Length 42.9 mm, depth 13.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="138.170079" y="238.635171" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-26"><title>Gentoo 26 (PAL0708, N44A2). Length 46.1 mm, depth 15.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="127.133858" y="252.073491" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-27"><title>Gentoo 27 (PAL0708, N46A1). Length 44.5 mm, depth 14.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="149.896063" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-28"><title>Gentoo 28 (PAL0708, N46A2). Length 47.8 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="152.655118" y="252.073491" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-29"><title>Gentoo 29 (PAL0708, N47A1). Length 48.2 mm, depth 14.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="165.070866" y="235.275591" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-30"><title>Gentoo 30 (PAL0708, N47A2). Length 50.0 mm, depth 15.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="146.447244" y="235.275591" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-31"><title>Gentoo 31 (PAL0708, N50A1). Length 47.3 mm, depth 15.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="115.407874" y="253.753281" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-32"><title>Gentoo 32 (PAL0708, N50A2). Length 42.8 mm, depth 14.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.272441" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-33"><title>Gentoo 22 (PAL0708, N41A2), Gentoo 33 (PAL0708, N56A1). Length 45.1 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="231.288189" y="206.71916" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-34"><title>Gentoo 34 (PAL0708, N56A2). Length 59.6 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="158.862992" y="243.674541" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-35"><title>Gentoo 35 (PAL0809, N2A1). Length 49.1 mm, depth 14.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="154.034646" y="218.47769" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-36"><title>Gentoo 36 (PAL0809, N2A2). Length 48.4 mm, depth 16.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="114.028346" y="262.152231" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-37"><title>Gentoo 37 (PAL0809, N4A1). Length 42.6 mm, depth 13.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="126.444094" y="201.67979" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-38"><title>Gentoo 38 (PAL0809, N4A2). Length 44.4 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="123.685039" y="263.832021" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-39"><title>Gentoo 39 (PAL0809, N5A1). Length 44.0 mm, depth 13.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="156.103937" y="228.55643" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-40"><title>Gentoo 40 (PAL0809, N5A2). Length 48.7 mm, depth 15.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="114.71811" y="262.152231" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-41"><title>Gentoo 41 (PAL0809, N6A1). Length 42.7 mm, depth 13.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="162.311811" y="223.51706" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-42"><title>Gentoo 42 (PAL0809, N6A2). Length 49.6 mm, depth 16.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="132.651969" y="262.152231" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-43"><title>Gentoo 43 (PAL0809, N7A1). Length 45.3 mm, depth 13.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="162.311811" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-44"><title>Gentoo 44 (PAL0809, N7A2). Length 49.6 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="168.519685" y="225.19685" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-45"><title>Gentoo 45 (PAL0809, N8A1), Gentoo 48 (PAL0809, N11A2). Length 50.5 mm, depth 15.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="120.925984" y="258.792651" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-46"><title>Gentoo 46 (PAL0809, N8A2). Length 43.6 mm, depth 13.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="134.031496" y="258.792651" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-47"><title>Gentoo 47 (PAL0809, N11A1). Length 45.5 mm, depth 13.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="168.519685" y="225.19685" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-48"><title>Gentoo 45 (PAL0809, N8A1), Gentoo 48 (PAL0809, N11A2). Length 50.5 mm, depth 15.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="129.892913" y="268.871391" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-49"><title>Gentoo 49 (PAL0809, N12A1). Length 44.9 mm, depth 13.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.962205" y="226.87664" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-50"><title>Gentoo 50 (PAL0809, N12A2). Length 45.2 mm, depth 15.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="141.618898" y="253.753281" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-51"><title>Gentoo 51 (PAL0809, N13A1). Length 46.6 mm, depth 14.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="154.724409" y="255.433071" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-52"><title>Gentoo 52 (PAL0809, N13A2). Length 48.5 mm, depth 14.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.272441" y="250.393701" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-53"><title>Gentoo 53 (PAL0809, N14A1). Length 45.1 mm, depth 14.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="165.76063" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-54"><title>Gentoo 54 (PAL0809, N14A2). Length 50.1 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="140.929134" y="250.393701" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-55"><title>Gentoo 55 (PAL0809, N15A1). Length 46.5 mm, depth 14.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="130.582677" y="233.595801" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-56"><title>Gentoo 56 (PAL0809, N15A2). Length 45.0 mm, depth 15.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="122.305512" y="258.792651" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-57"><title>Gentoo 57 (PAL0809, N16A1). Length 43.8 mm, depth 13.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="134.031496" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-58"><title>Gentoo 58 (PAL0809, N16A2). Length 45.5 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="118.166929" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-59"><title>Gentoo 59 (PAL0809, N17A1). Length 43.2 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="167.829921" y="235.275591" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-60"><title>Gentoo 60 (PAL0809, N17A2). Length 50.4 mm, depth 15.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="132.651969" y="260.472441" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-61"><title>Gentoo 61 (PAL0809, N18A1). Length 45.3 mm, depth 13.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="138.859843" y="241.994751" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-62"><title>Gentoo 62 (PAL0809, N18A2). Length 46.2 mm, depth 14.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="135.411024" y="258.792651" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-63"><title>Gentoo 63 (PAL0809, N19A1). Length 45.7 mm, depth 13.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="194.730709" y="228.55643" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-64"><title>Gentoo 64 (PAL0809, N19A2). Length 54.3 mm, depth 15.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="136.100787" y="253.753281" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-65"><title>Gentoo 65 (PAL0809, N20A1). Length 45.8 mm, depth 14.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="163.691339" y="210.07874" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-66"><title>Gentoo 66 (PAL0809, N20A2). Length 49.8 mm, depth 16.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="138.859843" y="250.393701" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-67"><title>Gentoo 67 (PAL0809, N51A1). Length 46.2 mm, depth 14.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="161.622047" y="220.15748" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-68"><title>Gentoo 68 (PAL0809, N51A2). Length 49.5 mm, depth 16.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="120.23622" y="253.753281" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-69"><title>Gentoo 69 (PAL0809, N53A1). Length 43.5 mm, depth 14.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="169.899213" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-70"><title>Gentoo 70 (PAL0809, N53A2). Length 50.7 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="149.206299" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-71"><title>Gentoo 71 (PAL0809, N54A1). Length 47.7 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="140.23937" y="230.23622" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-72"><title>Gentoo 72 (PAL0809, N54A2). Length 46.4 mm, depth 15.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="152.655118" y="230.23622" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-73"><title>Gentoo 73 (PAL0809, N55A1). Length 48.2 mm, depth 15.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="140.929134" y="243.674541" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-74"><title>Gentoo 74 (PAL0809, N55A2). Length 46.5 mm, depth 14.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="140.23937" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-75"><title>Gentoo 75 (PAL0809, N56A1). Length 46.4 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="155.414173" y="223.51706" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-76"><title>Gentoo 76 (PAL0809, N56A2). Length 48.6 mm, depth 16.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="147.826772" y="253.753281" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-77"><title>Gentoo 77 (PAL0809, N58A1). Length 47.5 mm, depth 14.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="172.658268" y="218.47769" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-78"><title>Gentoo 78 (PAL0809, N58A2). Length 51.1 mm, depth 16.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.962205" y="260.472441" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-79"><title>Gentoo 79 (PAL0809, N60A1). Length 45.2 mm, depth 13.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.962205" y="216.7979" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-80"><title>Gentoo 80 (PAL0809, N60A2). Length 45.2 mm, depth 16.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="158.862992" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-81"><title>Gentoo 81 (PAL0910, N1A1). Length 49.1 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="182.314961" y="230.23622" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-82"><title>Gentoo 82 (PAL0910, N1A2). Length 52.5 mm, depth 15.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="147.137008" y="247.034121" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-83"><title>Gentoo 83 (PAL0910, N6A1). Length 47.4 mm, depth 14.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="165.070866" y="225.19685" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-84"><title>Gentoo 84 (PAL0910, N6A2). Length 50.0 mm, depth 15.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="129.892913" y="260.472441" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-85"><title>Gentoo 85 (PAL0910, N8A1). Length 44.9 mm, depth 13.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="170.588976" y="201.67979" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-86"><title>Gentoo 86 (PAL0910, N8A2). Length 50.8 mm, depth 17.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="119.546457" y="250.393701" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-87"><title>Gentoo 87 (PAL0910, N13A1). Length 43.4 mm, depth 14.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="174.037795" y="253.753281" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-88"><title>Gentoo 88 (PAL0910, N13A2). Length 51.3 mm, depth 14.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="147.826772" y="257.112861" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-89"><title>Gentoo 89 (PAL0910, N14A1). Length 47.5 mm, depth 14.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="179.555906" y="206.71916" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-90"><title>Gentoo 90 (PAL0910, N14A2). Length 52.1 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="147.826772" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-91"><title>Gentoo 91 (PAL0910, N15A1). Length 47.5 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="180.245669" y="205.03937" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-92"><title>Gentoo 92 (PAL0910, N15A2). Length 52.2 mm, depth 17.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="134.031496" y="248.713911" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-93"><title>Gentoo 93 (PAL0910, N18A1). Length 45.5 mm, depth 14.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="161.622047" y="221.83727" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-94"><title>Gentoo 94 (PAL0910, N18A2). Length 49.5 mm, depth 16.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="127.133858" y="245.354331" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-95"><title>Gentoo 95 (PAL0910, N19A1). Length 44.5 mm, depth 14.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="170.588976" y="228.55643" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-96"><title>Gentoo 96 (PAL0910, N19A2). Length 50.8 mm, depth 15.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="160.932283" y="226.87664" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-97"><title>Gentoo 97 (PAL0910, N20A1). Length 49.4 mm, depth 15.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="143.688189" y="247.034121" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-98"><title>Gentoo 98 (PAL0910, N20A2). Length 46.9 mm, depth 14.6 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="154.034646" y="250.393701" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-99"><title>Gentoo 99 (PAL0910, N21A1). Length 48.4 mm, depth 14.4 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="172.658268" y="215.11811" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-100"><title>Gentoo 100 (PAL0910, N21A2). Length 51.1 mm, depth 16.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="154.724409" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-101"><title>Gentoo 101 (PAL0910, N22A1). Length 48.5 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="205.766929" y="206.71916" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-102"><title>Gentoo 102 (PAL0910, N22A2). Length 55.9 mm, depth 17.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="145.75748" y="231.91601" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-103"><title>Gentoo 103 (PAL0910, N23A1). Length 47.2 mm, depth 15.5 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="158.862992" y="240.314961" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-104"><title>Gentoo 104 (PAL0910, N23A2). Length 49.1 mm, depth 15.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="146.447244" y="260.472441" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-105"><title>Gentoo 105 (PAL0910, N24A1). Length 47.3 mm, depth 13.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="142.998425" y="221.83727" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-106"><title>Gentoo 106 (PAL0910, N24A2). Length 46.8 mm, depth 16.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="107.820472" y="245.354331" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-107"><title>Gentoo 107 (PAL0910, N28A1). Length 41.7 mm, depth 14.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="188.522835" y="226.87664" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-108"><title>Gentoo 108 (PAL0910, N28A2). Length 53.4 mm, depth 15.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="118.856693" y="257.112861" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-109"><title>Gentoo 109 (PAL0910, N29A1). Length 43.3 mm, depth 14.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="151.965354" y="238.635171" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-110"><title>Gentoo 110 (PAL0910, N29A2). Length 48.1 mm, depth 15.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="168.519685" y="236.955381" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-111"><title>Gentoo 111 (PAL0910, N32A1). Length 50.5 mm, depth 15.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="163.691339" y="225.19685" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-112"><title>Gentoo 112 (PAL0910, N32A2). Length 49.8 mm, depth 15.9 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="120.23622" y="236.955381" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-113"><title>Gentoo 113 (PAL0910, N34A1). Length 43.5 mm, depth 15.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="175.417323" y="218.47769" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-114"><title>Gentoo 114 (PAL0910, N34A2). Length 51.5 mm, depth 16.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="138.859843" y="255.433071" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-115"><title>Gentoo 115 (PAL0910, N35A1). Length 46.2 mm, depth 14.1 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="200.248819" y="223.51706" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-116"><title>Gentoo 116 (PAL0910, N35A2). Length 55.1 mm, depth 16.0 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="127.133858" y="228.55643" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-117"><title>Gentoo 117 (PAL0910, N36A1). Length 44.5 mm, depth 15.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="156.793701" y="220.15748" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-118"><title>Gentoo 118 (PAL0910, N36A2). Length 48.8 mm, depth 16.2 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="145.75748" y="262.152231" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-119"><title>Gentoo 119 (PAL0910, N38A1). Length 47.2 mm, depth 13.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="142.998425" y="252.073491" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-121"><title>Gentoo 121 (PAL0910, N39A1). Length 46.8 mm, depth 14.3 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="167.829921" y="228.55643" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-122"><title>Gentoo 122 (PAL0910, N39A2). Length 50.4 mm, depth 15.7 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="131.962205" y="243.674541" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-123"><title>Gentoo 123 (PAL0910, N43A1). Length 45.2 mm, depth 14.8 mm.</title></use>
+     <use xlink:href="#mbf150202c5" x="164.381102" y="221.83727" style="fill: #ddaa33; fill-opacity: 0.3; stroke: #1f1f1f; stroke-opacity: 0.86; stroke-width: 0.55" id="split-Gentoo-124"><title>Gentoo 124 (PAL0910, N43A2). Length 49.9 mm, depth 16.1 mm.</title></use>
+    </g>
+   </g>
+   <g id="patch_24">
+    <path d="M 34.015748 280.629921  L 34.015748 121.889764  " style="fill: none; stroke: #1f1f1f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 34.015748 280.629921  L 240.944882 280.629921  " style="fill: none; stroke: #1f1f1f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="fit-Adelie-0">
+    <path d="M 41.60315 204.204395  L 137.480315 162.448217  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #ffffff; stroke-width: 2.3"/>
+   </g>
+   <g id="fit-Adelie-1">
+    <path d="M 41.60315 204.204395  L 137.480315 162.448217  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #004488; stroke-width: 1.05"/>
+   </g>
+   <g id="fit-Chinstrap-0">
+    <path d="M 102.302362 212.470767  L 220.251969 148.641762  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #ffffff; stroke-width: 2.3"/>
+   </g>
+   <g id="fit-Chinstrap-1">
+    <path d="M 102.302362 212.470767  L 220.251969 148.641762  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #bb5566; stroke-width: 1.05"/>
+   </g>
+   <g id="fit-Gentoo-0">
+    <path d="M 102.302362 263.342498  L 231.288189 198.996643  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #ffffff; stroke-width: 2.3"/>
+   </g>
+   <g id="fit-Gentoo-1">
+    <path d="M 102.302362 263.342498  L 231.288189 198.996643  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #1f1f1f; stroke-width: 1.55"/>
+   </g>
+   <g id="fit-Gentoo-2">
+    <path d="M 102.302362 263.342498  L 231.288189 198.996643  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke: #ddaa33; stroke-width: 1.05"/>
+   </g>
+   <g id="fit-Pooled-0">
+    <path d="M 41.60315 187.295997  L 231.288189 226.570919  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke-dasharray: 9.2,5.75; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 2.3"/>
+   </g>
+   <g id="fit-Pooled-1">
+    <path d="M 41.60315 187.295997  L 231.288189 226.570919  " clip-path="url(#p9562e1a75b)" style="fill: none; stroke-dasharray: 4.2,2.625; stroke-dashoffset: 0; stroke: #1f1f1f; stroke-width: 1.05"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="C0_0_e1c158bb77" d="M 0 3.7  C 0.981251 3.7 1.922446 3.310145 2.616295 2.616295  C 3.310145 1.922446 3.7 0.981251 3.7 -0  C 3.7 -0.981251 3.310145 -1.922446 2.616295 -2.616295  C 1.922446 -3.310145 0.981251 -3.7 0 -3.7  C -0.981251 -3.7 -1.922446 -3.310145 -2.616295 -2.616295  C -3.310145 -1.922446 -3.7 -0.981251 -3.7 0  C -3.7 0.981251 -3.310145 1.922446 -2.616295 2.616295  C -1.922446 3.310145 -0.981251 3.7 0 3.7  z "/>
+    </defs>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C0_0_e1c158bb77" x="81.609449" y="179.84252" style="fill: none; stroke: #ffffff; stroke-width: 1.7"/>
+    </g>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C0_0_e1c158bb77" x="61.606299" y="191.60105" style="fill: none; stroke: #ffffff; stroke-width: 1.7"/>
+    </g>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C0_0_e1c158bb77" x="131.272441" y="248.713911" style="fill: none; stroke: #ffffff; stroke-width: 1.7"/>
+    </g>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C0_0_e1c158bb77" x="168.519685" y="225.19685" style="fill: none; stroke: #ffffff; stroke-width: 1.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="C1_0_e1c158bb77" d="M 0 3.7  C 0.981251 3.7 1.922446 3.310145 2.616295 2.616295  C 3.310145 1.922446 3.7 0.981251 3.7 -0  C 3.7 -0.981251 3.310145 -1.922446 2.616295 -2.616295  C 1.922446 -3.310145 0.981251 -3.7 0 -3.7  C -0.981251 -3.7 -1.922446 -3.310145 -2.616295 -2.616295  C -3.310145 -1.922446 -3.7 -0.981251 -3.7 0  C -3.7 0.981251 -3.310145 1.922446 -2.616295 2.616295  C -1.922446 3.310145 -0.981251 3.7 0 3.7  z "/>
+    </defs>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C1_0_e1c158bb77" x="81.609449" y="179.84252" style="fill: none; stroke: #1f1f1f; stroke-width: 0.76"/>
+    </g>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C1_0_e1c158bb77" x="61.606299" y="191.60105" style="fill: none; stroke: #1f1f1f; stroke-width: 0.76"/>
+    </g>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C1_0_e1c158bb77" x="131.272441" y="248.713911" style="fill: none; stroke: #1f1f1f; stroke-width: 0.76"/>
+    </g>
+    <g clip-path="url(#p9562e1a75b)">
+     <use xlink:href="#C1_0_e1c158bb77" x="168.519685" y="225.19685" style="fill: none; stroke: #1f1f1f; stroke-width: 0.76"/>
+    </g>
+   </g>
+  </g>
+  <g id="correlations">
+   <g id="line2d_18">
+    <defs>
+     <path id="md5256af2ab" d="M -0 3.323402  L 3.323402 0  L 0 -3.323402  L -3.323402 -0  z " style="stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#md5256af2ab" x="10.204724" y="340.15748" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m2209c43892" x="10.204724" y="362.834646" style="fill: #004488; stroke: #004488; stroke-width: 0.55"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#mfe777efa07" x="10.204724" y="385.511811" style="fill: #bb5566; stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m31a234f4f3" x="10.204724" y="408.188976" style="fill: #ddaa33; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 58.96063 340.15748  L 97.653543 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 78.307087 336.755906  L 78.307087 343.559055  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 78.307087 340.15748  L 73.759646 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#md5256af2ab" x="73.759646" y="340.15748" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <path d="M 58.96063 362.834646  L 97.653543 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 78.307087 359.433071  L 78.307087 366.23622  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 78.307087 362.834646  L 85.881064 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #004488; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_29">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m2209c43892" x="85.881064" y="362.834646" style="fill: #004488; stroke: #004488; stroke-width: 0.55"/>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <path d="M 58.96063 385.511811  L 97.653543 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 78.307087 382.110236  L 78.307087 388.913386  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 78.307087 385.511811  L 90.950697 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #bb5566; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_33">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#mfe777efa07" x="90.950697" y="385.511811" style="fill: #bb5566; stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_34">
+    <path d="M 58.96063 408.188976  L 97.653543 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 78.307087 404.787402  L 78.307087 411.590551  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 78.307087 408.188976  L 90.754286 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #ddaa33; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_37">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m31a234f4f3" x="90.754286" y="408.188976" style="fill: #ddaa33; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_38">
+    <path d="M 58.96063 425.19685  L 97.653543 425.19685  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 58.96063 425.19685  L 58.96063 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 78.307087 425.19685  L 78.307087 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 97.653543 425.19685  L 97.653543 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 107.858268 340.15748  L 146.551181 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 127.204724 336.755906  L 127.204724 343.559055  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 127.204724 340.15748  L 122.172406 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_45">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#md5256af2ab" x="122.172406" y="340.15748" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_46">
+    <path d="M 107.858268 362.834646  L 146.551181 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_47">
+    <path d="M 127.204724 359.433071  L 127.204724 366.23622  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M 127.204724 362.834646  L 133.69114 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #004488; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_49">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m2209c43892" x="133.69114" y="362.834646" style="fill: #004488; stroke: #004488; stroke-width: 0.55"/>
+    </g>
+   </g>
+   <g id="line2d_50">
+    <path d="M 107.858268 385.511811  L 146.551181 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_51">
+    <path d="M 127.204724 382.110236  L 127.204724 388.913386  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_52">
+    <path d="M 127.204724 385.511811  L 137.371467 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #bb5566; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_53">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#mfe777efa07" x="137.371467" y="385.511811" style="fill: #bb5566; stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_54">
+    <path d="M 107.858268 408.188976  L 146.551181 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 127.204724 404.787402  L 127.204724 411.590551  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_56">
+    <path d="M 127.204724 408.188976  L 141.249873 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #ddaa33; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_57">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m31a234f4f3" x="141.249873" y="408.188976" style="fill: #ddaa33; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_58">
+    <path d="M 107.858268 425.19685  L 146.551181 425.19685  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_59">
+    <path d="M 107.858268 425.19685  L 107.858268 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_60">
+    <path d="M 127.204724 425.19685  L 127.204724 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_61">
+    <path d="M 146.551181 425.19685  L 146.551181 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_62">
+    <path d="M 156.755906 340.15748  L 195.448819 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_63">
+    <path d="M 176.102362 336.755906  L 176.102362 343.559055  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_64">
+    <path d="M 176.102362 340.15748  L 171.613241 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_65">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#md5256af2ab" x="171.613241" y="340.15748" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_66">
+    <path d="M 156.755906 362.834646  L 195.448819 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_67">
+    <path d="M 176.102362 359.433071  L 176.102362 366.23622  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_68">
+    <path d="M 176.102362 362.834646  L 184.598603 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #004488; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_69">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m2209c43892" x="184.598603" y="362.834646" style="fill: #004488; stroke: #004488; stroke-width: 0.55"/>
+    </g>
+   </g>
+   <g id="line2d_70">
+    <path d="M 156.755906 385.511811  L 195.448819 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_71">
+    <path d="M 176.102362 382.110236  L 176.102362 388.913386  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_72">
+    <path d="M 176.102362 385.511811  L 193.198592 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #bb5566; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_73">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#mfe777efa07" x="193.198592" y="385.511811" style="fill: #bb5566; stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_74">
+    <path d="M 156.755906 408.188976  L 195.448819 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_75">
+    <path d="M 176.102362 404.787402  L 176.102362 411.590551  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_76">
+    <path d="M 176.102362 408.188976  L 186.715141 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #ddaa33; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_77">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m31a234f4f3" x="186.715141" y="408.188976" style="fill: #ddaa33; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_78">
+    <path d="M 156.755906 425.19685  L 195.448819 425.19685  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_79">
+    <path d="M 156.755906 425.19685  L 156.755906 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_80">
+    <path d="M 176.102362 425.19685  L 176.102362 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_81">
+    <path d="M 195.448819 425.19685  L 195.448819 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_82">
+    <path d="M 205.653543 340.15748  L 244.346457 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_83">
+    <path d="M 225 336.755906  L 225 343.559055  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_84">
+    <path d="M 225 340.15748  L 220.674075 340.15748  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_85">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#md5256af2ab" x="220.674075" y="340.15748" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_86">
+    <path d="M 205.653543 362.834646  L 244.346457 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_87">
+    <path d="M 225 359.433071  L 225 366.23622  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_88">
+    <path d="M 225 362.834646  L 233.590318 362.834646  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #004488; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_89">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m2209c43892" x="233.590318" y="362.834646" style="fill: #004488; stroke: #004488; stroke-width: 0.55"/>
+    </g>
+   </g>
+   <g id="line2d_90">
+    <path d="M 205.653543 385.511811  L 244.346457 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_91">
+    <path d="M 225 382.110236  L 225 388.913386  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_92">
+    <path d="M 225 385.511811  L 236.123598 385.511811  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #bb5566; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_93">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#mfe777efa07" x="236.123598" y="385.511811" style="fill: #bb5566; stroke: #bb5566; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_94">
+    <path d="M 205.653543 408.188976  L 244.346457 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #c7c7c7; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_95">
+    <path d="M 225 404.787402  L 225 411.590551  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #636363; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_96">
+    <path d="M 225 408.188976  L 237.330476 408.188976  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #ddaa33; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_97">
+    <g clip-path="url(#p0fc79ac4cf)">
+     <use xlink:href="#m31a234f4f3" x="237.330476" y="408.188976" style="fill: #ddaa33; stroke: #1f1f1f; stroke-width: 0.55; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_98">
+    <path d="M 205.653543 425.19685  L 244.346457 425.19685  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_99">
+    <path d="M 205.653543 425.19685  L 205.653543 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_100">
+    <path d="M 225 425.19685  L 225 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_101">
+    <path d="M 244.346457 425.19685  L 244.346457 427.748031  " clip-path="url(#p0fc79ac4cf)" style="fill: none; stroke: #1f1f1f; stroke-width: 0.55; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="5.952756" y="325.219919" transform="rotate(-0 5.952756 325.219919)">c</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="19.84252" y="324.961061" transform="rotate(-0 19.84252 324.961061)">r (n)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="18.141732" y="341.969004" transform="rotate(-0 18.141732 341.969004)">Pooled</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="18.141732" y="364.646169" transform="rotate(-0 18.141732 364.646169)">Adélie</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="18.141732" y="387.323334" transform="rotate(-0 18.141732 387.323334)">Chinstrap</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1f1f" x="18.141732" y="410.0005" transform="rotate(-0 18.141732 410.0005)">Gentoo</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="78.307087" y="324.96113" transform="rotate(-0 78.307087 324.96113)">All seasons</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="78.307087" y="351.000388" transform="rotate(-0 78.307087 351.000388)">−0.24 (342)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="78.307087" y="373.677554" transform="rotate(-0 78.307087 373.677554)">+0.39 (151)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="78.307087" y="396.354719" transform="rotate(-0 78.307087 396.354719)">+0.65 (68)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="78.307087" y="419.031884" transform="rotate(-0 78.307087 419.031884)">+0.64 (123)</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="58.96063" y="434.790108" transform="rotate(-0 58.96063 434.790108)">−1</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="78.307087" y="434.790108" transform="rotate(-0 78.307087 434.790108)">0</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="97.653543" y="434.790108" transform="rotate(-0 97.653543 434.790108)">1</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="127.204724" y="324.96113" transform="rotate(-0 127.204724 324.96113)">2007–08</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="127.204724" y="351.000388" transform="rotate(-0 127.204724 351.000388)">−0.26 (109)</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="127.204724" y="373.677554" transform="rotate(-0 127.204724 373.677554)">+0.34 (49)</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="127.204724" y="396.354719" transform="rotate(-0 127.204724 396.354719)">+0.53 (26)</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="127.204724" y="419.031884" transform="rotate(-0 127.204724 419.031884)">+0.73 (34)</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="107.858268" y="434.790108" transform="rotate(-0 107.858268 434.790108)">−1</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="127.204724" y="434.790108" transform="rotate(-0 127.204724 434.790108)">0</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="146.551181" y="434.790108" transform="rotate(-0 146.551181 434.790108)">1</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="176.102362" y="324.96113" transform="rotate(-0 176.102362 324.96113)">2008–09</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="176.102362" y="351.000388" transform="rotate(-0 176.102362 351.000388)">−0.23 (114)</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="176.102362" y="373.677554" transform="rotate(-0 176.102362 373.677554)">+0.44 (50)</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="176.102362" y="396.354719" transform="rotate(-0 176.102362 396.354719)">+0.88 (18)</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="176.102362" y="419.031884" transform="rotate(-0 176.102362 419.031884)">+0.55 (46)</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="156.755906" y="434.790108" transform="rotate(-0 156.755906 434.790108)">−1</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="176.102362" y="434.790108" transform="rotate(-0 176.102362 434.790108)">0</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="195.448819" y="434.790108" transform="rotate(-0 195.448819 434.790108)">1</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="225" y="324.96113" transform="rotate(-0 225 324.96113)">2009–10</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="225" y="351.000388" transform="rotate(-0 225 351.000388)">−0.22 (119)</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="225" y="373.677554" transform="rotate(-0 225 373.677554)">+0.44 (52)</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="225" y="396.354719" transform="rotate(-0 225 396.354719)">+0.57 (24)</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="225" y="419.031884" transform="rotate(-0 225 419.031884)">+0.64 (43)</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="205.653543" y="434.790108" transform="rotate(-0 205.653543 434.790108)">−1</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="225" y="434.790108" transform="rotate(-0 225 434.790108)">0</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f1f1f" x="244.346457" y="434.790108" transform="rotate(-0 244.346457 434.790108)">1</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0fc79ac4cf">
+   <rect x="0" y="0" width="252.283465" height="442.204724"/>
+  </clipPath>
+  <clipPath id="p8d40ed9ce2">
+   <rect x="2.834646" y="1.417323" width="141.732283" height="107.716535"/>
+  </clipPath>
+  <clipPath id="p9562e1a75b">
+   <rect x="34.015748" y="121.889764" width="206.929134" height="158.740157"/>
+  </clipPath>
+ </defs>
+</svg>
