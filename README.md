@@ -27,7 +27,7 @@
 | 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (one ModelFinder-selected substitution model, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
 | 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
 | ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
-| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Connects scientific cartoons to quantitative evidence and makes standalone plots with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python, exported at journal dimensions. | [R + Python figures](examples/scientific-plotting/) |
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
@@ -65,10 +65,10 @@ Every example below was produced by the skills themselves from simulated data wi
   <img src="examples/tree-comparison/output/tree_comparison.png" alt="Tree comparison: species tree and gene tree facing each other with conflicting branches highlighted" width="80%">
 </p>
 
-**scientific-plotting** pairs a schematic with the data it explains. In this simulated example, the exon blocks identify the RNA forms counted below. Dashed outlines mark hypothetical proteins. The paired observations show one plant with the opposite pattern. [See all three layouts in R and Python →](examples/scientific-plotting/)
+**scientific-plotting** connects original biological drawings to individual measurements. In this simulated example, follow the gold ring from the enlarged spore to G3, column 2 and then to its numbered point. The cap drawings explain the two groups. The 39 complete observations reveal where they overlap. [See all four layouts in R and Python →](examples/scientific-plotting/)
 
 <p align="center">
-  <img src="examples/scientific-plotting/evidence_python.png" alt="Simulated exon inclusion in root and leaf RNA. Inclusion is higher in leaves in five of six paired plants." width="90%">
+  <img src="examples/scientific-plotting/spores_python.png" alt="Schematic gills and pores, measured spore dimensions, and numbered length-to-width ratios for eight simulated fruiting bodies. G3 spore 2 has a ratio of 2.00." width="90%">
 </p>
 
 **single-gene-phylogeny.** Twelve unaligned sequences go in. The skill returns the trimmed alignment, an IQ-TREE tree with ultrafast bootstrap support that recovers the simulated topology, the best-fit model (Q.PFAM+G4), and a methods paragraph with every citation. [Full example →](examples/single-gene-phylogeny/)
@@ -107,6 +107,7 @@ Claude loads a skill automatically when a request matches it. You can also call 
 > /concatenation-phylogeny build a concatenated species tree from alignments/ with concordance factors
 > /coalescent-species-tree run wASTRAL on gene_trees/ rooted on Species_X
 > /tree-comparison which branches differ between concat.treefile and species_tree.tre?
+> /scientific-plotting illustrate the cap surfaces and connect each spore in measurements.csv to its length-to-width ratio
 > /scientific-plotting diagram the two RNA forms and plot pooled and per-plant inclusion from counts.csv
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
 > /scientific-writing tighten the discussion section in draft.md
@@ -150,10 +151,11 @@ science-skills/
 │       └── compare_trees.py          # branch-by-branch comparison, tanglegram figure
 ├── scientific-plotting/
 │   ├── SKILL.md                    # figure design, interpretation and export
-│   ├── references/                 # cartoons, palettes, themes and attribution
+│   ├── references/                 # biological drawing, individual observations, cartoons and style
 │   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
 │   └── templates/
-│       ├── evidence_template.{R,py} # schematic, pooled counts and paired data
+│       ├── spores/                  # illustrated plate, drawing helpers and simulated CSV
+│       ├── evidence_template.{R,py} # tissue samples, RNA forms and paired read counts
 │       ├── rows_template.{R,py}     # sketches beside quantitative rows
 │       └── plot_template.{R,py}     # distribution with individual observations
 └── examples/
@@ -166,7 +168,7 @@ science-skills/
     ├── concatenation-phylogeny/    # supermatrix tree, concordance factors, figure
     ├── coalescent-species-tree/    # wASTRAL tree, quartet support, polytomy tests, figure
     ├── tree-comparison/            # species tree vs a gene tree, and concatenation vs wASTRAL
-    └── scientific-plotting/        # R and Python template figures (PNG + PDF)
+    └── scientific-plotting/        # R and Python figures, editable spore SVG and render.sh
 ```
 
 ## Requirements
@@ -182,7 +184,7 @@ Each skill only needs the tools for its own task.
 | concatenation-phylogeny | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), [IQ-TREE](https://iqtree.github.io/) ≥ 2.2 (3 recommended), Python with `matplotlib` and `pypubfigs` |
 | coalescent-species-tree | [ASTER](https://github.com/chaoszhang/ASTER) (`wastral`, `astral4`), Python with `matplotlib` and `pypubfigs` |
 | tree-comparison | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) ≥ 2.9.3 (needs Python ≥ 3.12), Python with `matplotlib` and `pypubfigs` |
-| scientific-plotting | R with `ggplot2` and `ggpubfigs`, or Python with `matplotlib`, `pypubfigs`, `numpy`, `pandas`, and `seaborn` ≥ 0.13 |
+| scientific-plotting | R with `ggplot2`, `ggpubfigs` and a clipping-capable device for the spore insets, or Python ≥ 3.12 with `matplotlib`, `pypubfigs`, `numpy`, `pandas`, and `seaborn` ≥ 0.13 |
 
 ```bash
 # phylogenetics

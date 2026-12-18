@@ -260,27 +260,6 @@ TC="$EX/tree-comparison"; rm -rf "$TC"; mkdir -p "$TC"
     --names wASTRAL true_tree --outgroup "$OG" -o wastral_vs_true --phykit "$PHYKIT" --no-figure > /dev/null )
 
 ###############################################################################
-echo "== scientific-plotting"
-SP="$EX/scientific-plotting"
-mkdir -p "$SP"
-# Run in the scratch directory so each template can use its standalone filenames.
-render_plots() {
-  local runner=$1 extension=$2 language=$3 template stem
-  for template in plot evidence rows; do
-    stem=$template
-    if [[ "$template" == plot ]]; then stem=figure; fi
-    ( cd "$TMP"
-      "$runner" "$ROOT/scientific-plotting/templates/${template}_template.$extension"
-      mv "$stem.pdf" "$SP/${stem}_$language.pdf"
-      mv "$stem.png" "$SP/${stem}_$language.png" )
-  done
-}
-render_plots python3 py python
-if [[ "${SKIP_R:-0}" != "1" ]] && command -v Rscript >/dev/null && \
-   Rscript -e 'quit(status = !all(sapply(c("ggplot2","ggpubfigs"), requireNamespace, quietly = TRUE)))' 2>/dev/null; then
-  render_plots Rscript R r
-else
-  echo "   (R examples skipped: needs Rscript with ggplot2 and ggpubfigs)"
-fi
+bash "$EX/scientific-plotting/render.sh"
 
 echo "All examples regenerated in $EX"

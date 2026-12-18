@@ -1,16 +1,33 @@
-# Scientific plotting
+# Scientific plotting and illustration
 
-These examples use simulated data. The R and Python templates each generate a vector PDF and a 300 dpi PNG. Choose the smallest layout that explains the measurement.
+These examples use simulated data and original vector drawings. Both R and Python produce a print PDF and a 300 dpi PNG. [Regenerate the figures](#reproduce-the-examples) or [open the skill](../../scientific-plotting/SKILL.md).
 
-## A mechanism and two views of the evidence
+## From mushroom anatomy to individual spores
 
-> /scientific-plotting Show how exon 2 inclusion is measured, compare root and leaf RNA, and keep the six plants visible. Protein products have not been measured.
+> /scientific-plotting Illustrate the two cap surfaces, show how the spore measurements are defined and let me compare every spore within and across fruiting bodies.
 
-![Two RNA forms and possible proteins above a pooled read comparison and six paired observations. Plant P6 reverses the overall trend.](evidence_python.png)
+![Two schematic mushroom undersides with gills or pores above a matrix of spore shapes and numbered dots. Ratios overlap between groups. The highlighted G3 spore 2 measures 9.6 by 4.8 µm and has a ratio of 2.00.](spores_python.png)
 
-**Exon 2 inclusion in simulated plant RNA.** (a) Arcs connect joined exons. Solid blocks represent RNA forms. Dashed arrows and outlines indicate possible translation products, assuming an in-frame coding exon. Segment lengths are schematic. (b) Each informative read spans the flanking exons and counts once. Segment widths show percentages and numbers give read counts. Exon 2 occurs in 90 of 280 root reads (32%) and 187 of 270 leaf reads (69%). (c) Lines connect root (open circle) and leaf (square) samples from each plant. Five of six plants have higher inclusion in leaves. P6 has 60% in roots and 45% in leaves. Both plots summarize the same reads. Pooling gives more weight to samples with more reads.
+**Follow one observation.** Find the gold ring around G3, column 2. Its two axes come from the same record as the enlarged drawing in b and point 2 in d. Download the [editable SVG](spores_python.svg) and open it directly in a current browser. Hover over a shape or point, or press Tab, to highlight both and read the exact dimensions in the footer. The static versions use the same IDs.
 
-The exon symbols double as a key to the bars. The `contrast_three` palette identifies included and skipped forms throughout. The two tissue markers in panel c distinguish samples even in grayscale.
+**Spore dimensions in eight simulated fruiting bodies.** (a) A view from below and two schematic enlargements show the blades of gills and the openings of pores. The [Australian National Botanic Gardens overview of fungal structures](https://www.anbg.gov.au/fungi/ascomycetes-basidiomycetes.html) describes these surfaces. (b) Length divided by width gives a dimensionless ratio. (c) Each row holds five records. The 5 µm scale applies only to the ellipses in c. Their axes represent measured dimensions. The contours are schematic. P3 spore 4 has a length of 10.5 µm and no recorded width. (d) The 39 complete records contribute one numbered point each. Horizontal lines span the observed ranges, and the final column gives within-body medians. Vertical offsets separate close values. Spores from one fruiting body are subsamples. These simulated groups illustrate an overlapping range without establishing a biological association.
+
+| Language | Source | Output |
+|---|---|---|
+| R | [plate.R](../../scientific-plotting/templates/spores/plate.R) · [mushrooms.R](../../scientific-plotting/templates/spores/mushrooms.R) | [PDF](spores_r.pdf) · [PNG](spores_r.png) |
+| Python | [plate.py](../../scientific-plotting/templates/spores/plate.py) · [mushrooms.py](../../scientific-plotting/templates/spores/mushrooms.py) | [PDF](spores_python.pdf) · [PNG](spores_python.png) · [SVG](spores_python.svg) |
+
+Both versions read [simulated.csv](../../scientific-plotting/templates/spores/simulated.csv). Keep the plate script, the drawing helper in the same language and the CSV together. For another study, adapt the body IDs, group labels, column count, measurement limits and highlighted record together.
+
+## From a tissue sample to a proposed protein
+
+> /scientific-plotting Show where root and leaf samples came from, explain exon 2 inclusion, and keep the individual plants and their read counts visible. Protein products have not been measured.
+
+![A plant with two marked tissues alongside the RNA forms and possible protein products. The pooled counts and six pairs show greater inclusion in leaves in five plants. P6 reverses the trend.](evidence_python.png)
+
+**Exon 2 inclusion in simulated plant RNA.** (a) A schematic plant identifies two tissues sampled on each of six plants. The open circle marks root and the square marks leaf. (b) Arcs indicate splice junctions. Solid blocks show RNA forms. Dashed outlines indicate hypothetical proteins, assuming an in-frame coding exon. Segment lengths are schematic. (c) Each informative read spans both flanking exons and counts once. The bar widths give percentages and the numbers give counts. Inclusion occurs in 90 of 280 root reads (32%) and 187 of 270 leaf reads (69%). (d) Paired symbols reuse the tissue key. The columns show included reads over total informative reads. P6 has 24/40 (60%) in root and 18/40 (45%) in leaf. The pooled result gives more weight to samples with more reads. Both panels use the same records.
+
+The plant drawing uses the basic root and shoot organization described in [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/30-1-the-plant-body). The sample markers are attached to the geometry of the leaf blade and a lateral root. Exon symbols double as the key above the pooled counts. The `contrast_three` palette identifies RNA forms, and the plant uses green from `muted_nine`.
 
 | Language | Source | Output |
 |---|---|---|
@@ -39,10 +56,21 @@ The exon symbols double as a key to the bars. The `contrast_three` palette ident
 | ![R growth rates by treatment](figure_r.png) | ![Python growth rates by treatment](figure_python.png) |
 | [plot_template.R](../../scientific-plotting/templates/plot_template.R) · [PDF](figure_r.pdf) | [plot_template.py](../../scientific-plotting/templates/plot_template.py) · [PDF](figure_python.pdf) |
 
-**Simulated growth rates.** Points show 20 observations per group, jittered horizontally. Boxes span the first and third quartiles with the median marked inside. Whiskers extend to the most extreme observations within 1.5 interquartile ranges of the box. Both versions use `ito_seven`. The random draws differ between languages.
+**Simulated growth rates.** Each group has 20 individual observations. Close points stack beside the box, retaining their measured vertical positions. Boxes span the first and third quartiles with the median marked inside. Whiskers extend to the most extreme observations within 1.5 interquartile ranges of the box. Both versions use `ito_seven`. The random draws differ between languages.
 
-## Reproduce one example
+## Reproduce the examples
 
-From a scratch directory, run `Rscript /path/to/scientific-plotting/templates/evidence_template.R` or `python /path/to/scientific-plotting/templates/evidence_template.py`. The examples write to the current directory. Use separate directories for the two languages to keep both sets of files. The [gallery script](../make_examples.sh) regenerates all repository examples and adds language suffixes automatically.
+To generate a single example, run one of these commands from a scratch directory. The two languages use the same output filenames, so use different directories to keep both.
 
-The R templates use ggplot2 and ggpubfigs. The Python templates use matplotlib and pypubfigs, with seaborn for the distribution. Cite [Steenwyk and Rokas (2021)](https://doi.org/10.1128/MRA.00871-21) for the palettes and themes in either language. See the [software references](../../scientific-plotting/references.bib).
+```bash
+python /path/to/scientific-plotting/templates/spores/plate.py
+Rscript /path/to/scientific-plotting/templates/evidence_template.R
+```
+
+Run [render.sh](render.sh) from the repository root to generate this gallery alone. A destination argument keeps the results separate. Without a destination it updates the gallery in place. Set `SKIP_R=1` to render only the Python versions.
+
+```bash
+bash examples/scientific-plotting/render.sh /path/to/output
+```
+
+For all R examples use ggplot2, ggpubfigs and base R's grid graphics. The spore insets need a device with clipping paths, such as a current Cairo device. Python uses matplotlib, pypubfigs, NumPy, pandas and seaborn. See [installation and palette choices](../../scientific-plotting/references/style.md). Cite [Steenwyk and Rokas (2021)](https://doi.org/10.1128/MRA.00871-21) for the palettes and themes in either language and the [plotting libraries](../../scientific-plotting/references.bib) used.
