@@ -33,15 +33,21 @@ def stimulus(path):
 
 
 def prepare(first, second, caption, prompts, out):
+    return prepare_set((first, second), caption, prompts, out)
+
+
+def prepare_set(paths, caption, prompts, out):
+    """Strip metadata and randomize two or three same-size proofs."""
+    if len(paths) not in (2, 3):
+        raise ValueError("Compare two or three proofs.")
     if not prompts or not caption.strip():
         raise ValueError("Supply a nonempty shared caption and at least one prompt.")
-    papers = [(path, *stimulus(path)) for path in (first, second)]
-    if papers[0][1] != papers[1][1]:
-        raise ValueError("Match the two page sizes before comparing comprehension.")
-    if papers[0][2] == papers[1][2]:
-        raise ValueError("The two stimuli render identically.")
-    if secrets.randbelow(2):
-        papers.reverse()
+    papers = [(path, *stimulus(path)) for path in paths]
+    if len({p[1] for p in papers}) != 1:
+        raise ValueError("Match the page sizes before comparing comprehension.")
+    if len({p[2] for p in papers}) != len(papers):
+        raise ValueError("At least two stimuli render identically.")
+    secrets.SystemRandom().shuffle(papers)
     items = "".join(
         f'<label>{html.escape(line)}<textarea rows="3"></textarea></label>' for line in prompts
     )
@@ -49,8 +55,8 @@ def prepare(first, second, caption, prompts, out):
         encoding="utf-8"
     )
     out.mkdir(parents=True, exist_ok=False)
-    key = ["Private version key", "Keep this file separate from the two reader sheets.", ""]
-    for label, (path, (w, h), encoded) in zip("AB", papers, strict=True):
+    key = ["Private version key", "Keep this file separate from the reader sheets.", ""]
+    for label, (path, (w, h), encoded) in zip("ABC"[:len(papers)], papers, strict=True):
         with path.open("rb") as stream:
             digest = hashlib.file_digest(stream, "sha256").hexdigest()
         key.append(f"{label}   {path.name}   SHA-256 {digest}")

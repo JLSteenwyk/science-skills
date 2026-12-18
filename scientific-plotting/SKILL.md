@@ -1,6 +1,6 @@
 ---
 name: scientific-plotting
-description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, verify finished figures and captions against data, test comprehension, compare revisions, or preflight Nature, Science and Cell figures at print size.
+description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, build calibrated image panels, adapt layouts to print width, coordinate manuscript-wide styles, verify figures against data, test comprehension, compare revisions, or preflight Nature, Science and Cell figures at print size.
 ---
 
 # Scientific plotting and illustration
@@ -17,6 +17,8 @@ For publication or substantive critique, use [Evidence review](references/eviden
 - **Illustration alone.** For an organism, structure, process or graphical abstract, construct an original drawing around the distinguishing anatomy and relationships. Identify conjecture and schematic scale. Use [Biological illustration](references/illustration.md).
 - **Illustration with data.** Identify the feature the reader must recognize, then design the drawing and plot together. Show where the measurement comes from, repeat its identifying detail at the data, and preserve a route back to one observation. Use [Biological illustration](references/illustration.md) for drawing and [Cartoons and evidence](references/cartoons.md) for composition.
 - **Individual or dense evidence.** For paired, nested, crowded or multi-track figures, use [Individual observations and information density](references/observations.md). Let each aligned track answer a different question.
+- **Complex publication figure.** Compare [three different compositions](references/art-direction.md) on the same evidence before committing to a layout. Use small proofs, a controlled redraw or the supplied comparison tool. Keep one clear winner in the main deliverable. State what made the comparison easier to read.
+- **Manuscript or supplement.** Define [shared styles and scales](references/manuscripts.md) before building. Reuse names, symbols, units, drawing functions and measurement landmarks across panels. Verify them again in the assembled manuscript.
 
 ## Construct the figure
 
@@ -34,9 +36,26 @@ For publication or substantive critique, use [Evidence review](references/eviden
 | How large is the effect? | Estimates with intervals and a null reference | State the estimator, interval type and level. Use 1 for ratios and 0 for differences. |
 | How do quantities vary together? | Scatter, ordered line or heatmap | Connect only ordered or related observations. Mark log scales, handle zeros explicitly and center signed scales on a meaningful reference. |
 
-## Adapt a starter
+## Make a runnable figure
 
-Use the project's workflow. Otherwise favor R for tabular statistics and Python for Python-based analyses. Open only the closest relevant example. Run it from the desired output directory. For complex illustrations, inspect the rendered starter to see how much detail survives at print size. These four starters use **simulated** data.
+Prefer the user’s existing analysis and language. When a question fits a family below, open [Figure starters](references/figure-starters.md) and the corresponding example input. Use the original records and replace example settings. Adapt the code to the science. A template is optional. Never misrepresent a subject to fit a preset drawing.
+
+| Need | Family and result |
+|---|---|
+| Comparative phylogenomics | `quartet` links labeled gene trees to alignment lengths. `traits` aligns tips, binary characters and a continuous trait. |
+| Genomic architecture | `genome` lays out directional blocks, verified correspondences, exons, signal and a separate protein-domain ruler. |
+| Hierarchical experiment | `paired` shows observations within units, counts, paired changes, incomplete pairs and optional unit-level uncertainty. |
+| Test of a proposed mechanism | `mechanism` compares observations with two predictions. [compose.py](scripts/compose.py) builds three alternatives and optional blind reading sheets. |
+| Spatial evidence | `spatial` links an original calibrated field and exact crop to keyed regions. Preserve intensity values, aspect, sampling and acquisition provenance. |
+| Development or other trajectories | `time` separates individuals, breaks missing visits, aligns stages to elapsed time and reports changing sample sizes. |
+
+Run [figures.py](scripts/figures.py) or the [R bridge](scripts/figures.R). For example, `python scripts/figures.py time --journal nature --width-mm 89 --out example` uses simulated inputs. For a study, pass `--data` and `--settings`, confirm units and use an appropriate `--style`. [paper.py](scripts/paper.py) initializes editable tables, renders a manuscript, builds a searchable offline proof gallery and checks for drift.
+
+For custom drawings, see the [component library](references/drawing-components.md). Render `library` to inspect the standard views. Attach leaders, measurement brackets and insets to returned landmarks, and create new subject-specific geometry when needed. For standalone distributions, `distribution` packs all points at their measured positions and counts exact ties only if needed.
+
+## Other R and Python starting points
+
+Run the closest example from the desired output directory. These four starters use **simulated** data and include native R versions.
 
 | Starting point | R | Python |
 |---|---|---|
@@ -51,9 +70,9 @@ For **real observations**, see the [Palmer study](references/palmer-study.md) an
 
 ## Render, test and deliver
 
-For a first proof, read the result from the **marks before the caption**. For a revision, compare it with the reviewed file and the list of intended edits. Follow [the proof review](references/proof-review.md) for independent checks and [compare_proofs.py](scripts/compare_proofs.py) for a revision. Use [reader_test.py](scripts/reader_test.py) to compare matched versions when the value of an illustration is uncertain. Keep ordinary exploratory plots lightweight.
+For a first proof, read the result from the **marks before the caption**. For a revision, compare it with the reviewed file and the list of intended edits. Follow [the proof review](references/proof-review.md) for independent checks and [compare_proofs.py](scripts/compare_proofs.py) for a revision. Use [reader_test.py](scripts/reader_test.py) to compare matched versions when the value of an illustration is uncertain. Keep ordinary exploratory plots lightweight. For a new workflow, a high-impact change or a requested benchmark, use [independent evaluation](references/independent-evaluation.md). Preserve unseen first-pass results separately from regression tests. Never present an automated or AI check as a human reading study.
 
-- Set the final width before drawing. Use the journal's sizes and panel case. Without a target, try 89 or 178 mm and 8–10 pt labels. Use appropriate italics and mathematical notation. Reflow crowded panels before shrinking type.
+- Set the final width before drawing. Use the journal's sizes and panel case. Without a target, try 89 or 178 mm and 8–10 pt labels. Use appropriate italics and mathematical notation. Measure actual text, symbol footprints and panel heights at placement. Resolve exact coincidences with lanes or explicit multiplicities. Reflow crowded panels before shrinking type. Consider rotating a matrix or moving panels from columns to rows. Never jitter a measured coordinate without disclosure.
 - Export plots and line art as PDF with embedded fonts or SVG with editable text. Keep an editable source and avoid automatic tight cropping. Supply raster formats at the venue's effective resolution. Preserve original pixels for primary images.
 - For manuscript PDFs run [preflight.py](scripts/preflight.py) with the intended width, expected panel letters, caption and alt text. Supply source-derived checks for key claims when practical. Follow [the commands and limits](references/journals.md#preflight-the-actual-pdf). If unavailable, check manually and state what remains unverified. Never certify submission readiness from a file check.
 - **Inspect the saved figure** at final size and in grayscale. Check anatomy, label bounds, overlaps, leader endpoints, axis alignment and scale bars. Trace an ordinary observation and an exception from source to drawing, mark and denominator. Recompute key results independently. Reconcile each summary, header, unit, symbol, caption and accessible description with its contributing rows. Check that the rendered marks are visible even when the file contains all records. Correct errors and render again.
