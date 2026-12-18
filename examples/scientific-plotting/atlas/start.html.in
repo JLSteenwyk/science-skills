@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Scientific plotting and illustration</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light}
+body{margin:0; font:16px/1.55 system-ui,-apple-system,sans-serif; color:#172e40; background:#f5f8f8; border-top:5px solid #004488}
+main,footer{width:min(1260px,94%);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:21px 0}
+header{border-bottom:1px solid #c5d4dc}
+.eyebrow,small{font-size:12px;font-weight:720;text-transform:uppercase;letter-spacing:1.35px;color:#004488}
+header span{font-size:14px;color:#4a6271}
+a{color:#004488;text-underline-offset:3px}
+a:hover{color:#803757}
+section{margin:28px 0}
+.lead{display:grid;grid-template-columns: .93fr 1.55fr;gap:4%;align-items:center}
+figure{margin:0;background:white;padding:12px;border:1px solid #cad7dc;border-radius:8px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:13px;padding:12px 8px 2px;border-top:1px solid #d9e1e7;margin-top:9px}
+h1,h2,h3{margin:0;color:#122e42;line-height:1.12;text-wrap:balance}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em}
+h1{font-size:clamp(38px,4.5vw,61px)}h2{font-size:31px}h3{margin-top:9px;font-size:20px}
+.lead p{max-width:42ch}
+p{margin:13px 0 18px}
+.go{border-radius:5px;color:white;background:#004488;text-decoration:none;font-weight:650;padding:12px 19px;display:inline-block}
+.go:hover{background:#153143;color:white}
+.hint,footer{font-size:14px;color:#455a67}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+article,details{padding:21px;background:white;border:1px solid #c9d6dd;border-radius:8px}
+article{display:flex;flex-direction:column}
+article a{margin-top:auto}
+summary{font-weight:680;cursor:pointer}
+details{margin:12px 0}
+blockquote{border-left:3px solid #004488;margin:15px 0;padding:6px 18px;font:19px/1.5 Georgia,serif;max-width:74ch}
+code{font: .92em ui-monospace,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2f4;padding:16px;color:#123744}
+footer{border-top:1px solid #c5d4dc;margin-top:25px}
+@media(max-width:850px){.lead,.grid{grid-template-columns:1fr;gap:12px}h1{font-size:44px}main,footer{width:91%}h2{font-size:28px}header{padding:13px 0}.lead p{max-width:60ch}article,details{padding:16px}figure{padding:5px}}
+</style>
+<main>
+<header><div class="eyebrow">Science skills &nbsp; / &nbsp; Scientific plotting</div><span>6 figure families &nbsp; · &nbsp; 11 layouts &nbsp; · &nbsp; 2 print widths</span></header>
+<section class="lead">
+<div>
+<h1>From a measurement to a figure</h1>
+<p>Start with a figure you can trace. In the maize study, the two plants in pot I, pair 02 explain why the average for that pot goes in the opposite direction from most of its pairs.</p>
+<a class="go" href="Gallery.html">Explore the editable examples →</a>
+<p class="hint">The gallery uses simulated data. Choose a width and download an editable project. Each ZIP includes a short guide and a request you can give a coding assistant.</p>
+</div>
+<figure><a href="examples/scientific-plotting/benchmark/botany/placement/maize.pdf"><img src="examples/scientific-plotting/benchmark/botany/proof/figure.png" alt="One maize pair beside all 15 height comparisons. In pot I the large negative difference in pair 02 outweighs the two positive differences."></a>
+<figcaption>Darwin’s maize pairs, 1876. The plant forms are schematic. <a href="examples/scientific-plotting/benchmark/botany/proof/figure.pdf">Larger type</a> · <a href="examples/scientific-plotting/benchmark/botany/placement/maize.pdf">183 mm proof</a> · <a href="examples/scientific-plotting/benchmark/botany/placement/maize.svg">Editable SVG</a> · <a href="examples/scientific-plotting/benchmark/botany/placement/measurements.pdf">Data only</a></figcaption>
+</figure>
+</section>
+<section class="grid">
+<article><small>01 &nbsp; Trace a record</small><h3>Which split does gene 26 support?</h3><p>Open Competing trees and search for <code>gene26</code>. Switch to 89 mm. The same observation stays selected as the layout changes.</p><a href="Gallery.html">Open the offline gallery</a></article>
+<article><small>02 &nbsp; Compare layouts</small><h3>Which control separates the models?</h3><p>See three views of the same observations. Check where the predictions disagree, how many measurements are present and what the drawing assumes.</p><a href="comparison/index.html">Compare three compositions</a></article>
+<article><small>03 &nbsp; Build a paper</small><h3>Do the same units mean the same thing?</h3><p>See three related figures with shared terminology and scales. The editable input tables and project settings are in <code>study</code>.</p><a href="manuscript/index.html">Review the manuscript figures</a></article>
+</section>
+<section id="make"><h2>Make your own</h2>
+<details open><summary>Work with a coding assistant</summary>
+<p>Open the extracted folder as a workspace. Use the included <a href="scientific-plotting/SKILL.md">scientific-plotting skill</a> or install that folder in your assistant’s skills directory. For a first pass, try this request.</p>
+<blockquote>Use scientific-plotting/SKILL.md to rebuild study/paper.json. Show me the missing observation in the time series and one individual moving against the median. Explain how to adapt this project to my data. Keep all source files intact.</blockquote>
+<p>For a study, provide the actual observations, figure question, units, biological references and intended print width. Use approved storage and review permissions before sharing any source data.</p></details>
+<details><summary>Rebuild from a terminal</summary><p>From this extracted folder, use a Python 3.12 or newer virtual environment. Installing dependencies can require internet access. The included proofs and gallery work offline.</p>
+<pre><code>python -m pip install -r scientific-plotting/requirements.txt
+python scientific-plotting/scripts/paper.py build study/paper.json --out review-1
+python scientific-plotting/scripts/paper.py audit review-1 --project study/paper.json</code></pre>
+<p>Open <code>review-1/index.html</code>. Use a new output name on each revision. For R, point <code>FIGURE_PYTHON</code> to your virtual environment’s Python and use <a href="scientific-plotting/scripts/figures.R">figures.R</a>. For native R examples, see <a href="scientific-plotting/templates/spores/plate.R">the spore study</a>.</p>
+<p><a href="scientific-plotting/references/figure-starters.md">Input formats</a> · <a href="scientific-plotting/references/drawing-components.md">Drawing components</a> · <a href="scientific-plotting/references/manuscripts.md">Manuscript settings</a></p></details>
+<details><summary>Inspect the evidence and publication limits</summary>
+<p>Follow the <a href="examples/scientific-plotting/benchmark/botany/brief/maize.csv">printed-table transcription</a> into the <a href="examples/scientific-plotting/benchmark/botany/proof/differences.csv">full-precision differences</a>. Check the <a href="examples/scientific-plotting/benchmark/botany/README.md">source notes and calculation</a> and the <a href="examples/scientific-plotting/benchmark/README.md">four benchmark cases</a>.</p>
+<p>The illustrations and reviews were AI-assisted. No human comprehension study or physical print test is claimed. Confirm measurement assumptions, journal specifications and artwork policies before submission. The Cell profile is provisional. Keep research records separate from practice examples.</p></details>
+</section>
+</main>
+<footer>Scientific plotting and illustration · ggpubfigs and pypubfigs <a href="scientific-plotting/references.bib">Citations</a></footer>
+</html>

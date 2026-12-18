@@ -79,6 +79,8 @@ The examples include simulations with fixed seeds and a plotting study using pub
 
 **The same evidence at two widths.** In 342 penguin records, the association between bill length and depth changes sign when species are pooled. The [publication example](examples/scientific-plotting/journals/) includes editable drawings, a data-only version, and a check that reads every plotted coordinate back from the PDF. Compare the [183 mm figure](examples/scientific-plotting/journals/bills_nature.pdf) with the [89 mm version](examples/scientific-plotting/journals/bills_nature_compact.pdf).
 
+**[Build the offline starter kit](examples/scientific-plotting/atlas/#build-the-offline-starter-kit)** to try the gallery, download all 22 editable projects and compare a coordinated set of manuscript figures.
+
 **[Follow a measurement from plant to plot](examples/scientific-plotting/benchmark/botany/)** in Darwin’s maize table. Compare the [illustrated proof](examples/scientific-plotting/benchmark/botany/placement/maize.pdf) with the [measurement-only version](examples/scientific-plotting/benchmark/botany/placement/measurements.pdf). The [four evaluation cases](examples/scientific-plotting/benchmark/) include the original briefs, evidence checks, first results and revisions.
 
 **[Test what the drawing adds](examples/scientific-plotting/reader-study/)** with two matched proofs of ten simulated fish. The [proof review](scientific-plotting/references/proof-review.md) checks visible marks and companion text, prepares offline reader sheets and highlights changes between revisions.

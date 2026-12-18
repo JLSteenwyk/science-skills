@@ -31,6 +31,18 @@ Choose **Download editable project** for the current layout and width or **Get a
 
 The simulated records, the manuscript recipe and the displayed version must stay consistent. Keep the example intact and work on a copy. Use [Replace the example](../../../scientific-plotting/references/figure-starters.md#replace-the-example) before drawing study conclusions.
 
+## Build the offline starter kit
+
+From a Git checkout with [the renderer dependencies](../../../scientific-plotting/requirements.txt) installed, run
+
+```sh
+python examples/scientific-plotting/atlas/package_studio.py Scientific-plotting-starter-kit.zip
+```
+
+Unzip the archive and open `Scientific-plotting/Start-here.html`. The kit includes the gallery, a three-figure manuscript, a composition comparison, the simulation sources, the scientific-plotting skill and the benchmark cases. The HTML previews work without a server. Rendering new figures requires the Python dependencies. Use a new filename on each build.
+
+The builder uses the current committed versions of `scientific-plotting`, `examples/scientific-plotting`, the 50 gene trees and the partition file. It omits uncommitted edits and local study directories. Inspect the contents of a modified fork before distributing it. The builder checks the downloadable projects, manuscript files and source keys before creating the ZIP.
+
 ## Six figure families
 
 | Question | Working examples | Editable inputs |
