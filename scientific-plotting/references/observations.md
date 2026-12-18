@@ -22,12 +22,16 @@ Start with a reader's task. Can they find one individual's measurement, compare 
 
 In [the spore example](../templates/spores/simulated.csv), G3 spore 2 has axes 9.6 and 4.8 µm. The enlarged drawing, column 2 ellipse and point 2 at 2.00 all use that record. P3 spore 4 lacks a width. Its cell retains the known length as 10.5 × NA. There is no ratio point, and the median uses four values. The ratio range line joins the extremes within each row. It represents neither time nor statistical uncertainty.
 
+To check the saved figure from either template, run `python templates/spores/check_plate.py path/to/spores.pdf` from the skill directory with PyMuPDF installed. The [independent checker](../templates/spores/check_plate.py) measures both diameters relative to the 5 µm scale bar using stroke centerlines. It matches each numbered dot to the printed ticks, checks the range and median, and traces the highlighted example through the enlargement. Tolerances are 0.02 µm for dimensions and 0.001 for ratios. These bounds accommodate vector export rounding in this layout. Reassess them after changing the artwork or device. Inspect the schematic cap views separately.
+
 ### Collisions and gaps
 
 - Render at the target dimensions. Measure mark widths including text, outlines and emphasis rings. Sort by value then stable ID. For close or tied values, reuse a vertical lane only after a full symbol width clears. Center occupied lanes on the row and let row height grow. Keep the numeric coordinate exact. See `position()` in [R](../templates/spores/plate.R) or [Python](../templates/spores/plate.py).
 - With two quantitative axes, preserve both coordinates. Use a count at an exact tie, a magnified region, or an ID-linked detail table. State any displacement or aggregation. A transparent cloud can still hide multiplicity.
 - Keep true zeros, below-detection observations, missing values and excluded observations distinct. Leave missing positions visible when the design defines them. Break lines across unobserved intervals when interpolation is unwarranted.
 - Move labels out of thin or empty segments. Use adjacent columns when printing every number on its point would hide the data. Align numerators and denominators with the same row as the marks.
+- For scatterplots try fits beneath observations. Keep opaque backing below the data and interrupt a fit inside a shared-position ring. Compare both the crowded region and the full trend at print size. When nearby records still merge, show a labeled detail with the original coordinates, every record in an explicit window and the selection rationale. Retain the full population in the main view.
+- Recover marks from the rendered page as well as the vector paths. Check the layer order, filled shapes, clips and masks over every suspicious region. The [visibility screen](proof-review.md#automated-checks-on-a-new-study) can locate featureless patches. A clear patch of ink alone cannot establish the correct identity.
 
 ## Link an optional screen view
 

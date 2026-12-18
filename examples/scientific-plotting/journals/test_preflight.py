@@ -69,6 +69,87 @@ class PreflightTests(unittest.TestCase):
         caption.write_text("word " * 300)
         self.assertEqual(self.run_check(1, *args, "--caption", str(caption))["caption_words"], 300)
 
+    def test_independent_marks_labels_and_companions(self):
+        self.text()
+        self.page.draw_rect((30, 52, 48, 62), fill=(0, 68 / 255, 136 / 255))
+        caption, alt, checks = [self.root / name for name in ("c.txt", "a.txt", "key.json")]
+        caption.write_text("Of 12 records, 10 were eligible.\n", encoding="utf-8")
+        alt.write_text("Mean change −2.5 mg.", encoding="utf-8")
+        items = [
+            {
+                "id": "axis",
+                "target": "pdf",
+                "expect": "Mass (mg)",
+                "box_mm": [3, 3, 25, 10],
+                "count": 1,
+            },
+            {"id": "mark", "target": "mark", "expect": "#004488", "box_mm": [9, 17, 18, 23]},
+            {
+                "id": "missing",
+                "target": "mark",
+                "expect": "#004488",
+                "box_mm": [19, 17, 31, 23],
+                "count": 0,
+            },
+            {"id": "count", "target": "caption", "expect": "10 were eligible"},
+            {"id": "sign", "target": "alt", "expect": "-2.5 mg"},
+        ]
+        checks.write_text(json.dumps(items))
+        args = ("--checks", str(checks), "--caption", str(caption), "--alt", str(alt))
+        self.assertEqual(len(self.run_check(0, *args)["evidence_checked"]), 5)
+        # Changing page placement must not move regions within the source PDF.
+        self.run_check(0, *args, "--at-width-mm", "178")
+        alt.write_text("Mean change +2.5 mg.")
+        caption.write_text("Of 12 records, 110 were eligible.")
+        items[0]["box_mm"] = [35, 3, 55, 10]
+        items[1]["expect"] = "#bb5566"
+        items[2]["box_mm"] = [9, 17, 18, 23]
+        checks.write_text(json.dumps(items))
+        self.assertEqual(len(self.run_check(1, *args)["fixes"]), 5)
+
+    def test_uncheckable_is_not_clean(self):
+        self.text()
+        key = self.root / "key.json"
+        missing = {"id": "a", "target": "alt", "expect": "1"}
+        for case in [
+            [],
+            [missing],
+            [missing, missing],
+            [{"id": "x", "target": "mark", "expect": "contrast", "box_mm": [0, 0, 100, 100]}],
+            [{"id": "x", "target": "mark", "expect": "#bb5566"}],
+            [{"id": "x", "target": "pdf", "expect": "1", "box_mm": [0, 0, float("nan"), 1]}],
+        ]:
+            with self.subTest(case=case):
+                key.write_text(json.dumps(case))
+                self.run_check(2, "--checks", str(key))
+
+    def test_covered_minus_survives_extraction(self):
+        self.page.insert_text((23, 25), "−2.4", fontsize=10, fontname="basis")
+        key = self.root / "signed.json"
+        key.write_text(json.dumps([{"id": "effect", "target": "pdf", "expect": "-2.4"}]))
+        self.run_check(0, "--checks", str(key))
+        self.file.unlink()
+        glyph = self.page.get_text("rawdict")["blocks"][0]["lines"][0]["spans"][0]["chars"][0]
+        box = pdf.Rect(glyph["bbox"])
+        self.page.draw_rect(box + (-0.2, -0.2, 0.2, 0.2), color=None, fill=(1, 1, 1))
+        self.assertIn("−2.4", self.page.get_text())
+        self.assertIn("effect", self.run_check(1, "--checks", str(key))["fixes"][0])
+
+    def test_rotation_uses_the_displayed_page(self):
+        self.text()
+        self.page.draw_rect((30, 52, 48, 62), fill=(0, 68 / 255, 136 / 255))
+        self.page.set_rotation(90)
+        key = self.root / "rotated.json"
+        key.write_text(
+            json.dumps(
+                [
+                    {"id": "color", "target": "mark", "expect": "#004488", "box_mm": [19, 10, 25, 18]},
+                    {"id": "unit", "target": "pdf", "expect": "Mass (mg)", "box_mm": [32, 4, 40, 27]},
+                ]
+            )
+        )
+        self.run_check(0, "--checks", str(key))
+
     def test_single_panel_nature_type(self):
         self.text(size=10)
         self.run_check(0)

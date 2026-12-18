@@ -8,12 +8,20 @@
 
 **Follow the evidence.** The drawing defines the axes. In the lower cluster, find the ring at 45.1 mm by 14.5 mm. [Gentoo samples 22 and 33](observations.csv) share that position. Search the SVG source for `split-Gentoo-22` to see both IDs. Each counts once. Two of the 344 records lack measurements and appear only in the ledger. The [table of estimates](estimates.csv) records sample sizes, exclusions, fitted ranges and coefficients.
 
+### See the tie at print size
+
+Fitted lines are drawn behind observations. The 89 mm detail keeps the measurement coordinates fixed. Samples 22 and 33 coincide, while 53 is 0.1 mm shallower. The window was selected after inspecting overlap. The main analysis still includes every eligible record.
+
+<img src="detail.png" alt="Ten Gentoo measurements at nine positions. Samples 22 and 33 share 45.1 by 14.5 mm. Sample 53 has depth 14.4 mm at that length." width="445">
+
+[Detail PDF](detail.pdf) · [SVG](detail.svg) · [Ten records](detail.csv) · [Caption](detail.caption.txt) · [Alt text](detail.alt.txt)
+
 ## Compare the layouts
 
 | Intended placement | What changes | Editable files and text |
 |---|---|---|
 | Nature, 183 × 117 mm | Landmark drawing beside the data, four aligned columns of estimates | [PDF](bills_nature.pdf) · [SVG](bills_nature.svg) · [Caption](bills_nature.caption.txt) · [Alt text](bills_nature.alt.txt) |
-| Nature, 89 × 156 mm | The drawing moves above the plot. Each correlation and count sits under its own mark. | [PDF](bills_nature_compact.pdf) · [SVG](bills_nature_compact.svg) · [Same caption](bills_nature.caption.txt) |
+| Nature, 89 × 156 mm | The drawing moves above the plot. Each correlation and count sits under its own mark. | [PDF](bills_nature_compact.pdf) · [SVG](bills_nature_compact.svg) · [Caption](bills_nature_compact.caption.txt) · [Alt text](bills_nature_compact.alt.txt) |
 | Science, 184 × 125 mm | The same 342 measurements appear twice with identical axes. Grouping reveals the reversal. | [PDF](bills_science.pdf) · [SVG](bills_science.svg) · [Caption](bills_science.caption.txt) · [Alt text](bills_science.alt.txt) |
 | Cell, 174 × 117 mm, provisional | Revised panel letters and horizontal spacing | [PDF](bills_cell.pdf) · [SVG](bills_cell.svg) · [Caption](bills_cell.caption.txt) · [Alt text](bills_cell.alt.txt) |
 
@@ -31,12 +39,16 @@ From the repository root with Python ≥3.12, Matplotlib, pypubfigs, pandas, Num
 gallery=examples/scientific-plotting/journals
 bash "$gallery/render.sh" /path/to/output
 python "$gallery/test_preflight.py"
+python "$gallery/test_proof.py"
 ```
 
 [render.sh](render.sh) rebuilds the table above and runs the [PDF preflight](../../../scientific-plotting/scripts/preflight.py). Without a destination it refreshes the gallery in place. For color vision proofs install `colorspacious` and run the [preflight command](../../../scientific-plotting/references/journals.md#preflight-the-actual-pdf) with `--vision`. Inspect the result at final size.
 
-- [verify.py](verify.py) reads each PDF independently. It matches tick marks to printed numbers, inverts the plotted axes, checks the full multiset of positions and species, tests overlap rings and fitted endpoints, and compares all printed r and n pairs with calculations from the [input CSV](../../../scientific-plotting/templates/bills/measurements.csv). When a matching SVG is present, it also verifies the link from every public sample ID to its plotted location. Its mark recognition is specific to this example.
+- [verify.py](verify.py) runs [the independent reader installed with the skill](../../../scientific-plotting/templates/bills/check_proof.py). It matches every position and ID to the [input CSV](../../../scientific-plotting/templates/bills/measurements.csv), checks rendered mark visibility, species keys, anatomical guides and fit endpoints, and reads correlation markers, stems, counts, season headings and printed values. It checks selected caption, alt text and SVG claims. Its rules depend on this study and layout.
+- [test_proof.py](test_proof.py) introduces 23 edits on disposable copies, one at a time. They include covered marks, swapped headings, a reversed correlation, a duplicated fit, wrong units, an incomplete SVG tooltip and changes to prose alone. The checks were developed using these cases. They provide regression coverage for this example.
 - [verify.R](verify.R) checks the exported ledger against the input and recomputes counts, correlations and regression coefficients using base R. [test_preflight.py](test_preflight.py) exercises the general PDF checker with intentionally flawed exports.
+
+For another design, try the [controlled comparison of two fish figures](../reader-study/). To inspect a later revision of any figure, use the [local comparison report](../../../scientific-plotting/references/proof-review.md#review-a-revision).
 
 ## Sources
 

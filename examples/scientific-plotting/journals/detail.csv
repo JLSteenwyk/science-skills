@@ -1,0 +1,11 @@
+season,species,individual,sample,length_mm,depth_mm,included,at_coordinate
+PAL0708,Gentoo,N34A1,7,45.4,14.6,True,1
+PAL0708,Gentoo,N38A1,15,45.8,14.6,True,1
+PAL0708,Gentoo,N41A2,22,45.1,14.5,True,2
+PAL0708,Gentoo,N46A1,27,44.5,14.3,True,1
+PAL0708,Gentoo,N56A1,33,45.1,14.5,True,2
+PAL0809,Gentoo,N14A1,53,45.1,14.4,True,1
+PAL0809,Gentoo,N20A1,65,45.8,14.2,True,1
+PAL0910,Gentoo,N18A1,93,45.5,14.5,True,1
+PAL0910,Gentoo,N19A1,95,44.5,14.7,True,1
+PAL0910,Gentoo,N43A1,123,45.2,14.8,True,1

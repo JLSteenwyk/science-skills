@@ -27,7 +27,7 @@
 | 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (one ModelFinder-selected substitution model, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
 | 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
 | ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
-| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Checks saved PDFs at their intended journal width. | [R + Python figures](examples/scientific-plotting/) |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Checks printed evidence against source records, prepares reader tests and compares revisions. | [R + Python figures](examples/scientific-plotting/) |
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
@@ -73,6 +73,8 @@ The examples include simulations with fixed seeds and a plotting study using pub
 
 **The same evidence at two widths.** In 342 penguin records, the association between bill length and depth changes sign when species are pooled. The [publication example](examples/scientific-plotting/journals/) includes editable drawings, a data-only version, and a check that reads every plotted coordinate back from the PDF. Compare the [183 mm figure](examples/scientific-plotting/journals/bills_nature.pdf) with the [89 mm version](examples/scientific-plotting/journals/bills_nature_compact.pdf).
 
+**[Test what the drawing adds](examples/scientific-plotting/reader-study/)** with two matched proofs of ten simulated fish. The [proof review](scientific-plotting/references/proof-review.md) checks visible marks and companion text, prepares offline reader sheets and highlights changes between revisions.
+
 **single-gene-phylogeny.** Twelve unaligned sequences go in. The skill returns the trimmed alignment, an IQ-TREE tree with ultrafast bootstrap support that recovers the simulated topology, the best-fit model (Q.PFAM+G4), and a methods paragraph with every citation. [Full example →](examples/single-gene-phylogeny/)
 
 **scientific-writing.** A draft paragraph full of AI-style filler is rewritten into precise scientific prose. A table explains each change, and the self-audit score rises from 13 to 43 out of 50. [Full example →](examples/scientific-writing/)
@@ -112,6 +114,8 @@ Claude loads a skill automatically when a request matches it. You can also call 
 > /scientific-plotting illustrate the cap surfaces and connect each spore in measurements.csv to its length-to-width ratio
 > /scientific-plotting diagram the two RNA forms and plot pooled and per-plant inclusion from counts.csv
 > /scientific-plotting review Fig2.pdf and its caption at 89 mm for Nature and check the result against measurements.csv
+> /scientific-plotting compare the revised Fig2.pdf, caption and alt text with the reviewed copies and explain changes beyond the requested relabeling
+> /scientific-plotting test whether this anatomy panel helps readers recover the measurement without changing the data plot
 > /scientific-plotting make a violin plot of growth rate by strain from results.csv
 > /scientific-writing tighten the discussion section in draft.md
 ```
@@ -155,7 +159,8 @@ science-skills/
 ├── scientific-plotting/
 │   ├── SKILL.md                    # figure design, interpretation and export
 │   ├── references/                 # drawing, observations, journal profiles and evidence review
-│   ├── scripts/preflight.py        # PDF checks at final placement, color and grayscale proofs
+│   ├── scripts/                    # preflight, evidence checks, reader tests and proof comparison
+│   ├── assets/                     # standalone reader sheet template
 │   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
 │   └── templates/
 │       ├── bills/                   # Palmer measurements, illustration and journal layouts
@@ -198,8 +203,8 @@ conda install -c bioconda mafft clipkit iqtree aster
 pip install -U "phykit>=2.10.1" pypubfigs pandas matplotlib biopython
 # plotting (Python)
 pip install pypubfigs matplotlib numpy pandas "seaborn>=0.13"
-# Optional PDF preflight and color vision simulations
-pip install "pymupdf>=1.25.3" colorspacious
+# Optional PDF preflight, reader tests, proof comparison and color vision simulations
+pip install "pymupdf>=1.25.3" numpy colorspacious
 ```
 ```r
 # plotting (R)

@@ -4,6 +4,8 @@ The four R and Python starters below use simulated data and original vector draw
 
 **[Explore the real-data journal example →](journals/)** Follow 342 penguin measurements from bill landmarks to individual points, a reversal in the pooled association and checks by breeding season. Compare full-width and single-column PDFs and verify the marks in the exported file.
 
+**[Does the illustration help? →](reader-study/)** Compare two matched proofs of the same simulated fish measurements. Prepare independent reader sheets, check signed differences and see how to detect an observation covered in the final PDF.
+
 ## From mushroom anatomy to individual spores
 
 > /scientific-plotting Illustrate the two cap surfaces, show how the spore measurements are defined and let me compare every spore within and across fruiting bodies.
@@ -20,6 +22,8 @@ The four R and Python starters below use simulated data and original vector draw
 | Python | [plate.py](../../scientific-plotting/templates/spores/plate.py) · [mushrooms.py](../../scientific-plotting/templates/spores/mushrooms.py) | [PDF](spores_python.pdf) · [PNG](spores_python.png) · [SVG](spores_python.svg) |
 
 Both versions read [simulated.csv](../../scientific-plotting/templates/spores/simulated.csv). Keep the plate script, the drawing helper in the same language and the CSV together. For another study, adapt the body IDs, group labels, column count, measurement limits and highlighted record together.
+
+**Read the dimensions back from the drawings.** Run `python ../../scientific-plotting/templates/spores/check_plate.py spores_r.pdf spores_python.pdf` here with PyMuPDF installed. The [reader](../../scientific-plotting/templates/spores/check_plate.py) measures each ellipse against the printed scale and matches each point to the source. [Seven deliberate edits](test_plate.py) test the scale, an individual shape, the inset, a highlight, a ratio, a median and the handling of a missing width.
 
 ## From a tissue sample to a proposed protein
 

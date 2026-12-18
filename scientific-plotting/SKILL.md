@@ -1,6 +1,6 @@
 ---
 name: scientific-plotting
-description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, review figure evidence, or preflight journal figures including Nature, Science and Cell at final print size.
+description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, verify finished figures and captions against data, test comprehension, compare revisions, or preflight Nature, Science and Cell figures at print size.
 ---
 
 # Scientific plotting and illustration
@@ -11,7 +11,7 @@ Work as both a scientific illustrator and a data analyst. Make it possible to se
 
 Inspect the actual records, images and annotations. Identify the independent unit, nested observations, pairings, denominators, exclusions, missing values and controls. Write one sentence the evidence supports. Separate any proposed explanation. Never invent measurements, specimen features, controls, precision or mechanisms to fill a layout.
 
-For publication or substantive critique, use [Evidence review](references/evidence-review.md). Identify the most plausible alternative reading and make a decisive check visible when the evidence permits. For a named journal or submission, read [Journal preparation](references/journals.md) **before drawing**. Confirm the article type, stage, placement and artwork policy. Account separately for primary images, data graphics and AI-assisted schematics. Preserve a data-only alternative when needed.
+For publication or substantive critique, use [Evidence review](references/evidence-review.md) and [Review the finished proof](references/proof-review.md). Identify the most plausible alternative reading and make a decisive check visible when the evidence permits. For a named journal or submission, read [Journal preparation](references/journals.md) **before drawing**. Confirm the article type, stage, placement and artwork policy. Account separately for primary images, data graphics and AI-assisted schematics. Preserve a data-only alternative when needed.
 
 - **Plot alone.** When labels explain the measurement, give the data the space. Honor simple requests such as a histogram or palette change.
 - **Illustration alone.** For an organism, structure, process or graphical abstract, construct an original drawing around the distinguishing anatomy and relationships. Identify conjecture and schematic scale. Use [Biological illustration](references/illustration.md).
@@ -51,8 +51,10 @@ For **real observations**, see the [Palmer study](references/palmer-study.md) an
 
 ## Render, test and deliver
 
+For a first proof, read the result from the **marks before the caption**. For a revision, compare it with the reviewed file and the list of intended edits. Follow [the proof review](references/proof-review.md) for independent checks and [compare_proofs.py](scripts/compare_proofs.py) for a revision. Use [reader_test.py](scripts/reader_test.py) to compare matched versions when the value of an illustration is uncertain. Keep ordinary exploratory plots lightweight.
+
 - Set the final width before drawing. Use the journal's sizes and panel case. Without a target, try 89 or 178 mm and 8–10 pt labels. Use appropriate italics and mathematical notation. Reflow crowded panels before shrinking type.
 - Export plots and line art as PDF with embedded fonts or SVG with editable text. Keep an editable source and avoid automatic tight cropping. Supply raster formats at the venue's effective resolution. Preserve original pixels for primary images.
-- For manuscript PDFs run [preflight.py](scripts/preflight.py) with the intended width, expected panel letters and caption. Follow [the commands and limits](references/journals.md#preflight-the-actual-pdf). If unavailable, check manually and state what remains unverified. Never certify submission readiness from a file check.
-- **Inspect the saved figure** at final size and in grayscale. Check anatomy, label bounds, overlaps, leader endpoints, axis alignment and scale bars. Trace an ordinary observation and an exception from source to drawing, mark and denominator. Reconcile every summary with its contributing rows. Correct errors and render again.
+- For manuscript PDFs run [preflight.py](scripts/preflight.py) with the intended width, expected panel letters, caption and alt text. Supply source-derived checks for key claims when practical. Follow [the commands and limits](references/journals.md#preflight-the-actual-pdf). If unavailable, check manually and state what remains unverified. Never certify submission readiness from a file check.
+- **Inspect the saved figure** at final size and in grayscale. Check anatomy, label bounds, overlaps, leader endpoints, axis alignment and scale bars. Trace an ordinary observation and an exception from source to drawing, mark and denominator. Recompute key results independently. Reconcile each summary, header, unit, symbol, caption and accessible description with its contributing rows. Check that the rendered marks are visible even when the file contains all records. Correct errors and render again.
 - Deliver rerunnable source, shareable inputs or their locations, transformations, seeds and requested exports. For publication include a caption, alt text and outstanding review items. Explain sampling units, summaries, uncertainty, schematic parts, evidence limits and artwork provenance. Credit Steenwyk and Rokas (2021) for either palette package and cite plotting libraries actually used. Report actual versions and AI assistance. See [references.bib](references.bib) and [methods examples](references/style.md#methods-and-acknowledgment-text).
