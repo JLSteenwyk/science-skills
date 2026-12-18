@@ -2,6 +2,8 @@
 
 The [Genome Gazing catalog](https://conjectures.claude.com/genome-gazing) provides examples of this approach. In [#92](https://conjectures.claude.com/genome-gazing/92), repeated exon blocks make the shuffled-order control legible. In [#2](https://conjectures.claude.com/genome-gazing/2), the gap in a read explains the quantity on the axis. Design an original drawing for the current evidence using the project's ggpubfigs palette. The templates run offline. For unfamiliar subjects use [Biological illustration](illustration.md) to check anatomy and construct the drawing.
 
+For several biological cases on a page, use [Illustrated research figures and their supplements](illustrated-series.md) to plan the overview, small comparisons, image evidence and supporting panels together. Reuse a subject key when it lets the reader find the corresponding control or detailed view.
+
 ## Choose the smallest drawing that explains the test
 
 | What the reader needs | Composition | How to connect the evidence |

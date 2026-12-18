@@ -1,0 +1,477 @@
+[
+  {
+    "svg_id": "observation-1",
+    "key": "None",
+    "kind": "flowers sharing values",
+    "x_mm": 49.575,
+    "y_mm": 63.0,
+    "value": 51,
+    "ids": [
+      "001",
+      "002",
+      "005",
+      "006",
+      "007",
+      "010",
+      "011",
+      "012",
+      "013",
+      "018",
+      "020",
+      "021",
+      "022",
+      "026",
+      "027",
+      "028",
+      "031",
+      "032",
+      "033",
+      "035",
+      "038",
+      "039",
+      "040",
+      "043",
+      "044",
+      "046",
+      "048",
+      "050",
+      "054",
+      "064",
+      "073",
+      "074",
+      "079",
+      "086",
+      "090",
+      "096",
+      "097",
+      "102",
+      "104",
+      "112",
+      "115",
+      "116",
+      "118",
+      "123",
+      "124",
+      "125",
+      "129",
+      "133",
+      "137",
+      "143",
+      "145"
+    ]
+  },
+  {
+    "svg_id": "observation-2",
+    "key": "Petal",
+    "kind": "flowers sharing values",
+    "x_mm": 22.58333,
+    "y_mm": 70.2,
+    "value": 10,
+    "ids": [
+      "005",
+      "012",
+      "031",
+      "039",
+      "043",
+      "050",
+      "054",
+      "090",
+      "102",
+      "143"
+    ]
+  },
+  {
+    "svg_id": "observation-3",
+    "key": "Sepal",
+    "kind": "flowers sharing values",
+    "x_mm": 23.9,
+    "y_mm": 77.4,
+    "value": 12,
+    "ids": [
+      "001",
+      "010",
+      "013",
+      "018",
+      "035",
+      "046",
+      "102",
+      "125",
+      "129",
+      "133",
+      "143",
+      "145"
+    ]
+  },
+  {
+    "svg_id": "observation-4",
+    "key": "Both",
+    "kind": "flowers sharing values",
+    "x_mm": 17.31667,
+    "y_mm": 84.6,
+    "value": 2,
+    "ids": [
+      "102",
+      "143"
+    ]
+  },
+  {
+    "svg_id": "observation-5",
+    "key": "I-01",
+    "kind": "paired difference",
+    "x_mm": 108.00175,
+    "y_mm": 63.0,
+    "value": 15.5575,
+    "crossed_cm": 59.69,
+    "self_cm": 44.1325
+  },
+  {
+    "svg_id": "observation-6",
+    "key": "I-02",
+    "kind": "paired difference",
+    "x_mm": 74.85475,
+    "y_mm": 63.0,
+    "value": -21.2725,
+    "crossed_cm": 30.48,
+    "self_cm": 51.7525
+  },
+  {
+    "svg_id": "observation-7",
+    "key": "I-03",
+    "kind": "paired difference",
+    "x_mm": 96.286,
+    "y_mm": 63.0,
+    "value": 2.54,
+    "crossed_cm": 53.34,
+    "self_cm": 50.8
+  },
+  {
+    "svg_id": "observation-8",
+    "key": "II-01",
+    "kind": "paired difference",
+    "x_mm": 98.572,
+    "y_mm": 69.09,
+    "value": 5.08,
+    "crossed_cm": 55.88,
+    "self_cm": 50.8
+  },
+  {
+    "svg_id": "observation-9",
+    "key": "II-02",
+    "kind": "paired difference",
+    "x_mm": 95.7145,
+    "y_mm": 69.09,
+    "value": 1.905,
+    "crossed_cm": 48.5775,
+    "self_cm": 46.6725
+  },
+  {
+    "svg_id": "observation-10",
+    "key": "II-03",
+    "kind": "paired difference",
+    "x_mm": 100.57225,
+    "y_mm": 71.31,
+    "value": 7.3025,
+    "crossed_cm": 54.61,
+    "self_cm": 47.3075
+  },
+  {
+    "svg_id": "observation-11",
+    "key": "III-01",
+    "kind": "paired difference",
+    "x_mm": 102.001,
+    "y_mm": 76.29,
+    "value": 8.89,
+    "crossed_cm": 56.1975,
+    "self_cm": 47.3075
+  },
+  {
+    "svg_id": "observation-12",
+    "key": "III-02",
+    "kind": "paired difference",
+    "x_mm": 105.71575,
+    "y_mm": 76.29,
+    "value": 13.0175,
+    "crossed_cm": 51.7525,
+    "self_cm": 38.735
+  },
+  {
+    "svg_id": "observation-13",
+    "key": "III-03",
+    "kind": "paired difference",
+    "x_mm": 98.0005,
+    "y_mm": 76.29,
+    "value": 4.445,
+    "crossed_cm": 46.355,
+    "self_cm": 41.91
+  },
+  {
+    "svg_id": "observation-14",
+    "key": "III-04",
+    "kind": "paired difference",
+    "x_mm": 102.28675,
+    "y_mm": 78.51,
+    "value": 9.2075,
+    "crossed_cm": 54.9275,
+    "self_cm": 45.72
+  },
+  {
+    "svg_id": "observation-15",
+    "key": "III-05",
+    "kind": "paired difference",
+    "x_mm": 110.002,
+    "y_mm": 76.29,
+    "value": 17.78,
+    "crossed_cm": 59.055,
+    "self_cm": 41.275
+  },
+  {
+    "svg_id": "observation-16",
+    "key": "IV-01",
+    "kind": "paired difference",
+    "x_mm": 100.858,
+    "y_mm": 84.6,
+    "value": 7.62,
+    "crossed_cm": 53.34,
+    "self_cm": 45.72
+  },
+  {
+    "svg_id": "observation-17",
+    "key": "IV-02",
+    "kind": "paired difference",
+    "x_mm": 115.43125,
+    "y_mm": 84.6,
+    "value": 23.8125,
+    "crossed_cm": 56.1975,
+    "self_cm": 32.385
+  },
+  {
+    "svg_id": "observation-18",
+    "key": "IV-03",
+    "kind": "paired difference",
+    "x_mm": 111.145,
+    "y_mm": 84.6,
+    "value": 19.05,
+    "crossed_cm": 58.42,
+    "self_cm": 39.37
+  },
+  {
+    "svg_id": "observation-19",
+    "key": "IV-04",
+    "kind": "paired difference",
+    "x_mm": 80.284,
+    "y_mm": 84.6,
+    "value": -15.24,
+    "crossed_cm": 30.48,
+    "self_cm": 45.72
+  },
+  {
+    "svg_id": "observation-20",
+    "key": "05-03",
+    "kind": "outline",
+    "x_mm": 133.56942,
+    "y_mm": 5.5,
+    "value": 0.8225877385873868,
+    "view": "icon",
+    "mm_per_pixel": 0.016987951807228913
+  },
+  {
+    "svg_id": "observation-21",
+    "key": "05-03",
+    "kind": "outline",
+    "x_mm": 148.5,
+    "y_mm": 24.65,
+    "value": 0.8225877385873868,
+    "view": "both",
+    "mm_per_pixel": 0.03453815261044177
+  },
+  {
+    "svg_id": "observation-22",
+    "key": "05-05",
+    "kind": "outline",
+    "x_mm": 170.5,
+    "y_mm": 24.65,
+    "value": 0.8228087441959235,
+    "view": "both",
+    "mm_per_pixel": 0.027608346709470304
+  },
+  {
+    "svg_id": "observation-23",
+    "key": "05-01",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 80.27273,
+    "value": [
+      7.0,
+      7.0
+    ],
+    "end_mm": [
+      169.5,
+      80.27272727272727
+    ]
+  },
+  {
+    "svg_id": "observation-24",
+    "key": "05-02",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 77.72727,
+    "value": [
+      6.0,
+      6.0
+    ],
+    "end_mm": [
+      169.5,
+      77.72727272727272
+    ]
+  },
+  {
+    "svg_id": "observation-25",
+    "key": "05-03",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 72.63636,
+    "value": [
+      4.0,
+      5.0
+    ],
+    "end_mm": [
+      169.5,
+      75.18181818181819
+    ]
+  },
+  {
+    "svg_id": "observation-26",
+    "key": "05-04",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 70.09091,
+    "value": [
+      3.0,
+      3.0
+    ],
+    "end_mm": [
+      169.5,
+      70.0909090909091
+    ]
+  },
+  {
+    "svg_id": "observation-27",
+    "key": "05-05",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 75.18182,
+    "value": [
+      5.0,
+      4.0
+    ],
+    "end_mm": [
+      169.5,
+      72.63636363636364
+    ]
+  },
+  {
+    "svg_id": "observation-28",
+    "key": "05-06",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 65.0,
+    "value": [
+      1.0,
+      1.0
+    ],
+    "end_mm": [
+      169.5,
+      65.0
+    ]
+  },
+  {
+    "svg_id": "observation-29",
+    "key": "05-07",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 67.54545,
+    "value": [
+      2.0,
+      2.0
+    ],
+    "end_mm": [
+      169.5,
+      67.54545454545455
+    ]
+  },
+  {
+    "svg_id": "observation-30",
+    "key": "05-08",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 82.81818,
+    "value": [
+      8.0,
+      8.0
+    ],
+    "end_mm": [
+      169.5,
+      82.81818181818181
+    ]
+  },
+  {
+    "svg_id": "observation-31",
+    "key": "05-09",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 90.45455,
+    "value": [
+      11.0,
+      11.0
+    ],
+    "end_mm": [
+      169.5,
+      90.45454545454545
+    ]
+  },
+  {
+    "svg_id": "observation-32",
+    "key": "05-10",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 93.0,
+    "value": [
+      12.0,
+      12.0
+    ],
+    "end_mm": [
+      169.5,
+      93.0
+    ]
+  },
+  {
+    "svg_id": "observation-33",
+    "key": "05-11",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 85.36364,
+    "value": [
+      9.0,
+      9.0
+    ],
+    "end_mm": [
+      169.5,
+      85.36363636363636
+    ]
+  },
+  {
+    "svg_id": "observation-34",
+    "key": "05-12",
+    "kind": "oak ranks",
+    "x_mm": 143.0,
+    "y_mm": 87.90909,
+    "value": [
+      10.0,
+      10.0
+    ],
+    "end_mm": [
+      169.5,
+      87.9090909090909
+    ]
+  }
+]

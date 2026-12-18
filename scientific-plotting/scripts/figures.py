@@ -210,7 +210,7 @@ def build(
     )
 
 
-def group_art(path, art, desc):
+def group_art(path, art, desc, mark_labels=None):
     """Preserve stacking order while assembling nested, named SVG groups."""
     ns = "http://www.w3.org/2000/svg"
     for prefix, uri in (
@@ -228,6 +228,20 @@ def group_art(path, art, desc):
     root.insert(0, description)
     root.set("role", "img")
     root.set("aria-describedby", "figure-description")
+    # Keep a sans-serif stack when a browser lacks the named plotting font.
+    for item in root.iter("{" + ns + "}text"):
+        style = item.get("style", "")
+        for family in ("Arial", "DejaVu Sans", "Liberation Sans"):
+            style = style.replace(f"'{family}';", f"'{family}', sans-serif;")
+        if style:
+            item.set("style", style)
+    if mark_labels:
+        by_id = {node.get("id"): node for node in root.iter() if node.get("id")}
+        for key, value in mark_labels.items():
+            require(key in by_id, f"No SVG object for label {key}.")
+            title = ET.Element("{" + ns + "}title")
+            title.text = value
+            by_id[key].insert(0, title)
     axes = root.find(".//*[@id='axes_1']")
     require(axes is not None, "Expected one plotting canvas in SVG.")
     boundaries = {}
@@ -271,7 +285,7 @@ def save(result, out):
     for name, items in assets["tables"].items():
         save_rows(out / (name + ".csv"), items)
     as_json(out / "marks.json", p.evidence)
-    tree = group_art(out / "figure.svg", p.art, desc)
+    tree = group_art(out / "figure.svg", p.art, desc, assets.get("mark_labels"))
     if p.art:
         as_json(out / "art.json", p.art)
     ids = [el.get("id") for el in tree.iter() if "id" in el.attrib]

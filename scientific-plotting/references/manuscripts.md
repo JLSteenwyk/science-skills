@@ -2,6 +2,8 @@
 
 Use this workflow for a set of figures, a supplement, a revision that changes shared semantics, or a request to harmonize an existing manuscript. For a single straightforward chart, one settings file is usually enough.
 
+For a main figure with several illustrated cases and a linked supplement, see [Illustrated research figures](illustrated-series.md). It includes a complete pair built from the same specimens and checks that read both exports.
+
 ## Start a project
 
 Use the [renderer environment](figure-starters.md). The default starter includes three independent simulated examples with a shared leaf-span display. No cross-study inference or record linkage is implied.

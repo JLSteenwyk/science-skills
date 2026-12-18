@@ -1,0 +1,1032 @@
+[
+  {
+    "svg_id": "observation-1",
+    "key": "11-14",
+    "kind": "outline",
+    "x_mm": 15.2,
+    "y_mm": 28.3,
+    "value": 0.484685968747861,
+    "view": "both",
+    "mm_per_pixel": 0.05827160493827161
+  },
+  {
+    "svg_id": "observation-2",
+    "key": "11-01",
+    "kind": "outline",
+    "x_mm": 43.6,
+    "y_mm": 28.3,
+    "value": 0.5757423997922579,
+    "view": "both",
+    "mm_per_pixel": 0.0676056338028169
+  },
+  {
+    "svg_id": "observation-3",
+    "key": "11-01",
+    "kind": "point",
+    "x_mm": 44.5134,
+    "y_mm": 59.08,
+    "value": 57.57423997922579,
+    "role": "high",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-4",
+    "key": "11-02",
+    "kind": "point",
+    "x_mm": 40.40969,
+    "y_mm": 61.5,
+    "value": 56.535853328866345,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-5",
+    "key": "11-03",
+    "kind": "point",
+    "x_mm": 23.67337,
+    "y_mm": 61.5,
+    "value": 52.300955078042584,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-6",
+    "key": "11-04",
+    "kind": "point",
+    "x_mm": 19.08137,
+    "y_mm": 63.92,
+    "value": 51.139010864411325,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-7",
+    "key": "11-05",
+    "kind": "point",
+    "x_mm": 31.19816,
+    "y_mm": 59.08,
+    "value": 54.2050004059785,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-8",
+    "key": "11-06",
+    "kind": "point",
+    "x_mm": 39.93877,
+    "y_mm": 59.08,
+    "value": 56.4166931210471,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-9",
+    "key": "11-07",
+    "kind": "point",
+    "x_mm": 18.06059,
+    "y_mm": 61.5,
+    "value": 50.88071483555461,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-10",
+    "key": "11-08",
+    "kind": "point",
+    "x_mm": 25.37416,
+    "y_mm": 63.92,
+    "value": 52.73131621051881,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-11",
+    "key": "11-09",
+    "kind": "point",
+    "x_mm": 26.16526,
+    "y_mm": 59.08,
+    "value": 52.93149186380418,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-12",
+    "key": "11-10",
+    "kind": "point",
+    "x_mm": 23.38745,
+    "y_mm": 59.08,
+    "value": 52.22860633363239,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-13",
+    "key": "11-11",
+    "kind": "point",
+    "x_mm": 32.6566,
+    "y_mm": 61.5,
+    "value": 54.57403909107211,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-14",
+    "key": "11-12",
+    "kind": "point",
+    "x_mm": 10.51754,
+    "y_mm": 61.5,
+    "value": 48.972050645751445,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-15",
+    "key": "11-13",
+    "kind": "point",
+    "x_mm": 16.90964,
+    "y_mm": 59.08,
+    "value": 50.58948261238338,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-16",
+    "key": "11-14",
+    "kind": "point",
+    "x_mm": 8.52789,
+    "y_mm": 59.08,
+    "value": 48.4685968747861,
+    "role": "low",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-17",
+    "key": "11-15",
+    "kind": "point",
+    "x_mm": 12.05623,
+    "y_mm": 59.08,
+    "value": 49.36139448951723,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-18",
+    "key": "11-16",
+    "kind": "point",
+    "x_mm": 42.26506,
+    "y_mm": 63.92,
+    "value": 57.00532920749527,
+    "role": "other",
+    "limits": [
+      47.5,
+      60.0
+    ]
+  },
+  {
+    "svg_id": "observation-19",
+    "key": "06-01",
+    "kind": "outline",
+    "x_mm": 77.3,
+    "y_mm": 28.3,
+    "value": 0.6351164682952675,
+    "view": "both",
+    "mm_per_pixel": 0.08108108108108109
+  },
+  {
+    "svg_id": "observation-20",
+    "key": "06-08",
+    "kind": "outline",
+    "x_mm": 105.7,
+    "y_mm": 28.3,
+    "value": 0.8114339189246671,
+    "view": "both",
+    "mm_per_pixel": 0.12060301507537688
+  },
+  {
+    "svg_id": "observation-21",
+    "key": "06-01",
+    "kind": "point",
+    "x_mm": 73.73901,
+    "y_mm": 59.08,
+    "value": 63.51164682952675,
+    "role": "low",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-22",
+    "key": "06-02",
+    "kind": "point",
+    "x_mm": 93.026,
+    "y_mm": 59.08,
+    "value": 73.27226594417924,
+    "role": "other",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-23",
+    "key": "06-03",
+    "kind": "point",
+    "x_mm": 98.66304,
+    "y_mm": 61.5,
+    "value": 76.12502262716467,
+    "role": "other",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-24",
+    "key": "06-04",
+    "kind": "point",
+    "x_mm": 100.36958,
+    "y_mm": 63.92,
+    "value": 76.98865279400368,
+    "role": "other",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-25",
+    "key": "06-05",
+    "kind": "point",
+    "x_mm": 90.46231,
+    "y_mm": 59.08,
+    "value": 71.97485364263157,
+    "role": "other",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-26",
+    "key": "06-06",
+    "kind": "point",
+    "x_mm": 99.9333,
+    "y_mm": 59.08,
+    "value": 76.76786636009572,
+    "role": "other",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-27",
+    "key": "06-07",
+    "kind": "point",
+    "x_mm": 97.05217,
+    "y_mm": 59.08,
+    "value": 75.30980258097598,
+    "role": "other",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-28",
+    "key": "06-08",
+    "kind": "point",
+    "x_mm": 108.57934,
+    "y_mm": 59.08,
+    "value": 81.14339189246671,
+    "role": "high",
+    "limits": [
+      60.0,
+      85.0
+    ]
+  },
+  {
+    "svg_id": "observation-29",
+    "key": "05-06",
+    "kind": "outline",
+    "x_mm": 139.4,
+    "y_mm": 28.3,
+    "value": 0.8067103510155251,
+    "view": "both",
+    "mm_per_pixel": 0.04034188034188035
+  },
+  {
+    "svg_id": "observation-30",
+    "key": "05-10",
+    "kind": "outline",
+    "x_mm": 167.8,
+    "y_mm": 28.3,
+    "value": 0.8557149581843058,
+    "view": "both",
+    "mm_per_pixel": 0.0429872495446266
+  },
+  {
+    "svg_id": "observation-31",
+    "key": "05-01",
+    "kind": "point",
+    "x_mm": 159.51177,
+    "y_mm": 60.29,
+    "value": 83.71802931872386,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-32",
+    "key": "05-02",
+    "kind": "point",
+    "x_mm": 155.17615,
+    "y_mm": 60.29,
+    "value": 83.19143564106449,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-33",
+    "key": "05-03",
+    "kind": "point",
+    "x_mm": 147.49724,
+    "y_mm": 60.29,
+    "value": 82.25877385873868,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-34",
+    "key": "05-04",
+    "kind": "point",
+    "x_mm": 142.36149,
+    "y_mm": 62.71,
+    "value": 81.63499871399176,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-35",
+    "key": "05-05",
+    "kind": "point",
+    "x_mm": 147.6792,
+    "y_mm": 62.71,
+    "value": 82.28087441959235,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-36",
+    "key": "05-06",
+    "kind": "point",
+    "x_mm": 134.42486,
+    "y_mm": 60.29,
+    "value": 80.67103510155252,
+    "role": "low",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-37",
+    "key": "05-07",
+    "kind": "point",
+    "x_mm": 141.35522,
+    "y_mm": 60.29,
+    "value": 81.51277930426669,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-38",
+    "key": "05-08",
+    "kind": "point",
+    "x_mm": 164.03554,
+    "y_mm": 60.29,
+    "value": 84.26747475425799,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-39",
+    "key": "05-09",
+    "kind": "point",
+    "x_mm": 168.67141,
+    "y_mm": 62.71,
+    "value": 84.83053580928524,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-40",
+    "key": "05-10",
+    "kind": "point",
+    "x_mm": 174.77198,
+    "y_mm": 60.29,
+    "value": 85.57149581843058,
+    "role": "high",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-41",
+    "key": "05-11",
+    "kind": "point",
+    "x_mm": 164.36777,
+    "y_mm": 62.71,
+    "value": 84.30782636783967,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-42",
+    "key": "05-12",
+    "kind": "point",
+    "x_mm": 168.34446,
+    "y_mm": 60.29,
+    "value": 84.79082477004195,
+    "role": "other",
+    "limits": [
+      80.0,
+      86.0
+    ]
+  },
+  {
+    "svg_id": "observation-43",
+    "key": "07-02",
+    "kind": "outline",
+    "x_mm": 15.2,
+    "y_mm": 102.3,
+    "value": 0.7648670708955224,
+    "view": "both",
+    "mm_per_pixel": 0.061298701298701304
+  },
+  {
+    "svg_id": "observation-44",
+    "key": "07-08",
+    "kind": "outline",
+    "x_mm": 43.6,
+    "y_mm": 102.3,
+    "value": 0.9688290814581766,
+    "view": "both",
+    "mm_per_pixel": 0.05728155339805826
+  },
+  {
+    "svg_id": "observation-45",
+    "key": "07-01",
+    "kind": "point",
+    "x_mm": 17.08212,
+    "y_mm": 134.29,
+    "value": 81.2662537935799,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-46",
+    "key": "07-02",
+    "kind": "point",
+    "x_mm": 7.63773,
+    "y_mm": 134.29,
+    "value": 76.48670708955224,
+    "role": "low",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-47",
+    "key": "07-03",
+    "kind": "point",
+    "x_mm": 22.91171,
+    "y_mm": 134.29,
+    "value": 84.21645491610923,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-48",
+    "key": "07-04",
+    "kind": "point",
+    "x_mm": 31.10041,
+    "y_mm": 136.71,
+    "value": 88.36053184044786,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-49",
+    "key": "07-05",
+    "kind": "point",
+    "x_mm": 29.34453,
+    "y_mm": 134.29,
+    "value": 87.47192731727236,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-50",
+    "key": "07-06",
+    "kind": "point",
+    "x_mm": 39.34154,
+    "y_mm": 134.29,
+    "value": 92.53114624423651,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-51",
+    "key": "07-07",
+    "kind": "point",
+    "x_mm": 43.51037,
+    "y_mm": 134.29,
+    "value": 94.64087537236425,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-52",
+    "key": "07-08",
+    "kind": "point",
+    "x_mm": 47.94063,
+    "y_mm": 134.29,
+    "value": 96.88290814581767,
+    "role": "high",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-53",
+    "key": "07-09",
+    "kind": "point",
+    "x_mm": 25.41888,
+    "y_mm": 134.29,
+    "value": 85.48526144766073,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-54",
+    "key": "07-10",
+    "kind": "point",
+    "x_mm": 36.50149,
+    "y_mm": 134.29,
+    "value": 91.09387029908203,
+    "role": "other",
+    "limits": [
+      75.0,
+      100.0
+    ]
+  },
+  {
+    "svg_id": "observation-55",
+    "key": "08-09",
+    "kind": "outline",
+    "x_mm": 77.3,
+    "y_mm": 102.3,
+    "value": 0.9509710006095968,
+    "view": "both",
+    "mm_per_pixel": 0.03300699300699301
+  },
+  {
+    "svg_id": "observation-56",
+    "key": "08-10",
+    "kind": "outline",
+    "x_mm": 105.7,
+    "y_mm": 102.3,
+    "value": 0.9769136635771475,
+    "view": "both",
+    "mm_per_pixel": 0.02706422018348624
+  },
+  {
+    "svg_id": "observation-57",
+    "key": "08-01",
+    "kind": "point",
+    "x_mm": 109.63886,
+    "y_mm": 133.08,
+    "value": 97.46873385672103,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-58",
+    "key": "08-02",
+    "kind": "point",
+    "x_mm": 95.6721,
+    "y_mm": 135.5,
+    "value": 96.3378221924319,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-59",
+    "key": "08-03",
+    "kind": "point",
+    "x_mm": 100.09407,
+    "y_mm": 135.5,
+    "value": 96.69587610429558,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-60",
+    "key": "08-04",
+    "kind": "point",
+    "x_mm": 94.56962,
+    "y_mm": 133.08,
+    "value": 96.24855260326471,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-61",
+    "key": "08-05",
+    "kind": "point",
+    "x_mm": 88.55629,
+    "y_mm": 133.08,
+    "value": 95.76164323603281,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-62",
+    "key": "08-06",
+    "kind": "point",
+    "x_mm": 102.41859,
+    "y_mm": 137.92,
+    "value": 96.88409666362368,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-63",
+    "key": "08-07",
+    "kind": "point",
+    "x_mm": 100.27558,
+    "y_mm": 133.08,
+    "value": 96.71057341255637,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-64",
+    "key": "08-08",
+    "kind": "point",
+    "x_mm": 83.11304,
+    "y_mm": 133.08,
+    "value": 95.32089377935796,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-65",
+    "key": "08-09",
+    "kind": "point",
+    "x_mm": 80.34919,
+    "y_mm": 133.08,
+    "value": 95.09710006095968,
+    "role": "low",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-66",
+    "key": "08-10",
+    "kind": "point",
+    "x_mm": 112.38837,
+    "y_mm": 133.08,
+    "value": 97.69136635771474,
+    "role": "high",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-67",
+    "key": "08-11",
+    "kind": "point",
+    "x_mm": 97.63248,
+    "y_mm": 133.08,
+    "value": 96.49655731065208,
+    "role": "other",
+    "limits": [
+      94.0,
+      98.0
+    ]
+  },
+  {
+    "svg_id": "observation-68",
+    "key": "13-08",
+    "kind": "outline",
+    "x_mm": 139.4,
+    "y_mm": 102.3,
+    "value": 0.9804342881139437,
+    "view": "both",
+    "mm_per_pixel": 0.04259927797833935
+  },
+  {
+    "svg_id": "observation-69",
+    "key": "13-01",
+    "kind": "outline",
+    "x_mm": 167.8,
+    "y_mm": 102.3,
+    "value": 0.9855783027632263,
+    "view": "both",
+    "mm_per_pixel": 0.05130434782608696
+  },
+  {
+    "svg_id": "observation-70",
+    "key": "13-01",
+    "kind": "point",
+    "x_mm": 174.82803,
+    "y_mm": 133.08,
+    "value": 98.55783027632263,
+    "role": "high",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-71",
+    "key": "13-02",
+    "kind": "point",
+    "x_mm": 157.23241,
+    "y_mm": 133.08,
+    "value": 98.34411837441266,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-72",
+    "key": "13-03",
+    "kind": "point",
+    "x_mm": 166.95044,
+    "y_mm": 133.08,
+    "value": 98.46215104619374,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-73",
+    "key": "13-04",
+    "kind": "point",
+    "x_mm": 137.41075,
+    "y_mm": 133.08,
+    "value": 98.10336945374569,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-74",
+    "key": "13-05",
+    "kind": "point",
+    "x_mm": 172.35807,
+    "y_mm": 135.5,
+    "value": 98.52783075545615,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-75",
+    "key": "13-06",
+    "kind": "point",
+    "x_mm": 156.87672,
+    "y_mm": 135.5,
+    "value": 98.33979818012132,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-76",
+    "key": "13-07",
+    "kind": "point",
+    "x_mm": 157.85405,
+    "y_mm": 137.92,
+    "value": 98.35166859475511,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-77",
+    "key": "13-08",
+    "kind": "point",
+    "x_mm": 132.47564,
+    "y_mm": 133.08,
+    "value": 98.04342881139438,
+    "role": "low",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-78",
+    "key": "13-09",
+    "kind": "point",
+    "x_mm": 172.28309,
+    "y_mm": 133.08,
+    "value": 98.52692012076793,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-79",
+    "key": "13-10",
+    "kind": "point",
+    "x_mm": 150.21679,
+    "y_mm": 133.08,
+    "value": 98.25890843482183,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-80",
+    "key": "13-11",
+    "kind": "point",
+    "x_mm": 154.48606,
+    "y_mm": 133.08,
+    "value": 98.31076181465342,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-81",
+    "key": "13-12",
+    "kind": "point",
+    "x_mm": 140.34677,
+    "y_mm": 133.08,
+    "value": 98.13902959269744,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  },
+  {
+    "svg_id": "observation-82",
+    "key": "13-13",
+    "kind": "point",
+    "x_mm": 161.84466,
+    "y_mm": 133.08,
+    "value": 98.4001376225701,
+    "role": "other",
+    "limits": [
+      98.0,
+      98.6
+    ]
+  }
+]

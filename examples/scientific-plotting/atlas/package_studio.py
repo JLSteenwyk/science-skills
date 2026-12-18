@@ -68,6 +68,9 @@ def build(dest):
             ATLAS.parent / "benchmark/botany/brief/maize.csv",
             ATLAS.parent / "benchmark/botany/proof",
         )
+        run(ATLAS.parent / "iris/verify.py")
+        run(SCRIPTS.parent / "templates/leaf-series/verify.py", ATLAS.parent / "leaves/proof")
+        run(ATLAS.parent / "three-studies/check.py")
         landing = kit / "Start-here.html"
         shutil.copyfile(kit / ATLAS / "start.html.in", landing)
         for url in re.findall(r'(?:href|src)="([^"]+)"', landing.read_text(encoding="utf-8")):

@@ -27,13 +27,13 @@
 | 🧱 | [**concatenation-phylogeny**](concatenation-phylogeny/SKILL.md) | Builds a supermatrix with [**PhyKIT**](https://github.com/JLSteenwyk/PhyKIT) and infers the species tree with **IQ-TREE** (one ModelFinder-selected substitution model, 1,000 ultrafast bootstraps). It then measures gene and site concordance factors for every branch and flags branches that bootstrap supports but most genes or sites do not. | [figure + concordance](examples/concatenation-phylogeny/) |
 | 🌲 | [**coalescent-species-tree**](coalescent-species-tree/SKILL.md) | Summarizes gene trees into a species tree with **weighted ASTRAL** (ASTER). It reports local posterior probabilities and quartet frequencies, tests every branch for a polytomy, and finds the gene trees that disagree most with the species tree. | [figure + polytomy tests](examples/coalescent-species-tree/) |
 | ⚖️ | [**tree-comparison**](tree-comparison/SKILL.md) | Compares two trees branch by branch. It lists every branch that differs, says whether each conflict is well supported in both trees, names the taxa that move, and draws the two trees face to face with the differences highlighted. | [tanglegram + table](examples/tree-comparison/) |
-| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Reflows figures at print size, checks evidence, and coordinates manuscript-wide styles. | [Illustrated figure atlas](examples/scientific-plotting/atlas/) · [R + Python figures](examples/scientific-plotting/) |
+| 📊 | [**scientific-plotting**](scientific-plotting/SKILL.md) | Creates bespoke biological illustrations, individual-level plots and multi-panel figures with colorblind-friendly palettes from [**ggpubfigs**](https://github.com/JLSteenwyk/ggpubfigs) in R or [**pypubfigs**](https://github.com/JLSteenwyk/pypubfigs) in Python. Reflows figures at print size, checks evidence, and coordinates manuscript-wide styles. | [Figure gallery](examples/scientific-plotting/) · [Illustrated atlas](examples/scientific-plotting/atlas/) |
 
 The skills are designed to work together. Gene trees built with `single-gene-phylogeny` feed straight into `ortholog-screening`, and the cleaned alignments go on to `genewise-diagnostics`. The cleaned alignments and gene trees then give a species tree by `concatenation-phylogeny` and by `coalescent-species-tree`, and `tree-comparison` shows where the two disagree. Methods paragraphs follow the house style of `scientific-writing`, and every figure follows the rules of `scientific-plotting`.
 
 ## Gallery
 
-The examples include simulations with fixed seeds and a plotting study using public Palmer Station LTER measurements. See [`examples/`](examples/) for inputs and outputs.
+The examples include seeded simulations and [illustrated studies](examples/scientific-plotting/) using real leaf, flower, maize and penguin measurements. See [`examples/`](examples/) for inputs and outputs.
 
 **genewise-diagnostics.** This is the summary figure for 20 simulated genes. Two problems were planted: a long branch in gene07 and saturation in gene13. Both were recovered, and they are the only genes flagged by three or more metrics (panel C). [Full example →](examples/genewise-diagnostics/)
 
@@ -65,7 +65,20 @@ The examples include simulations with fixed seeds and a plotting study using pub
   <img src="examples/tree-comparison/output/tree_comparison.png" alt="Tree comparison: species tree and gene tree facing each other with conflicting branches highlighted" width="80%">
 </p>
 
-**scientific-plotting** connects original biological drawings to individual measurements. In this simulated example, follow the gold ring from the enlarged spore to G3, column 2 and then to its numbered point. The cap drawings explain the two groups. The 39 complete observations reveal where they overlap. [See all four layouts in R and Python →](examples/scientific-plotting/)
+**[scientific-plotting](examples/scientific-plotting/)** pairs biological drawings with the observations behind them. Follow the two flowers with identical lengths, the maize pair that reverses the pattern in its pot, or the two oak leaves that exchange ranks. [See the three studies →](examples/scientific-plotting/three-studies/)
+
+<p align="center">
+  <a href="examples/scientific-plotting/three-studies/"><img src="examples/scientific-plotting/three-studies/proof/figure.png" alt="Iris petal and sepal widths with counts of shared measurements, a pair of maize seedlings with differences by pot, and two measured oak outlines with all twelve ranks." width="98%"></a>
+</p>
+
+[**Explore 70 leaves**](examples/scientific-plotting/leaves/) · [**Try the interactive iris plot**](examples/scientific-plotting/iris/) · [**Trace a maize pair**](examples/scientific-plotting/benchmark/botany/) · [**Browse all examples**](examples/scientific-plotting/) · [**Download 22 practice projects**](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
+
+The [illustrated atlas](examples/scientific-plotting/atlas/) includes [competing receptor models](examples/scientific-plotting/atlas/#which-model-fits-the-control) and [exon, signal and protein tracks](examples/scientific-plotting/atlas/#one-locus-two-coordinate-systems). Both use simulated data. The [composition guide](scientific-plotting/references/illustrated-series.md) shows how to plan a main figure and a supplement together.
+
+<details>
+<summary>More plotting examples in R and Python</summary>
+
+**Mushroom anatomy and individual spores.** In this simulated example, follow the gold ring from the enlarged spore to G3, column 2 and then to its numbered point. The cap drawings explain the two groups. The 39 complete observations reveal where they overlap. [See all four layouts in R and Python →](examples/scientific-plotting/)
 
 <p align="center">
   <img src="examples/scientific-plotting/spores_python.png" alt="Schematic gills and pores, measured spore dimensions, and numbered length-to-width ratios for eight simulated fruiting bodies. G3 spore 2 has a ratio of 2.00." width="90%">
@@ -84,6 +97,8 @@ The examples include simulations with fixed seeds and a plotting study using pub
 **[Follow a measurement from plant to plot](examples/scientific-plotting/benchmark/botany/)** in Darwin’s maize table. Compare the [illustrated proof](examples/scientific-plotting/benchmark/botany/placement/maize.pdf) with the [measurement-only version](examples/scientific-plotting/benchmark/botany/placement/measurements.pdf). The [four evaluation cases](examples/scientific-plotting/benchmark/) include the original briefs, evidence checks, first results and revisions.
 
 **[Test what the drawing adds](examples/scientific-plotting/reader-study/)** with two matched proofs of ten simulated fish. The [proof review](scientific-plotting/references/proof-review.md) checks visible marks and companion text, prepares offline reader sheets and highlights changes between revisions.
+
+</details>
 
 **single-gene-phylogeny.** Twelve unaligned sequences go in. The skill returns the trimmed alignment, an IQ-TREE tree with ultrafast bootstrap support that recovers the simulated topology, the best-fit model (Q.PFAM+G4), and a methods paragraph with every citation. [Full example →](examples/single-gene-phylogeny/)
 
@@ -179,6 +194,7 @@ science-skills/
 │   ├── references.bib              # BibTeX for ggpubfigs, ggplot2, matplotlib, seaborn
 │   └── templates/
 │       ├── plates/                  # adaptive layouts, editable drawings and sample inputs
+│       ├── leaf-series/             # six measured cases, linked supplement and proof checks
 │       ├── bills/                   # Palmer measurements, illustration and journal layouts
 │       ├── spores/                  # illustrated plate, drawing helpers and simulated CSV
 │       ├── evidence_template.{R,py} # tissue samples, RNA forms and paired read counts

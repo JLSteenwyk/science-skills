@@ -1,0 +1,1 @@
+Simulated example. Form A reads 1, 2, 3, 4. Form B reads 1, 3, 4. Isoform X domains in order are T1, T2, T3. Isoform Y domains in order are T1, T3. Signal reaches 18 at 460. Missing measurements, 1.

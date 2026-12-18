@@ -57,6 +57,18 @@ footer{border-top:1px solid #c5d4dc;margin-top:25px}
 <article><small>02 &nbsp; Compare layouts</small><h3>Which control separates the models?</h3><p>See three views of the same observations. Check where the predictions disagree, how many measurements are present and what the drawing assumes.</p><a href="comparison/index.html">Compare three compositions</a></article>
 <article><small>03 &nbsp; Build a paper</small><h3>Do the same units mean the same thing?</h3><p>See three related figures with shared terminology and scales. The editable input tables and project settings are in <code>study</code>.</p><a href="manuscript/index.html">Review the manuscript figures</a></article>
 </section>
+<section aria-labelledby="real"><h2 id="real">Follow a specimen across panels</h2>
+<p>See how one observation in each study relates to the full group. Pair I-02 from the maize figure above appears again in the middle column.</p>
+<figure style="margin:0 auto 20px;max-width:970px"><a href="examples/scientific-plotting/three-studies/proof/figure.pdf"><img src="examples/scientific-plotting/three-studies/proof/figure.png" alt="Three columns connect flower widths, paired seedling heights and two leaf silhouettes to their respective data."></a>
+<figcaption><strong>Three studies on one page.</strong> Open the full figure or inspect the <a href="examples/scientific-plotting/three-studies/proof/figure.svg">editable SVG</a>, <a href="examples/scientific-plotting/three-studies/proof/records.csv">records</a> and <a href="examples/scientific-plotting/three-studies/README.md">rebuild instructions</a>.</figcaption></figure>
+<div class="grid">
+<figure><a href="examples/scientific-plotting/leaves/proof/cases/figure.pdf"><img src="examples/scientific-plotting/leaves/proof/cases/figure.png" alt="Six species with 70 individual measurements and a pair of leaf outlines for each species."></a>
+<figcaption><strong>Six cases.</strong> Find leaf 06-08. The solid diamond identifies the same specimen below the drawing. <a href="examples/scientific-plotting/leaves/proof/cases/figure.svg">Editable SVG</a></figcaption></figure>
+<figure><a href="examples/scientific-plotting/leaves/proof/companion/figure.pdf"><img src="examples/scientific-plotting/leaves/proof/companion/figure.png" alt="A calculation for leaf 06-08, common-scale comparisons, a matrix of 70 leaves and their ranks."></a>
+<figcaption><strong>Supporting evidence.</strong> Compare row 06, column 08 with the calculation above it. <a href="examples/scientific-plotting/leaves/proof/measurements.csv">Measurements</a> · <a href="examples/scientific-plotting/leaves/README.md">Source</a></figcaption></figure>
+<figure><a href="examples/scientific-plotting/iris/proof/figure.svg"><img src="examples/scientific-plotting/iris/proof/figure.png" alt="An iris drawing and a plot where two flowers from different species share both lengths."></a>
+<figcaption><strong>Two flowers at one point.</strong> Open the SVG and hover or press Tab to read the original rows. <a href="examples/scientific-plotting/iris/proof/figure.pdf">PDF</a> · <a href="examples/scientific-plotting/iris/README.md">Source</a></figcaption></figure>
+</div></section>
 <section id="make"><h2>Make your own</h2>
 <details open><summary>Work with a coding assistant</summary>
 <p>Open the extracted folder as a workspace. Use the included <a href="scientific-plotting/SKILL.md">scientific-plotting skill</a> or install that folder in your assistant’s skills directory. For a first pass, try this request.</p>

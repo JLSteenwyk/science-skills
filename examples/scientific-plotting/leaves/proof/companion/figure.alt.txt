@@ -1,0 +1,1 @@
+The largest absolute difference occurs at 06-08 (Crataegus monogyna). The table reports 81.65% and the mask gives 81.14%. The matrix contains 70 leaves. 10 change rank between the two measures. Mask medians by species. Acer palmatum 52.52%. Crataegus monogyna 75.72%. Quercus robur 83.45%. Ilex aquifolium 87.92%. Nerium oleander 96.50%. Corylus avellana 98.34%.

@@ -1,5 +1,7 @@
 # Drawing with data
 
+For a main figure with several illustrated cases and a companion matrix, see the [worked series](illustrated-series.md#worked-pair-with-70-real-leaves). It uses a separate two-figure script and includes the real masks and table. The commands below render individual plates.
+
 ## First proof
 
 Run from the `scientific-plotting` folder or use absolute script paths. Keep scripts, assets, templates and references together. Work in a project directory, separate from the installed skill. Use an existing Python 3.12+ environment when possible. For a fresh local environment on macOS or Linux, replace the two paths in the first two lines.

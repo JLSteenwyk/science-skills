@@ -1,6 +1,37 @@
 # Scientific plotting and illustration
 
-The four R and Python starters below use simulated data and original vector drawings. Both R and Python produce a print PDF and a 300 dpi PNG. [Regenerate the figures](#reproduce-the-examples) or [open the skill](../../scientific-plotting/SKILL.md).
+Browse the finished figures here. Open a study for the inputs, editable artwork and commands to rebuild it. [Use the skill](../../scientific-plotting/SKILL.md) · [Browse the illustrated atlas](atlas/) · [Download 22 practice projects](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
+
+## Three studies on one page
+
+[![Iris flowers with identical lengths, two maize seedlings sharing a pot and two oak leaves that change rank. Each case combines a measurement drawing and a different view of the whole group.](three-studies/proof/figure.png)](three-studies/)
+
+Read down a column, then check the original observations. Follow [flowers 073 and 124](iris/), [pot I, pair 02](benchmark/botany/) or [leaves 05-03 and 05-05](leaves/). [Open the comparison](three-studies/) · [PDF](three-studies/proof/figure.pdf) · [Editable SVG](three-studies/proof/figure.svg) · [Data](three-studies/proof/records.csv) · [Code](three-studies/compose.py)
+
+## Follow one observation across two figures
+
+[![Six species with actual specimen outlines, gold convex hulls and points for 70 leaves.](leaves/proof/cases/figure.png)](leaves/)
+
+**Find 06-08 in panel b.** Its blue area fills 81.14% of its convex hull. The [companion figure](leaves/proof/companion/figure.pdf) compares that result with the source table, shows each leaf in a matrix and labels the ten leaves that change rank. [Open the study](leaves/) · [Main PDF](leaves/proof/cases/figure.pdf) · [Data](leaves/proof/measurements.csv) · [Code](../../scientific-plotting/templates/leaf-series/plate.py)
+
+## See two flowers at the same point
+
+[![A schematic iris, a scatterplot with split markers and two pairs of scaled outlines. The highlighted flowers have the same lengths but different widths.](iris/proof/figure.png)](iris/)
+
+Two flowers from different species share both lengths. Download the [interactive SVG](iris/proof/figure.svg) and open it in a browser. Hover or press **Tab** to read all four measurements for each flower, including the ones sharing a position. [Open the study](iris/) · [PDF](iris/proof/figure.pdf) · [Data](iris/iris.csv) · [Code](iris/figure.py)
+
+## Connect a biological drawing to a test
+
+| [Which model fits the control?](atlas/#which-model-fits-the-control) | [Where does signal peak?](atlas/#one-locus-two-coordinate-systems) |
+|---|---|
+| [![Three hypothetical receptor states align with observed responses and rival model predictions.](atlas/proofs/mechanism-integrated-183.png)](atlas/proofs/mechanism-integrated-183.pdf) | [![Two exon structures and measured signal share a base-pair axis. Two proteins use a separate amino-acid scale.](atlas/proofs/protein-183.png)](atlas/proofs/protein-183.pdf) |
+| Seven of eight outcomes are present for the capped site. The predictions differ by 70 percentage points. [PDF](atlas/proofs/mechanism-integrated-183.pdf) · [SVG](atlas/proofs/mechanism-integrated-183.svg) | Exon 2 overlaps the maximum signal. The missing observation is marked separately. [PDF](atlas/proofs/protein-183.pdf) · [SVG](atlas/proofs/protein-183.svg) |
+
+Both examples in the table are **simulated**. For the commands and source files, follow the question above each figure. For a different dataset, see the [guide to illustrated figures and supplements](../../scientific-plotting/references/illustrated-series.md).
+
+## More examples and tools
+
+[Rebuild the four simulated R and Python layouts](#reproduce-the-examples) for spores, tissue samples, aligned drawings or a distribution.
 
 **[Open the illustrated figure atlas →](atlas/)** Choose among six scientific figure families, adapt the editable drawings, compare three designs and trace individual marks across print widths. Start from a table in Python or R, or build a coordinated set of manuscript figures.
 
