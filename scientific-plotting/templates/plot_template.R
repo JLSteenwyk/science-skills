@@ -23,16 +23,23 @@ group_cols <- setNames(friendly_pal("ito_seven")[seq_len(nlevels(df$group))],
 # ---- Plot: show the data (box + jittered points) ----------------------------
 p <- ggplot(df, aes(x = group, y = value, fill = group)) +
   geom_boxplot(width = 0.5, outlier.shape = NA, alpha = 0.6) +
-  geom_jitter(aes(color = group), width = 0.12, size = 1.5, alpha = 0.8) +
+  geom_jitter(aes(color = group), width = 0.12, height = 0, size = 1.5, alpha = 0.8) +
   scale_fill_manual(values = group_cols) +
   scale_color_manual(values = group_cols) +
+  scale_x_discrete(labels = function(x) paste0(x, "\nn = ", table(df$group[!is.na(df$value)])[x])) +
   # plotmath superscripts render on every device (Unicode superscripts fail in pdf())
   labs(x = NULL, y = expression("Growth rate (h"^-1*")")) +
   theme_simple() +
-  theme(legend.position = "none")
+  theme(legend.position = "none",
+        axis.text.x = element_text(size = 9), axis.text.y = element_text(size = 9),
+        axis.title.y = element_text(size = 10), axis.line = element_line(linewidth = .3),
+        axis.ticks = element_line(linewidth = .3))
 
 # ---- Export at final print size ----------------------------------------------
-ggsave("figure.pdf", p, width = 89, height = 70, units = "mm")
-ggsave("figure.png", p, width = 89, height = 70, units = "mm", dpi = 300)
+# Keep palette RGB values consistent across raster and vector exports.
+if (capabilities("cairo")) options(bitmapType = "cairo")
+pdf_device <- if (capabilities("cairo")) cairo_pdf else pdf
+ggsave("figure.pdf", p, device = pdf_device, width = 89, height = 70, units = "mm")
+ggsave("figure.png", p, width = 89, height = 70, units = "mm", dpi = 300, bg = "white")
 
 message("ggplot2 ", packageVersion("ggplot2"), "; ggpubfigs ", packageVersion("ggpubfigs"))
