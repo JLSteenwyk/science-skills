@@ -1,0 +1,4 @@
+probe,depth_mm,baseline_C,peak_rise_C,peak_time_s
+T5,2,21.33,15.30,178
+T8,10,21.28,8.13,206
+T2,24,21.49,5.00,483

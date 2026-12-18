@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="252.283465pt" height="136.062992pt" viewBox="0 0 252.283465 136.062992" version="1.1" role="img" aria-describedby="figure-description">
+ <desc id="figure-description">The measured chord extends from the base of the blade to the tip.</desc><metadata>
+  <rdf:RDF>
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-12-18T13:06:09.475264</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 136.062992  L 252.283465 136.062992  L 252.283465 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="art-leaf-1"><title>leaf</title><g id="art-part-2">
+    <path d="M 19.84252 65.19685  C 35.149606 66.727559 44.333858 65.19685 59.640945 63.666142  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.84; stroke-linecap: round" />
+   </g>
+   <g id="art-part-3">
+    <path d="M 47.395276 65.19685  C 62.702362 29.990551 93.316535 16.214173 134.645669 40.705512  C 151.483465 49.889764 156.075591 57.543307 172.913386 60.604724  C 149.952756 66.727559 145.36063 85.096063 114.746457 92.749606  C 91.785827 98.872441 61.171654 92.749606 47.395276 65.19685  " clip-path="url(#pdec00daa6e)" style="fill: #c1dcca; stroke: #0b4d21; stroke-width: 0.67; stroke-linecap: round" />
+   </g>
+   <g id="art-part-4">
+    <path d="M 47.395276 65.19685  C 62.702362 29.990551 93.316535 16.214173 134.645669 40.705512  C 151.483465 49.889764 156.075591 57.543307 172.913386 60.604724  C 149.952756 60.604724 84.132283 59.074016 47.395276 65.19685  " clip-path="url(#pdec00daa6e)" style="fill: #94c2a3" />
+   </g>
+   <g id="art-part-5">
+    <path d="M 47.395276 65.19685  C 84.132283 59.074016 149.952756 60.604724 171.382677 60.604724  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="art-part-6">
+    <path d="M 64.333314 63.050087  C 70.456149 57.795083 76.578983 42.530547 82.701818 38.026258  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-7">
+    <path d="M 64.333314 63.050087  C 70.456149 67.84509 76.578983 81.773434 82.701818 85.883437  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-8">
+    <path d="M 87.041455 61.469788  C 93.16429 56.318341 99.287124 41.354615 105.409959 36.939089  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-9">
+    <path d="M 87.041455 61.469788  C 93.16429 66.741708 99.287124 82.055382 105.409959 86.574171  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-10">
+    <path d="M 109.402863 60.71185  C 115.525698 56.916502 121.648532 45.891923 127.771367 42.638768  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-11">
+    <path d="M 109.402863 60.71185  C 115.525698 65.111899 121.648532 77.892994 127.771367 81.664465  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-12">
+    <path d="M 131.754246 60.44558  C 137.877081 58.859975 143.999916 54.254173 150.12275 52.895083  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   <g id="art-part-13">
+    <path d="M 131.754246 60.44558  C 137.877081 62.502577 143.999916 68.477665 150.12275 70.240805  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #0b4d21; stroke-width: 0.52; stroke-linecap: round" />
+   </g>
+   </g><g id="art-dimension-2"><title>dimension</title><g id="art-part-14">
+    <path d="M 47.348639 63.922113  L 45.882172 23.838693  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke-dasharray: 1.5,1; stroke-dashoffset: 0; stroke: #202020; stroke-width: 0.5" />
+   </g>
+   <g id="art-part-15">
+    <path d="M 45.65417 17.606642  L 45.882172 23.838693  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #202020; stroke-width: 0.85" />
+   </g>
+   <g id="art-part-16">
+    <path d="M 172.866749 59.329987  L 171.400283 19.246567  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke-dasharray: 1.5,1; stroke-dashoffset: 0; stroke: #202020; stroke-width: 0.5" />
+   </g>
+   <g id="art-part-17">
+    <path d="M 171.172281 13.014516  L 171.400283 19.246567  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #202020; stroke-width: 0.85" />
+   </g>
+   <g id="art-part-18">
+    <path d="M 45.768171 20.722668  L 171.286282 16.130542  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #202020; stroke-width: 0.7" />
+   </g>
+   <g id="art-part-19">
+    <text style="font-size: 6.4px; font-family: 'Arial'; fill: #202020" transform="translate(90.485965 11.911452) rotate(-2.095253)">Blade length</text>
+   </g>
+   </g><g id="art-leader-3"><title>leader</title><g id="art-part-20">
+    <path d="M 19.84252 65.19685  L 17.007874 104.88189  L 34.015748 104.88189  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #202020; stroke-width: 0.59" />
+   </g>
+   <g id="art-part-21">
+    <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: start; fill: #202020" x="37.133858" y="107.13489" transform="rotate(-0 37.133858 107.13489)">Petiole</text>
+   </g>
+   </g><g id="art-leader-4"><title>leader</title><g id="art-part-22">
+    <path d="M 99.289955 60.980645  L 130.393701 104.88189  L 181.417323 104.88189  " clip-path="url(#pdec00daa6e)" style="fill: none; stroke: #202020; stroke-width: 0.59" />
+   </g>
+   <g id="art-part-23">
+    <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: start; fill: #202020" x="184.535433" y="107.13489" transform="rotate(-0 184.535433 107.13489)">Midrib</text>
+   </g>
+   </g><g id="text_1">
+    <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: start; fill: #202020" x="3.968504" y="124.963087" transform="rotate(-0 3.968504 124.963087)">Schematic landmarks. Petiole excluded from length.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdec00daa6e">
+   <rect x="0" y="0" width="252.283465" height="136.062992" />
+  </clipPath>
+ </defs>
+</svg>

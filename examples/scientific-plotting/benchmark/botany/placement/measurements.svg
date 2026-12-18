@@ -1,0 +1,768 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="183mm" height="143mm" viewBox="0 0 518.740157 405.354331" version="1.1" role="img" aria-labelledby="plate-title plate-description">
+ <desc id="plate-description">Crossed maize was taller in 13 of 15 pairs and on average in 3 of 4 pots. Two height guides for one pair in a shared pot show pot I, pair 02. The crossed plant reached 30.48 cm at its leaf tip and the self-fertilised plant 51.75 cm. Their difference, crossed minus self-fertilised, was −21.27 cm. Each row links the two heights to a signed bar. The only other negative pair was pot IV, pair 04 (−15.24 cm). Pot means from I to IV were −1.06, +4.76, +10.67, +8.81 cm. The mean fell from +6.65 cm with equal pair weights to +5.80 cm with equal pot weights, a decrease of 0.85 cm.</desc><title id="plate-title">Leaf-tip heights in Darwin’s young maize</title>
+ <metadata>
+  <rdf:RDF>
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:title>Leaf-tip heights in Darwin’s young maize</dc:title>
+    <dc:date>1970-01-01T00:00:00+00:00</dc:date>
+    <dc:description>Crossed maize was taller in 13 of 15 pairs and on average in 3 of 4 pots. Two height guides for one pair in a shared pot show pot I, pair 02. The crossed plant reached 30.48 cm at its leaf tip and the self-fertilised plant 51.75 cm. Their difference, crossed minus self-fertilised, was −21.27 cm. Each row links the two heights to a signed bar. The only other negative pair was pot IV, pair 04 (−15.24 cm). Pot means from I to IV were −1.06, +4.76, +10.67, +8.81 cm. The mean fell from +6.65 cm with equal pair weights to +5.80 cm with equal pot weights, a decrease of 0.85 cm.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405.354331  L 518.740157 405.354331  L 518.740157 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="a-heading"><title>Leaf-tip measurement</title><g id="a-heading--letter-1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="7.370079" y="16.81047" transform="rotate(-0 7.370079 16.81047)">a</text>
+   </g>
+   <g id="a-heading--heading-2">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="18.141732" y="16.551613" transform="rotate(-0 18.141732 16.551613)">Height to the leaf tip</text>
+   </g>
+   <g id="a-heading--text-3">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #464646" x="7.937008" y="32.99454" transform="rotate(-0 7.937008 32.99454)">One same-age maize pair</text>
+   </g>
+   <g id="a-heading--rule-4">
+    <path d="M 11.338583 224.929134  L 138.897638 224.929134  " style="fill: none; stroke: #18252b; stroke-width: 0.65" />
+   </g>
+   <g id="a-heading--text-5">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="75.11811" y="240.915868" transform="rotate(-0 75.11811 240.915868)">Opposite sides of the same pot</text>
+   </g>
+   <g id="a-heading--text-6">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="75.11811" y="255.654043" transform="rotate(-0 75.11811 255.654043)">Pot I, pair 02</text>
+   </g>
+   </g><g id="a-ruler-Crossed"><title>Crossed</title><g id="a-ruler-Crossed--extent-7">
+    <path d="M 39.685039 138.529134  L 45.92126 138.529134  L 45.92126 224.929134  L 39.685039 224.929134  z " style="fill: #004488; stroke: #004488; stroke-linejoin: miter" />
+   </g>
+   </g><g id="a-measure-Crossed"><title>Crossed, 30.4800 cm</title><g id="a-measure-Crossed--tip-guide-8">
+    <path d="M 13.606299 138.529134  L 42.80315 138.529134  " style="fill: none; stroke-dasharray: 1.1,0.8525; stroke-dashoffset: 0; stroke: #47555a; stroke-width: 0.55" />
+   </g>
+   <g id="a-measure-Crossed--base-guide-9">
+    <path d="M 13.606299 224.929134  L 42.80315 224.929134  " style="fill: none; stroke-dasharray: 1.1,0.8525; stroke-dashoffset: 0; stroke: #47555a; stroke-width: 0.55" />
+   </g>
+   <g id="a-measure-Crossed--dimension-10">
+    <path d="M 13.606299 138.529134  L 13.606299 224.929134  " style="fill: none; stroke: #18252b; stroke-width: 0.7" />
+   </g>
+   <g id="a-measure-Crossed--cap-11">
+    <path d="M 10.771654 138.529134  L 16.440945 138.529134  " style="fill: none; stroke: #18252b; stroke-width: 0.75" />
+   </g>
+   <g id="a-measure-Crossed--cap-12">
+    <path d="M 10.771654 224.929134  L 16.440945 224.929134  " style="fill: none; stroke: #18252b; stroke-width: 0.75" />
+   </g>
+   <g id="a-measure-Crossed--marker-13">
+    <path d="M 24.792808 111.855118  C 25.476907 111.855118 26.133079 112.126913 26.61681 112.610644  C 27.10054 113.094375 27.372336 113.750547 27.372336 114.434646  C 27.372336 115.118744 27.10054 115.774916 26.61681 116.258647  C 26.133079 116.742378 25.476907 117.014173 24.792808 117.014173  C 24.108709 117.014173 23.452538 116.742378 22.968807 116.258647  C 22.485076 115.774916 22.213281 115.118744 22.213281 114.434646  C 22.213281 113.750547 22.485076 113.094375 22.968807 112.610644  C 23.452538 112.126913 24.108709 111.855118 24.792808 111.855118  z " style="fill: #004488" />
+   </g>
+   <g id="a-measure-Crossed--text-14">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="30.320367" y="116.246169" transform="rotate(-0 30.320367 116.246169)">Crossed</text>
+   </g>
+   <g id="a-measure-Crossed--text-15">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="41.102362" y="128.576878" transform="rotate(-0 41.102362 128.576878)">30.48 cm</text>
+   </g>
+   </g><g id="a-ruler-Self-fertilised"><title>Self-fertilised</title><g id="a-ruler-Self-fertilised--extent-16">
+    <path d="M 98.362205 78.229134  L 104.598425 78.229134  L 104.598425 224.929134  L 98.362205 224.929134  z " style="fill: #ffffff; stroke: #bb5566; stroke-linejoin: miter" />
+   </g>
+   </g><g id="a-measure-Self-fertilised"><title>Self-fertilised, 51.7525 cm</title><g id="a-measure-Self-fertilised--tip-guide-17">
+    <path d="M 138.897638 78.229134  L 101.480315 78.229134  " style="fill: none; stroke-dasharray: 1.1,0.8525; stroke-dashoffset: 0; stroke: #47555a; stroke-width: 0.55" />
+   </g>
+   <g id="a-measure-Self-fertilised--base-guide-18">
+    <path d="M 138.897638 224.929134  L 101.480315 224.929134  " style="fill: none; stroke-dasharray: 1.1,0.8525; stroke-dashoffset: 0; stroke: #47555a; stroke-width: 0.55" />
+   </g>
+   <g id="a-measure-Self-fertilised--dimension-19">
+    <path d="M 138.897638 78.229134  L 138.897638 224.929134  " style="fill: none; stroke: #18252b; stroke-width: 0.7" />
+   </g>
+   <g id="a-measure-Self-fertilised--cap-20">
+    <path d="M 136.062992 78.229134  L 141.732283 78.229134  " style="fill: none; stroke: #18252b; stroke-width: 0.75" />
+   </g>
+   <g id="a-measure-Self-fertilised--cap-21">
+    <path d="M 136.062992 224.929134  L 141.732283 224.929134  " style="fill: none; stroke: #18252b; stroke-width: 0.75" />
+   </g>
+   <g id="a-measure-Self-fertilised--marker-22">
+    <path d="M 78.764902 51.966142  L 83.101909 51.966142  L 83.101909 56.30315  L 78.764902 56.30315  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="a-measure-Self-fertilised--text-23">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="86.460965" y="55.946169" transform="rotate(-0 86.460965 55.946169)">Self-fertilised</text>
+   </g>
+   <g id="a-measure-Self-fertilised--text-24">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="105.448819" y="68.276878" transform="rotate(-0 105.448819 68.276878)">51.75 cm</text>
+   </g>
+   </g><g id="a-annotation"><title>Illustrated pair and height calibration</title><g id="a-annotation--text-25">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="75.11811" y="284.850894" transform="rotate(-0 75.11811 284.850894)">30.48 − 51.75 = −21.27 cm</text>
+   </g>
+   <g id="a-annotation--text-26">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #464646" x="75.11811" y="300.583109" transform="rotate(-0 75.11811 300.583109)">A single pair is shown.</text>
+   </g>
+   </g><g id="bc-bands"><title>Shaded rows show pot summaries</title><g id="bc-bands--summary-band-27">
+    <path d="M 150.23622 113.555906  L 511.370079 113.555906  L 511.370079 129.429921  L 150.23622 129.429921  z " style="fill: #edf1f1" />
+   </g>
+   <g id="bc-bands--summary-band-28">
+    <path d="M 150.23622 185.527559  L 511.370079 185.527559  L 511.370079 201.401575  L 150.23622 201.401575  z " style="fill: #edf1f1" />
+   </g>
+   <g id="bc-bands--summary-band-29">
+    <path d="M 150.23622 290.494488  L 511.370079 290.494488  L 511.370079 306.368504  L 150.23622 306.368504  z " style="fill: #edf1f1" />
+   </g>
+   <g id="bc-bands--summary-band-30">
+    <path d="M 150.23622 378.96378  L 511.370079 378.96378  L 511.370079 394.837795  L 150.23622 394.837795  z " style="fill: #edf1f1" />
+   </g>
+   </g><g id="b-head"><title>Plant heights, grouped by pot and local pair number</title><g id="b-head--letter-31">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="151.228346" y="16.81047" transform="rotate(-0 151.228346 16.81047)">b</text>
+   </g>
+   <g id="b-head--heading-32">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="162" y="16.551613" transform="rotate(-0 162 16.551613)">Paired heights (cm)</text>
+   </g>
+   <g id="b-head--text-33">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #464646" x="151.653543" y="32.992626" transform="rotate(-0 151.653543 32.992626)">Crossed plant taller in 13 of 15 pairs</text>
+   </g>
+   </g><g id="c-head"><title>Differences between paired heights</title><g id="c-head--letter-34">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="370.204724" y="16.81047" transform="rotate(-0 370.204724 16.81047)">c</text>
+   </g>
+   <g id="c-head--heading-35">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="380.976378" y="16.551613" transform="rotate(-0 380.976378 16.551613)">Crossed − self (cm)</text>
+   </g>
+   <g id="c-head--text-36">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #464646" x="371.055118" y="32.992626" transform="rotate(-0 371.055118 32.992626)">3 of 4 pot means above zero</text>
+   </g>
+   </g><g id="bc-scales"><title>Heights and signed differences, in centimetres</title><g id="bc-scales--text-37">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="51.559555" transform="rotate(-0 159.307087 51.559555)">Pot</text>
+   </g>
+   <g id="bc-scales--text-38">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="51.559555" transform="rotate(-0 181.984252 51.559555)">Pair</text>
+   </g>
+   <g id="bc-scales--marker-39">
+    <path d="M 206.787402 47.168504  C 207.4715 47.168504 208.127672 47.440299 208.611403 47.92403  C 209.095134 48.407761 209.366929 49.063933 209.366929 49.748031  C 209.366929 50.43213 209.095134 51.088302 208.611403 51.572033  C 208.127672 52.055764 207.4715 52.327559 206.787402 52.327559  C 206.103303 52.327559 205.447131 52.055764 204.9634 51.572033  C 204.479669 51.088302 204.207874 50.43213 204.207874 49.748031  C 204.207874 49.063933 204.479669 48.407761 204.9634 47.92403  C 205.447131 47.440299 206.103303 47.168504 206.787402 47.168504  z " style="fill: #004488" />
+   </g>
+   <g id="bc-scales--marker-40">
+    <path d="M 233.815748 47.579528  L 238.152756 47.579528  L 238.152756 51.916535  L 233.815748 51.916535  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="bc-scales--text-41">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="258.661417" y="51.559555" transform="rotate(-0 258.661417 51.559555)">30</text>
+   </g>
+   <g id="bc-scales--tick-42">
+    <path d="M 258.661417 56.551181  L 258.661417 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-43">
+    <path d="M 258.661417 60.519685  L 258.661417 113.555906  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-44">
+    <path d="M 258.661417 129.429921  L 258.661417 185.527559  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-45">
+    <path d="M 258.661417 201.401575  L 258.661417 290.494488  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-46">
+    <path d="M 258.661417 306.368504  L 258.661417 378.96378  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--text-47">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="291.543307" y="51.559555" transform="rotate(-0 291.543307 51.559555)">40</text>
+   </g>
+   <g id="bc-scales--tick-48">
+    <path d="M 291.543307 56.551181  L 291.543307 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-49">
+    <path d="M 291.543307 60.519685  L 291.543307 113.555906  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-50">
+    <path d="M 291.543307 129.429921  L 291.543307 185.527559  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-51">
+    <path d="M 291.543307 201.401575  L 291.543307 290.494488  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-52">
+    <path d="M 291.543307 306.368504  L 291.543307 378.96378  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--text-53">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="324.425197" y="51.559555" transform="rotate(-0 324.425197 51.559555)">50</text>
+   </g>
+   <g id="bc-scales--tick-54">
+    <path d="M 324.425197 56.551181  L 324.425197 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-55">
+    <path d="M 324.425197 60.519685  L 324.425197 113.555906  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-56">
+    <path d="M 324.425197 129.429921  L 324.425197 185.527559  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-57">
+    <path d="M 324.425197 201.401575  L 324.425197 290.494488  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-58">
+    <path d="M 324.425197 306.368504  L 324.425197 378.96378  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--text-59">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="357.307087" y="51.559555" transform="rotate(-0 357.307087 51.559555)">60</text>
+   </g>
+   <g id="bc-scales--tick-60">
+    <path d="M 357.307087 56.551181  L 357.307087 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-61">
+    <path d="M 357.307087 60.519685  L 357.307087 113.555906  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-62">
+    <path d="M 357.307087 129.429921  L 357.307087 185.527559  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-63">
+    <path d="M 357.307087 201.401575  L 357.307087 290.494488  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--grid-64">
+    <path d="M 357.307087 306.368504  L 357.307087 378.96378  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--axis-65">
+    <path d="M 258.661417 60.519685  L 357.307087 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--text-66">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="381.089764" y="51.559555" transform="rotate(-0 381.089764 51.559555)">−20</text>
+   </g>
+   <g id="bc-scales--tick-67">
+    <path d="M 381.089764 56.551181  L 381.089764 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-68">
+    <path d="M 381.089764 60.519685  L 381.089764 394.837795  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--text-69">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="402.576378" y="51.559555" transform="rotate(-0 402.576378 51.559555)">−10</text>
+   </g>
+   <g id="bc-scales--tick-70">
+    <path d="M 402.576378 56.551181  L 402.576378 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-71">
+    <path d="M 402.576378 60.519685  L 402.576378 394.837795  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--text-72">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="424.062992" y="51.559555" transform="rotate(-0 424.062992 51.559555)">0</text>
+   </g>
+   <g id="bc-scales--tick-73">
+    <path d="M 424.062992 56.551181  L 424.062992 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-74">
+    <path d="M 424.062992 60.519685  L 424.062992 394.837795  " style="fill: none; stroke: #47555a; stroke-width: 0.78" />
+   </g>
+   <g id="bc-scales--text-75">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="445.549606" y="51.559555" transform="rotate(-0 445.549606 51.559555)">10</text>
+   </g>
+   <g id="bc-scales--tick-76">
+    <path d="M 445.549606 56.551181  L 445.549606 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-77">
+    <path d="M 445.549606 60.519685  L 445.549606 394.837795  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--text-78">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="467.03622" y="51.559555" transform="rotate(-0 467.03622 51.559555)">20</text>
+   </g>
+   <g id="bc-scales--tick-79">
+    <path d="M 467.03622 56.551181  L 467.03622 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--grid-80">
+    <path d="M 467.03622 60.519685  L 467.03622 394.837795  " style="fill: none; stroke: #d8ddde; stroke-width: 0.5" />
+   </g>
+   <g id="bc-scales--axis-81">
+    <path d="M 370.346457 60.519685  L 477.779528 60.519685  " style="fill: none; stroke: #18252b; stroke-width: 0.62" />
+   </g>
+   <g id="bc-scales--text-82">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="496.204724" y="51.559555" transform="rotate(-0 496.204724 51.559555)">cm</text>
+   </g>
+   </g><g id="pair-I-01"><title>Pot I, pair 01. Crossed 59.6900 cm, self-fertilised 44.1325 cm, difference 15.5575 cm</title><g id="pair-I-01--text-83">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="73.811523" transform="rotate(-0 159.307087 73.811523)">I</text>
+   </g>
+   <g id="pair-I-01--text-84">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="73.811523" transform="rotate(-0 181.984252 73.811523)">01</text>
+   </g>
+   <g id="pair-I-01--crossed-cm-85">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="73.811523" transform="rotate(-0 217.190551 73.811523)">59.69</text>
+   </g>
+   <g id="pair-I-01--self-cm-86">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="73.811523" transform="rotate(-0 246.387402 73.811523)">44.13</text>
+   </g>
+   <g id="pair-I-01--pair-link-87">
+    <path d="M 356.287748 72  L 305.131748 72  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-I-01--crossed-88">
+    <path d="M 356.287748 69.420472  C 356.971847 69.420472 357.628019 69.692268 358.111749 70.175999  C 358.59548 70.659729 358.867276 71.315901 358.867276 72  C 358.867276 72.684099 358.59548 73.340271 358.111749 73.824001  C 357.628019 74.307732 356.971847 74.579528 356.287748 74.579528  C 355.603649 74.579528 354.947477 74.307732 354.463747 73.824001  C 353.980016 73.340271 353.70822 72.684099 353.70822 72  C 353.70822 71.315901 353.980016 70.659729 354.463747 70.175999  C 354.947477 69.692268 355.603649 69.420472 356.287748 69.420472  z " style="fill: #004488" />
+   </g>
+   <g id="pair-I-01--self-89">
+    <path d="M 302.963244 69.831496  L 307.300252 69.831496  L 307.300252 74.168504  L 302.963244 74.168504  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-I-01--difference-90">
+    <path d="M 424.062992 70.131969  L 457.490792 70.131969  L 457.490792 73.868031  L 424.062992 73.868031  z " style="fill: #004488" />
+   </g>
+   <g id="pair-I-01--signed-cm-91">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="73.811523" transform="rotate(-0 509.527559 73.811523)">+15.56</text>
+   </g>
+   </g><g id="pair-I-02"><title>Pot I, pair 02. Crossed 30.4800 cm, self-fertilised 51.7525 cm, difference -21.2725 cm</title><g id="pair-I-02--text-92">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="90.309161" transform="rotate(-0 159.307087 90.309161)">I</text>
+   </g>
+   <g id="pair-I-02--text-93">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="90.309161" transform="rotate(-0 181.984252 90.309161)">02</text>
+   </g>
+   <g id="pair-I-02--crossed-cm-94">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="90.309161" transform="rotate(-0 217.190551 90.309161)">30.48</text>
+   </g>
+   <g id="pair-I-02--self-cm-95">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="90.309161" transform="rotate(-0 246.387402 90.309161)">51.75</text>
+   </g>
+   <g id="pair-I-02--pair-link-96">
+    <path d="M 260.239748 88.497638  L 330.187748 88.497638  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-I-02--crossed-97">
+    <path d="M 260.239748 85.91811  C 260.923847 85.91811 261.580019 86.189906 262.063749 86.673636  C 262.54748 87.157367 262.819276 87.813539 262.819276 88.497638  C 262.819276 89.181737 262.54748 89.837908 262.063749 90.321639  C 261.580019 90.80537 260.923847 91.077165 260.239748 91.077165  C 259.555649 91.077165 258.899477 90.80537 258.415747 90.321639  C 257.932016 89.837908 257.66022 89.181737 257.66022 88.497638  C 257.66022 87.813539 257.932016 87.157367 258.415747 86.673636  C 258.899477 86.189906 259.555649 85.91811 260.239748 85.91811  z " style="fill: #004488" />
+   </g>
+   <g id="pair-I-02--self-98">
+    <path d="M 328.019244 86.329134  L 332.356252 86.329134  L 332.356252 90.666142  L 328.019244 90.666142  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-I-02--difference-99">
+    <path d="M 378.355592 86.629606  L 424.062992 86.629606  L 424.062992 90.365669  L 378.355592 90.365669  z " style="fill: #bb5566" />
+   </g>
+   <g id="pair-I-02--signed-cm-100">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="90.309161" transform="rotate(-0 509.527559 90.309161)">−21.27</text>
+   </g>
+   </g><g id="pair-I-03"><title>Pot I, pair 03. Crossed 53.3400 cm, self-fertilised 50.8000 cm, difference 2.5400 cm</title><g id="pair-I-03--text-101">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="106.806799" transform="rotate(-0 159.307087 106.806799)">I</text>
+   </g>
+   <g id="pair-I-03--text-102">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="106.806799" transform="rotate(-0 181.984252 106.806799)">03</text>
+   </g>
+   <g id="pair-I-03--crossed-cm-103">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="106.806799" transform="rotate(-0 217.190551 106.806799)">53.34</text>
+   </g>
+   <g id="pair-I-03--self-cm-104">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="106.806799" transform="rotate(-0 246.387402 106.806799)">50.80</text>
+   </g>
+   <g id="pair-I-03--pair-link-105">
+    <path d="M 335.407748 104.995276  L 327.055748 104.995276  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-I-03--crossed-106">
+    <path d="M 335.407748 102.415748  C 336.091847 102.415748 336.748019 102.687543 337.231749 103.171274  C 337.71548 103.655005 337.987276 104.311177 337.987276 104.995276  C 337.987276 105.679374 337.71548 106.335546 337.231749 106.819277  C 336.748019 107.303008 336.091847 107.574803 335.407748 107.574803  C 334.723649 107.574803 334.067477 107.303008 333.583747 106.819277  C 333.100016 106.335546 332.82822 105.679374 332.82822 104.995276  C 332.82822 104.311177 333.100016 103.655005 333.583747 103.171274  C 334.067477 102.687543 334.723649 102.415748 335.407748 102.415748  z " style="fill: #004488" />
+   </g>
+   <g id="pair-I-03--self-107">
+    <path d="M 324.887244 102.826772  L 329.224252 102.826772  L 329.224252 107.16378  L 324.887244 107.16378  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-I-03--difference-108">
+    <path d="M 424.062992 103.127244  L 429.520592 103.127244  L 429.520592 106.863307  L 424.062992 106.863307  z " style="fill: #004488" />
+   </g>
+   <g id="pair-I-03--signed-cm-109">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="106.806799" transform="rotate(-0 509.527559 106.806799)">+2.54</text>
+   </g>
+   </g><g id="mean-I"><title>Pot I mean, −1.06 cm. Crossed taller in 2 of 3 pairs</title><g id="mean-I--text-110">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="153.070866" y="123.304437" transform="rotate(-0 153.070866 123.304437)">Pot I mean</text>
+   </g>
+   <g id="mean-I--text-111">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="221.102362" y="123.304437" transform="rotate(-0 221.102362 123.304437)">Crossed taller in 2 of 3 pairs</text>
+   </g>
+   <g id="mean-I--mean-stem-112">
+    <path d="M 424.062992 121.492913  L 421.788992 121.492913  " style="fill: none; stroke: #18252b; stroke-width: 0.83" />
+   </g>
+   <g id="mean-I--pot-mean-113">
+    <path d="M 420.144898 121.492913  L 421.788992 117.552756  L 423.433087 121.492913  L 421.788992 125.433071  z " style="fill: #18252b" />
+   </g>
+   <g id="mean-I--mean-cm-114">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="123.304437" transform="rotate(-0 509.527559 123.304437)">−1.06</text>
+   </g>
+   </g><g id="pair-II-01"><title>Pot II, pair 01. Crossed 55.8800 cm, self-fertilised 50.8000 cm, difference 5.0800 cm</title><g id="pair-II-01--text-115">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="145.783177" transform="rotate(-0 159.307087 145.783177)">II</text>
+   </g>
+   <g id="pair-II-01--text-116">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="145.783177" transform="rotate(-0 181.984252 145.783177)">01</text>
+   </g>
+   <g id="pair-II-01--crossed-cm-117">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="145.783177" transform="rotate(-0 217.190551 145.783177)">55.88</text>
+   </g>
+   <g id="pair-II-01--self-cm-118">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="145.783177" transform="rotate(-0 246.387402 145.783177)">50.80</text>
+   </g>
+   <g id="pair-II-01--pair-link-119">
+    <path d="M 343.759748 143.971654  L 327.055748 143.971654  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-II-01--crossed-120">
+    <path d="M 343.759748 141.392126  C 344.443847 141.392126 345.100019 141.663921 345.583749 142.147652  C 346.06748 142.631383 346.339276 143.287555 346.339276 143.971654  C 346.339276 144.655752 346.06748 145.311924 345.583749 145.795655  C 345.100019 146.279386 344.443847 146.551181 343.759748 146.551181  C 343.075649 146.551181 342.419477 146.279386 341.935747 145.795655  C 341.452016 145.311924 341.18022 144.655752 341.18022 143.971654  C 341.18022 143.287555 341.452016 142.631383 341.935747 142.147652  C 342.419477 141.663921 343.075649 141.392126 343.759748 141.392126  z " style="fill: #004488" />
+   </g>
+   <g id="pair-II-01--self-121">
+    <path d="M 324.887244 141.80315  L 329.224252 141.80315  L 329.224252 146.140157  L 324.887244 146.140157  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-II-01--difference-122">
+    <path d="M 424.062992 142.103622  L 434.978192 142.103622  L 434.978192 145.839685  L 424.062992 145.839685  z " style="fill: #004488" />
+   </g>
+   <g id="pair-II-01--signed-cm-123">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="145.783177" transform="rotate(-0 509.527559 145.783177)">+5.08</text>
+   </g>
+   </g><g id="pair-II-02"><title>Pot II, pair 02. Crossed 48.5775 cm, self-fertilised 46.6725 cm, difference 1.9050 cm</title><g id="pair-II-02--text-124">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="162.280815" transform="rotate(-0 159.307087 162.280815)">II</text>
+   </g>
+   <g id="pair-II-02--text-125">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="162.280815" transform="rotate(-0 181.984252 162.280815)">02</text>
+   </g>
+   <g id="pair-II-02--crossed-cm-126">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="162.280815" transform="rotate(-0 217.190551 162.280815)">48.58</text>
+   </g>
+   <g id="pair-II-02--self-cm-127">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="162.280815" transform="rotate(-0 246.387402 162.280815)">46.67</text>
+   </g>
+   <g id="pair-II-02--pair-link-128">
+    <path d="M 319.747748 160.469291  L 313.483748 160.469291  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-II-02--crossed-129">
+    <path d="M 319.747748 157.889764  C 320.431847 157.889764 321.088019 158.161559 321.571749 158.64529  C 322.05548 159.129021 322.327276 159.785193 322.327276 160.469291  C 322.327276 161.15339 322.05548 161.809562 321.571749 162.293293  C 321.088019 162.777024 320.431847 163.048819 319.747748 163.048819  C 319.063649 163.048819 318.407477 162.777024 317.923747 162.293293  C 317.440016 161.809562 317.16822 161.15339 317.16822 160.469291  C 317.16822 159.785193 317.440016 159.129021 317.923747 158.64529  C 318.407477 158.161559 319.063649 157.889764 319.747748 157.889764  z " style="fill: #004488" />
+   </g>
+   <g id="pair-II-02--self-130">
+    <path d="M 311.315244 158.300787  L 315.652252 158.300787  L 315.652252 162.637795  L 311.315244 162.637795  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-II-02--difference-131">
+    <path d="M 424.062992 158.60126  L 428.156192 158.60126  L 428.156192 162.337323  L 424.062992 162.337323  z " style="fill: #004488" />
+   </g>
+   <g id="pair-II-02--signed-cm-132">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="162.280815" transform="rotate(-0 509.527559 162.280815)">+1.91</text>
+   </g>
+   </g><g id="pair-II-03"><title>Pot II, pair 03. Crossed 54.6100 cm, self-fertilised 47.3075 cm, difference 7.3025 cm</title><g id="pair-II-03--text-133">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="178.778453" transform="rotate(-0 159.307087 178.778453)">II</text>
+   </g>
+   <g id="pair-II-03--text-134">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="178.778453" transform="rotate(-0 181.984252 178.778453)">03</text>
+   </g>
+   <g id="pair-II-03--crossed-cm-135">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="178.778453" transform="rotate(-0 217.190551 178.778453)">54.61</text>
+   </g>
+   <g id="pair-II-03--self-cm-136">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="178.778453" transform="rotate(-0 246.387402 178.778453)">47.31</text>
+   </g>
+   <g id="pair-II-03--pair-link-137">
+    <path d="M 339.583748 176.966929  L 315.571748 176.966929  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-II-03--crossed-138">
+    <path d="M 339.583748 174.387402  C 340.267847 174.387402 340.924019 174.659197 341.407749 175.142928  C 341.89148 175.626659 342.163276 176.28283 342.163276 176.966929  C 342.163276 177.651028 341.89148 178.3072 341.407749 178.790931  C 340.924019 179.274661 340.267847 179.546457 339.583748 179.546457  C 338.899649 179.546457 338.243477 179.274661 337.759747 178.790931  C 337.276016 178.3072 337.00422 177.651028 337.00422 176.966929  C 337.00422 176.28283 337.276016 175.626659 337.759747 175.142928  C 338.243477 174.659197 338.899649 174.387402 339.583748 174.387402  z " style="fill: #004488" />
+   </g>
+   <g id="pair-II-03--self-139">
+    <path d="M 313.403244 174.798425  L 317.740252 174.798425  L 317.740252 179.135433  L 313.403244 179.135433  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-II-03--difference-140">
+    <path d="M 424.062992 175.098898  L 439.753592 175.098898  L 439.753592 178.834961  L 424.062992 178.834961  z " style="fill: #004488" />
+   </g>
+   <g id="pair-II-03--signed-cm-141">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="178.778453" transform="rotate(-0 509.527559 178.778453)">+7.30</text>
+   </g>
+   </g><g id="mean-II"><title>Pot II mean, +4.76 cm. Crossed taller in 3 of 3 pairs</title><g id="mean-II--text-142">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="153.070866" y="195.27609" transform="rotate(-0 153.070866 195.27609)">Pot II mean</text>
+   </g>
+   <g id="mean-II--text-143">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="221.102362" y="195.27609" transform="rotate(-0 221.102362 195.27609)">Crossed taller in 3 of 3 pairs</text>
+   </g>
+   <g id="mean-II--mean-stem-144">
+    <path d="M 424.062992 193.464567  L 434.295992 193.464567  " style="fill: none; stroke: #18252b; stroke-width: 0.83" />
+   </g>
+   <g id="mean-II--pot-mean-145">
+    <path d="M 432.651898 193.464567  L 434.295992 189.524409  L 435.940087 193.464567  L 434.295992 197.404724  z " style="fill: #18252b" />
+   </g>
+   <g id="mean-II--mean-cm-146">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="195.27609" transform="rotate(-0 509.527559 195.27609)">+4.76</text>
+   </g>
+   </g><g id="pair-III-01"><title>Pot III, pair 01. Crossed 56.1975 cm, self-fertilised 47.3075 cm, difference 8.8900 cm</title><g id="pair-III-01--text-147">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="217.754831" transform="rotate(-0 159.307087 217.754831)">III</text>
+   </g>
+   <g id="pair-III-01--text-148">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="217.754831" transform="rotate(-0 181.984252 217.754831)">01</text>
+   </g>
+   <g id="pair-III-01--crossed-cm-149">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="217.754831" transform="rotate(-0 217.190551 217.754831)">56.20</text>
+   </g>
+   <g id="pair-III-01--self-cm-150">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="217.754831" transform="rotate(-0 246.387402 217.754831)">47.31</text>
+   </g>
+   <g id="pair-III-01--pair-link-151">
+    <path d="M 344.803748 215.943307  L 315.571748 215.943307  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-III-01--crossed-152">
+    <path d="M 344.803748 213.36378  C 345.487847 213.36378 346.144019 213.635575 346.627749 214.119306  C 347.11148 214.603036 347.383276 215.259208 347.383276 215.943307  C 347.383276 216.627406 347.11148 217.283578 346.627749 217.767309  C 346.144019 218.251039 345.487847 218.522835 344.803748 218.522835  C 344.119649 218.522835 343.463477 218.251039 342.979747 217.767309  C 342.496016 217.283578 342.22422 216.627406 342.22422 215.943307  C 342.22422 215.259208 342.496016 214.603036 342.979747 214.119306  C 343.463477 213.635575 344.119649 213.36378 344.803748 213.36378  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-01--self-153">
+    <path d="M 313.403244 213.774803  L 317.740252 213.774803  L 317.740252 218.111811  L 313.403244 218.111811  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-III-01--difference-154">
+    <path d="M 424.062992 214.075276  L 443.164592 214.075276  L 443.164592 217.811339  L 424.062992 217.811339  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-01--signed-cm-155">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="217.754831" transform="rotate(-0 509.527559 217.754831)">+8.89</text>
+   </g>
+   </g><g id="pair-III-02"><title>Pot III, pair 02. Crossed 51.7525 cm, self-fertilised 38.7350 cm, difference 13.0175 cm</title><g id="pair-III-02--text-156">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="234.252468" transform="rotate(-0 159.307087 234.252468)">III</text>
+   </g>
+   <g id="pair-III-02--text-157">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="234.252468" transform="rotate(-0 181.984252 234.252468)">02</text>
+   </g>
+   <g id="pair-III-02--crossed-cm-158">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="234.252468" transform="rotate(-0 217.190551 234.252468)">51.75</text>
+   </g>
+   <g id="pair-III-02--self-cm-159">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="234.252468" transform="rotate(-0 246.387402 234.252468)">38.74</text>
+   </g>
+   <g id="pair-III-02--pair-link-160">
+    <path d="M 330.187748 232.440945  L 287.383748 232.440945  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-III-02--crossed-161">
+    <path d="M 330.187748 229.861417  C 330.871847 229.861417 331.528019 230.133213 332.011749 230.616943  C 332.49548 231.100674 332.767276 231.756846 332.767276 232.440945  C 332.767276 233.125044 332.49548 233.781215 332.011749 234.264946  C 331.528019 234.748677 330.871847 235.020472 330.187748 235.020472  C 329.503649 235.020472 328.847477 234.748677 328.363747 234.264946  C 327.880016 233.781215 327.60822 233.125044 327.60822 232.440945  C 327.60822 231.756846 327.880016 231.100674 328.363747 230.616943  C 328.847477 230.133213 329.503649 229.861417 330.187748 229.861417  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-02--self-162">
+    <path d="M 285.215244 230.272441  L 289.552252 230.272441  L 289.552252 234.609449  L 285.215244 234.609449  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-III-02--difference-163">
+    <path d="M 424.062992 230.572913  L 452.033192 230.572913  L 452.033192 234.308976  L 424.062992 234.308976  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-02--signed-cm-164">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="234.252468" transform="rotate(-0 509.527559 234.252468)">+13.02</text>
+   </g>
+   </g><g id="pair-III-03"><title>Pot III, pair 03. Crossed 46.3550 cm, self-fertilised 41.9100 cm, difference 4.4450 cm</title><g id="pair-III-03--text-165">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="250.750106" transform="rotate(-0 159.307087 250.750106)">III</text>
+   </g>
+   <g id="pair-III-03--text-166">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="250.750106" transform="rotate(-0 181.984252 250.750106)">03</text>
+   </g>
+   <g id="pair-III-03--crossed-cm-167">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="250.750106" transform="rotate(-0 217.190551 250.750106)">46.36</text>
+   </g>
+   <g id="pair-III-03--self-cm-168">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="250.750106" transform="rotate(-0 246.387402 250.750106)">41.91</text>
+   </g>
+   <g id="pair-III-03--pair-link-169">
+    <path d="M 312.439748 248.938583  L 297.823748 248.938583  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-III-03--crossed-170">
+    <path d="M 312.439748 246.359055  C 313.123847 246.359055 313.780019 246.63085 314.263749 247.114581  C 314.74748 247.598312 315.019276 248.254484 315.019276 248.938583  C 315.019276 249.622681 314.74748 250.278853 314.263749 250.762584  C 313.780019 251.246315 313.123847 251.51811 312.439748 251.51811  C 311.755649 251.51811 311.099477 251.246315 310.615747 250.762584  C 310.132016 250.278853 309.86022 249.622681 309.86022 248.938583  C 309.86022 248.254484 310.132016 247.598312 310.615747 247.114581  C 311.099477 246.63085 311.755649 246.359055 312.439748 246.359055  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-03--self-171">
+    <path d="M 295.655244 246.770079  L 299.992252 246.770079  L 299.992252 251.107087  L 295.655244 251.107087  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-III-03--difference-172">
+    <path d="M 424.062992 247.070551  L 433.613792 247.070551  L 433.613792 250.806614  L 424.062992 250.806614  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-03--signed-cm-173">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="250.750106" transform="rotate(-0 509.527559 250.750106)">+4.45</text>
+   </g>
+   </g><g id="pair-III-04"><title>Pot III, pair 04. Crossed 54.9275 cm, self-fertilised 45.7200 cm, difference 9.2075 cm</title><g id="pair-III-04--text-174">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="267.247744" transform="rotate(-0 159.307087 267.247744)">III</text>
+   </g>
+   <g id="pair-III-04--text-175">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="267.247744" transform="rotate(-0 181.984252 267.247744)">04</text>
+   </g>
+   <g id="pair-III-04--crossed-cm-176">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="267.247744" transform="rotate(-0 217.190551 267.247744)">54.93</text>
+   </g>
+   <g id="pair-III-04--self-cm-177">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="267.247744" transform="rotate(-0 246.387402 267.247744)">45.72</text>
+   </g>
+   <g id="pair-III-04--pair-link-178">
+    <path d="M 340.627748 265.43622  L 310.351748 265.43622  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-III-04--crossed-179">
+    <path d="M 340.627748 262.856693  C 341.311847 262.856693 341.968019 263.128488 342.451749 263.612219  C 342.93548 264.09595 343.207276 264.752122 343.207276 265.43622  C 343.207276 266.120319 342.93548 266.776491 342.451749 267.260222  C 341.968019 267.743953 341.311847 268.015748 340.627748 268.015748  C 339.943649 268.015748 339.287477 267.743953 338.803747 267.260222  C 338.320016 266.776491 338.04822 266.120319 338.04822 265.43622  C 338.04822 264.752122 338.320016 264.09595 338.803747 263.612219  C 339.287477 263.128488 339.943649 262.856693 340.627748 262.856693  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-04--self-180">
+    <path d="M 308.183244 263.267717  L 312.520252 263.267717  L 312.520252 267.604724  L 308.183244 267.604724  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-III-04--difference-181">
+    <path d="M 424.062992 263.568189  L 443.846792 263.568189  L 443.846792 267.304252  L 424.062992 267.304252  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-04--signed-cm-182">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="267.247744" transform="rotate(-0 509.527559 267.247744)">+9.21</text>
+   </g>
+   </g><g id="pair-III-05"><title>Pot III, pair 05. Crossed 59.0550 cm, self-fertilised 41.2750 cm, difference 17.7800 cm</title><g id="pair-III-05--text-183">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="283.745382" transform="rotate(-0 159.307087 283.745382)">III</text>
+   </g>
+   <g id="pair-III-05--text-184">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="283.745382" transform="rotate(-0 181.984252 283.745382)">05</text>
+   </g>
+   <g id="pair-III-05--crossed-cm-185">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="283.745382" transform="rotate(-0 217.190551 283.745382)">59.06</text>
+   </g>
+   <g id="pair-III-05--self-cm-186">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="283.745382" transform="rotate(-0 246.387402 283.745382)">41.28</text>
+   </g>
+   <g id="pair-III-05--pair-link-187">
+    <path d="M 354.199748 281.933858  L 295.735748 281.933858  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-III-05--crossed-188">
+    <path d="M 354.199748 279.354331  C 354.883847 279.354331 355.540019 279.626126 356.023749 280.109857  C 356.50748 280.593588 356.779276 281.24976 356.779276 281.933858  C 356.779276 282.617957 356.50748 283.274129 356.023749 283.75786  C 355.540019 284.241591 354.883847 284.513386 354.199748 284.513386  C 353.515649 284.513386 352.859477 284.241591 352.375747 283.75786  C 351.892016 283.274129 351.62022 282.617957 351.62022 281.933858  C 351.62022 281.24976 351.892016 280.593588 352.375747 280.109857  C 352.859477 279.626126 353.515649 279.354331 354.199748 279.354331  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-05--self-189">
+    <path d="M 293.567244 279.765354  L 297.904252 279.765354  L 297.904252 284.102362  L 293.567244 284.102362  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-III-05--difference-190">
+    <path d="M 424.062992 280.065827  L 462.266192 280.065827  L 462.266192 283.80189  L 424.062992 283.80189  z " style="fill: #004488" />
+   </g>
+   <g id="pair-III-05--signed-cm-191">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="283.745382" transform="rotate(-0 509.527559 283.745382)">+17.78</text>
+   </g>
+   </g><g id="mean-III"><title>Pot III mean, +10.67 cm. Crossed taller in 5 of 5 pairs</title><g id="mean-III--text-192">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="153.070866" y="300.24302" transform="rotate(-0 153.070866 300.24302)">Pot III mean</text>
+   </g>
+   <g id="mean-III--text-193">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="221.102362" y="300.24302" transform="rotate(-0 221.102362 300.24302)">Crossed taller in 5 of 5 pairs</text>
+   </g>
+   <g id="mean-III--mean-stem-194">
+    <path d="M 424.062992 298.431496  L 446.984912 298.431496  " style="fill: none; stroke: #18252b; stroke-width: 0.83" />
+   </g>
+   <g id="mean-III--pot-mean-195">
+    <path d="M 445.340818 298.431496  L 446.984912 294.491339  L 448.629007 298.431496  L 446.984912 302.371654  z " style="fill: #18252b" />
+   </g>
+   <g id="mean-III--mean-cm-196">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="300.24302" transform="rotate(-0 509.527559 300.24302)">+10.67</text>
+   </g>
+   </g><g id="pair-IV-01"><title>Pot IV, pair 01. Crossed 53.3400 cm, self-fertilised 45.7200 cm, difference 7.6200 cm</title><g id="pair-IV-01--text-197">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="322.72176" transform="rotate(-0 159.307087 322.72176)">IV</text>
+   </g>
+   <g id="pair-IV-01--text-198">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="322.72176" transform="rotate(-0 181.984252 322.72176)">01</text>
+   </g>
+   <g id="pair-IV-01--crossed-cm-199">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="322.72176" transform="rotate(-0 217.190551 322.72176)">53.34</text>
+   </g>
+   <g id="pair-IV-01--self-cm-200">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="322.72176" transform="rotate(-0 246.387402 322.72176)">45.72</text>
+   </g>
+   <g id="pair-IV-01--pair-link-201">
+    <path d="M 335.407748 320.910236  L 310.351748 320.910236  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-IV-01--crossed-202">
+    <path d="M 335.407748 318.330709  C 336.091847 318.330709 336.748019 318.602504 337.231749 319.086235  C 337.71548 319.569966 337.987276 320.226138 337.987276 320.910236  C 337.987276 321.594335 337.71548 322.250507 337.231749 322.734238  C 336.748019 323.217968 336.091847 323.489764 335.407748 323.489764  C 334.723649 323.489764 334.067477 323.217968 333.583747 322.734238  C 333.100016 322.250507 332.82822 321.594335 332.82822 320.910236  C 332.82822 320.226138 333.100016 319.569966 333.583747 319.086235  C 334.067477 318.602504 334.723649 318.330709 335.407748 318.330709  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-01--self-203">
+    <path d="M 308.183244 318.741732  L 312.520252 318.741732  L 312.520252 323.07874  L 308.183244 323.07874  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-IV-01--difference-204">
+    <path d="M 424.062992 319.042205  L 440.435792 319.042205  L 440.435792 322.778268  L 424.062992 322.778268  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-01--signed-cm-205">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="322.72176" transform="rotate(-0 509.527559 322.72176)">+7.62</text>
+   </g>
+   </g><g id="pair-IV-02"><title>Pot IV, pair 02. Crossed 56.1975 cm, self-fertilised 32.3850 cm, difference 23.8125 cm</title><g id="pair-IV-02--text-206">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="339.219397" transform="rotate(-0 159.307087 339.219397)">IV</text>
+   </g>
+   <g id="pair-IV-02--text-207">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="339.219397" transform="rotate(-0 181.984252 339.219397)">02</text>
+   </g>
+   <g id="pair-IV-02--crossed-cm-208">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="339.219397" transform="rotate(-0 217.190551 339.219397)">56.20</text>
+   </g>
+   <g id="pair-IV-02--self-cm-209">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="339.219397" transform="rotate(-0 246.387402 339.219397)">32.39</text>
+   </g>
+   <g id="pair-IV-02--pair-link-210">
+    <path d="M 344.803748 337.407874  L 266.503748 337.407874  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-IV-02--crossed-211">
+    <path d="M 344.803748 334.828346  C 345.487847 334.828346 346.144019 335.100142 346.627749 335.583873  C 347.11148 336.067603 347.383276 336.723775 347.383276 337.407874  C 347.383276 338.091973 347.11148 338.748145 346.627749 339.231875  C 346.144019 339.715606 345.487847 339.987402 344.803748 339.987402  C 344.119649 339.987402 343.463477 339.715606 342.979747 339.231875  C 342.496016 338.748145 342.22422 338.091973 342.22422 337.407874  C 342.22422 336.723775 342.496016 336.067603 342.979747 335.583873  C 343.463477 335.100142 344.119649 334.828346 344.803748 334.828346  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-02--self-212">
+    <path d="M 264.335244 335.23937  L 268.672252 335.23937  L 268.672252 339.576378  L 264.335244 339.576378  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-IV-02--difference-213">
+    <path d="M 424.062992 335.539843  L 475.227992 335.539843  L 475.227992 339.275906  L 424.062992 339.275906  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-02--signed-cm-214">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="339.219397" transform="rotate(-0 509.527559 339.219397)">+23.81</text>
+   </g>
+   </g><g id="pair-IV-03"><title>Pot IV, pair 03. Crossed 58.4200 cm, self-fertilised 39.3700 cm, difference 19.0500 cm</title><g id="pair-IV-03--text-215">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="355.717035" transform="rotate(-0 159.307087 355.717035)">IV</text>
+   </g>
+   <g id="pair-IV-03--text-216">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="355.717035" transform="rotate(-0 181.984252 355.717035)">03</text>
+   </g>
+   <g id="pair-IV-03--crossed-cm-217">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="355.717035" transform="rotate(-0 217.190551 355.717035)">58.42</text>
+   </g>
+   <g id="pair-IV-03--self-cm-218">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="355.717035" transform="rotate(-0 246.387402 355.717035)">39.37</text>
+   </g>
+   <g id="pair-IV-03--pair-link-219">
+    <path d="M 352.111748 353.905512  L 289.471748 353.905512  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-IV-03--crossed-220">
+    <path d="M 352.111748 351.325984  C 352.795847 351.325984 353.452019 351.59778 353.935749 352.08151  C 354.41948 352.565241 354.691276 353.221413 354.691276 353.905512  C 354.691276 354.589611 354.41948 355.245782 353.935749 355.729513  C 353.452019 356.213244 352.795847 356.485039 352.111748 356.485039  C 351.427649 356.485039 350.771477 356.213244 350.287747 355.729513  C 349.804016 355.245782 349.53222 354.589611 349.53222 353.905512  C 349.53222 353.221413 349.804016 352.565241 350.287747 352.08151  C 350.771477 351.59778 351.427649 351.325984 352.111748 351.325984  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-03--self-221">
+    <path d="M 287.303244 351.737008  L 291.640252 351.737008  L 291.640252 356.074016  L 287.303244 356.074016  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-IV-03--difference-222">
+    <path d="M 424.062992 352.03748  L 464.994992 352.03748  L 464.994992 355.773543  L 424.062992 355.773543  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-03--signed-cm-223">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="355.717035" transform="rotate(-0 509.527559 355.717035)">+19.05</text>
+   </g>
+   </g><g id="pair-IV-04"><title>Pot IV, pair 04. Crossed 30.4800 cm, self-fertilised 45.7200 cm, difference -15.2400 cm</title><g id="pair-IV-04--text-224">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="159.307087" y="372.214673" transform="rotate(-0 159.307087 372.214673)">IV</text>
+   </g>
+   <g id="pair-IV-04--text-225">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="181.984252" y="372.214673" transform="rotate(-0 181.984252 372.214673)">04</text>
+   </g>
+   <g id="pair-IV-04--crossed-cm-226">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="217.190551" y="372.214673" transform="rotate(-0 217.190551 372.214673)">30.48</text>
+   </g>
+   <g id="pair-IV-04--self-cm-227">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="246.387402" y="372.214673" transform="rotate(-0 246.387402 372.214673)">45.72</text>
+   </g>
+   <g id="pair-IV-04--pair-link-228">
+    <path d="M 260.239748 370.40315  L 310.351748 370.40315  " style="fill: none; stroke: #818a8e" />
+   </g>
+   <g id="pair-IV-04--crossed-229">
+    <path d="M 260.239748 367.823622  C 260.923847 367.823622 261.580019 368.095417 262.063749 368.579148  C 262.54748 369.062879 262.819276 369.719051 262.819276 370.40315  C 262.819276 371.087248 262.54748 371.74342 262.063749 372.227151  C 261.580019 372.710882 260.923847 372.982677 260.239748 372.982677  C 259.555649 372.982677 258.899477 372.710882 258.415747 372.227151  C 257.932016 371.74342 257.66022 371.087248 257.66022 370.40315  C 257.66022 369.719051 257.932016 369.062879 258.415747 368.579148  C 258.899477 368.095417 259.555649 367.823622 260.239748 367.823622  z " style="fill: #004488" />
+   </g>
+   <g id="pair-IV-04--self-230">
+    <path d="M 308.183244 368.234646  L 312.520252 368.234646  L 312.520252 372.571654  L 308.183244 372.571654  z " style="fill: #ffffff; stroke: #bb5566; stroke-width: 1.04; stroke-linejoin: miter" />
+   </g>
+   <g id="pair-IV-04--difference-231">
+    <path d="M 391.317392 368.535118  L 424.062992 368.535118  L 424.062992 372.271181  L 391.317392 372.271181  z " style="fill: #bb5566" />
+   </g>
+   <g id="pair-IV-04--signed-cm-232">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="372.214673" transform="rotate(-0 509.527559 372.214673)">−15.24</text>
+   </g>
+   </g><g id="mean-IV"><title>Pot IV mean, +8.81 cm. Crossed taller in 3 of 4 pairs</title><g id="mean-IV--text-233">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="153.070866" y="388.712311" transform="rotate(-0 153.070866 388.712311)">Pot IV mean</text>
+   </g>
+   <g id="mean-IV--text-234">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="221.102362" y="388.712311" transform="rotate(-0 221.102362 388.712311)">Crossed taller in 3 of 4 pairs</text>
+   </g>
+   <g id="mean-IV--mean-stem-235">
+    <path d="M 424.062992 386.900787  L 442.994042 386.900787  " style="fill: none; stroke: #18252b; stroke-width: 0.83" />
+   </g>
+   <g id="mean-IV--pot-mean-236">
+    <path d="M 441.349948 386.900787  L 442.994042 382.96063  L 444.638137 386.900787  L 442.994042 390.840945  z " style="fill: #18252b" />
+   </g>
+   <g id="mean-IV--mean-cm-237">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="509.527559" y="388.712311" transform="rotate(-0 509.527559 388.712311)">+8.81</text>
+   </g>
+   </g><g id="d-weighting"><title>Comparison of two descriptive means</title><g id="d-weighting--rule-238">
+    <path d="M 7.653543 323.149606  L 141.165354 323.149606  " style="fill: none; stroke: #47555a; stroke-width: 0.6" />
+   </g>
+   <g id="d-weighting--letter-239">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="7.370079" y="338.826218" transform="rotate(-0 7.370079 338.826218)">d</text>
+   </g>
+   <g id="d-weighting--heading-240">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="18.141732" y="338.567429" transform="rotate(-0 18.141732 338.567429)">Mean difference</text>
+   </g>
+   <g id="d-weighting--text-241">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="8.220472" y="357.13429" transform="rotate(-0 8.220472 357.13429)">Equal pair weights</text>
+   </g>
+   <g id="d-weighting--text-242">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="140.88189" y="357.134358" transform="rotate(-0 140.88189 357.134358)">+6.65 cm</text>
+   </g>
+   <g id="d-weighting--text-243">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="8.220472" y="374.6524" transform="rotate(-0 8.220472 374.6524)">Equal pot weights</text>
+   </g>
+   <g id="d-weighting--text-244">
+    <text style="font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="140.88189" y="374.652468" transform="rotate(-0 140.88189 374.652468)">+5.80 cm</text>
+   </g>
+   <g id="d-weighting--text-245">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="8.220472" y="392.170579" transform="rotate(-0 8.220472 392.170579)">Pot − pair</text>
+   </g>
+   <g id="d-weighting--text-246">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="140.88189" y="392.170579" transform="rotate(-0 140.88189 392.170579)">−0.85 cm</text>
+   </g>
+  </g></g>
+ </g>
+</svg>
