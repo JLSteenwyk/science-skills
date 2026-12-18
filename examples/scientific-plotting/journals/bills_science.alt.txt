@@ -1,0 +1,1 @@
+Two scatterplots show the same records before and after grouping by species. Bill length and depth correlate positively within each species and negatively when pooled. For 342 complete records pooled r is −0.24. Within species, correlations are Adélie +0.39, Chinstrap +0.65, Gentoo +0.64. The direction of each correlation persists across all three seasons.

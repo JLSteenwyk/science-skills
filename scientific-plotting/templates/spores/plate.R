@@ -6,6 +6,8 @@ library(grid)
 script <- if (sys.nframe() == 0) {
   sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
 } else sys.frame(1)$ofile
+# Some Rscript builds escape spaces in --file but leave sourced paths intact.
+if (!file.exists(script)) script <- gsub("~+~", " ", script, fixed = TRUE)
 here <- dirname(normalizePath(script))
 source(file.path(here, "mushrooms.R"))
 

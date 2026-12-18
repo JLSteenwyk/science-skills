@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Publication figure template: matplotlib/seaborn + pypubfigs (colorblind-friendly).
+"""Distribution with observations. Optionally pass --journal nature, science, science-art or cell.
 
 Cite ggpubfigs: Steenwyk JL, Rokas A. 2021. Microbiol Resour Announc 10(44):e00871-21.
 doi:10.1128/MRA.00871-21
 """
 
+import argparse
+import csv
 from importlib.metadata import version
+from pathlib import Path
 
 import matplotlib
 
@@ -16,8 +19,28 @@ import pandas as pd
 import seaborn as sns
 from pypubfigs import friendly_pal, theme_simple
 
+# Keep the original standalone defaults. The optional layouts need the profile CSV.
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--journal", choices=["nature", "science", "science-art", "cell"])
+journal = parser.parse_args().journal
+width, height, dot_area, lane_step = 89, 70, 13, 0.085
+if journal:
+    with (Path(__file__).resolve().parents[1] / "references/journal-profiles.csv").open(
+        encoding="utf-8"
+    ) as f:
+        profile = next(row for row in csv.DictReader(f) if row["journal"] == journal)
+    width = min(float(w) for w in profile["widths_mm"].split("|") if float(w) >= 85)
+    if profile["min_marker_pt"]:
+        height, dot_area, lane_step = 84, float(profile["min_marker_pt"]) ** 2, 0.10
+    if profile["provisional"] == "yes":
+        print("Provisional sizing. Check the current Cell instructions.")
+
 # ---- Theme (call before creating figures) -------------------------------------
-theme_simple(base_size=9)
+theme_simple(base_size=7 if journal else 9)
+if journal:
+    plt.rcParams.update(
+        {"axes.labelsize": 7, "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.grid": False}
+    )
 plt.rcParams["savefig.bbox"] = None
 plt.rcParams["axes.linewidth"] = 0.8
 plt.rcParams["pdf.fonttype"] = 42  # editable text in PDF
@@ -39,7 +62,7 @@ group_cols = dict(zip(groups, friendly_pal("ito_seven")[: len(groups)], strict=T
 
 
 # ---- Plot: box and observations side by side -----------------------------------
-# A dot takes up roughly 1/26 of the usable height at this print size.
+# Allow more room for the 6 pt Science symbols. Recheck gaps after a data or size change.
 # Stack close observations horizontally. Keep all measured y coordinates exact.
 def point_lanes(values, gap):
     ends = np.full(5, -np.inf)
@@ -55,7 +78,7 @@ def point_lanes(values, gap):
 
 
 mm = 1 / 25.4
-fig, ax = plt.subplots(figsize=(89 * mm, 70 * mm), layout="constrained", facecolor="white")
+fig, ax = plt.subplots(figsize=(width * mm, height * mm), layout="constrained", facecolor="white")
 sns.boxplot(
     data=df,
     x="group",
@@ -72,19 +95,22 @@ sns.boxplot(
     ax=ax,
 )
 span = df.value.max() - df.value.min()
+slots = 24 if dot_area >= 36 else 26
 labels = []
 for i, name in enumerate(groups):
     values = df.loc[df.group == name, "value"].dropna().to_numpy()
-    lanes = point_lanes(values, span / 26 if span else 1)
-    ax.scatter(i + 0.24 + 0.085 * lanes, values, s=13, color=group_cols[name], linewidths=0)
+    lanes = point_lanes(values, span / slots if span else 1)
+    ax.scatter(i + 0.24 + lane_step * lanes, values, s=dot_area, color=group_cols[name], linewidths=0)
     labels.append(f"{name}\nn = {len(values)}")
-ax.set_xlim(-0.38, len(groups) - 0.38)
+ax.set_xlim(-0.38, len(groups) - (0.28 if dot_area >= 36 else 0.38))
 ax.set_xticks(np.arange(len(groups)) + 0.12, labels)
 ax.set_xlabel("")
-ax.set_ylabel("Simulated growth rate (h$^{-1}$)")
+ax.set_ylabel("Simulated growth rate (per hour)" if journal else "Simulated growth rate (h$^{-1}$)")
 
 # ---- Export at final print size -----------------------------------------------
 fig.savefig("figure.pdf")
 fig.savefig("figure.png", dpi=300)
 plt.close(fig)
-print(f"matplotlib {matplotlib.__version__}, seaborn {sns.__version__}, pypubfigs {version('pypubfigs')}")
+print(
+    f"matplotlib {matplotlib.__version__}, seaborn {sns.__version__}, pypubfigs {version('pypubfigs')}"
+)
