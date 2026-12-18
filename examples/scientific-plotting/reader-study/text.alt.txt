@@ -1,0 +1,1 @@
+Text defines the length measurement. Paired readings for 10 simulated fish. Observer 2 recorded longer fork lengths in 7 of 9 complete pairs. The median paired difference was +2 mm. Observer 2 recorded a shorter length for F04 (−2 mm). The observers agreed on F06. The second reading is missing for F08.

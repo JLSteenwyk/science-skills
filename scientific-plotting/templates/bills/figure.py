@@ -24,7 +24,9 @@ from pypubfigs import friendly_pal, theme_simple
 
 PROFILE_FILE = HERE.parents[1] / "references" / "journal-profiles.csv"
 with PROFILE_FILE.open(encoding="utf-8") as handle:
-    PROFILES = {item["journal"]: item for item in csv.DictReader(handle) if item["journal"] != "general"}
+    PROFILES = {
+        item["journal"]: item for item in csv.DictReader(handle) if item["journal"] != "general"
+    }
 
 INK = "#1f1f1f"
 PALETTE = dict(zip(GROUPS, [INK, *friendly_pal("contrast_three")], strict=True))
@@ -42,12 +44,14 @@ def fit_segment(ax, row, name):
     x = np.array([row.x_min, row.x_max])
     y = row.intercept + x * row.slope
     style = (0, (4, 2.5)) if name == "Pooled" else "-"
-    # A thin backing keeps the line identifiable through the point cloud.
+    # A thin backing keeps the line identifiable where fitted lines meet.
     layers = [("white", 2.3)]
     if name == "Gentoo":
         layers.append((INK, 1.55))
     for k, (c, lw) in enumerate([*layers, (PALETTE[name], 1.05)]):
-        ax.plot(x, y, lw=lw, color=c, ls=style, solid_capstyle="butt", zorder=4, gid=f"fit-{name}-{k}")
+        ax.plot(
+            x, y, lw=lw, color=c, ls=style, solid_capstyle="butt", zorder=2.5, gid=f"fit-{name}-{k}"
+        )
 
 
 def scatter(ax, df, stats, point_pt, split, pooled):
@@ -62,6 +66,7 @@ def scatter(ax, df, stats, point_pt, split, pooled):
             part.length_mm,
             part.depth_mm,
             gid=f"points-{name}",
+            zorder=4,
             marker=SHAPES[name] if split else "o",
             s=point_pt**2,
             edgecolors=colors.to_rgba(ec, opacity if split else 0.52),
@@ -72,15 +77,17 @@ def scatter(ax, df, stats, point_pt, split, pooled):
     if split and pooled:
         fit_segment(ax, stats.loc[("Pooled", "All")], "Pooled")
     repeat = df[df.at_coordinate > 1].drop_duplicates(DIMS)
-    for edge, stroke in [("white", 1.7), (INK, 0.76)]:
+    # Knock out the fit beneath each shared position. Both the white backing
+    # and its halo go *behind* the data, including nearby but distinct records.
+    for edge, fill, stroke, z in [("white", "white", 1.7, 3), (INK, "none", 0.76, 5)]:
         ax.scatter(
             repeat.length_mm,
             repeat.depth_mm,
             s=(point_pt + 3.8) ** 2,
-            fc="none",
+            fc=fill,
             ec=edge,
             lw=stroke,
-            zorder=5,
+            zorder=z,
         )
     ax.set(
         xlim=(31, 61),
@@ -394,6 +401,9 @@ def main():
     parser.add_argument(
         "--data-only", action="store_true", help="Replace the schematic with a pooled plot"
     )
+    parser.add_argument(
+        "--detail", action="store_true", help="Also write the 89 mm labeled Gentoo detail"
+    )
     args = parser.parse_args()
     profile = PROFILES[args.journal]
     data_only = args.data_only or args.journal.startswith("science")
@@ -420,6 +430,10 @@ def main():
     plt.close(fig)
     base.with_suffix(".caption.txt").write_text(caption + "\n", encoding="utf-8")
     base.with_suffix(".alt.txt").write_text(alt + "\n", encoding="utf-8")
+    if args.detail:
+        from detail import draw_detail
+
+        draw_detail(df, args.out, PALETTE["Gentoo"], INK)
     df.to_csv(args.out / "observations.csv", index=False, na_rep="NA")
     stats.to_csv(args.out / "estimates.csv", float_format="%.12g")
     print(

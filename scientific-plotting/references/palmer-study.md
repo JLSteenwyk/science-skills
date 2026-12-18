@@ -9,14 +9,23 @@ A downward line through all 342 complete records conceals an upward line within 
 Use Python ≥3.12 with matplotlib, numpy, pandas and pypubfigs. Keep [the template folder](../templates/bills/) and [journal profiles](journal-profiles.csv) in their relative locations. Rendering uses a local data extract and requires no network.
 
 ```bash
-python templates/bills/figure.py --journal nature --out results
+python templates/bills/figure.py --journal nature --out results --detail
 python templates/bills/figure.py --journal nature --compact --out results
 python templates/bills/figure.py --journal science --out results
 python scripts/preflight.py results/bills_nature.pdf --journal nature --panels abc \
-  --caption results/bills_nature.caption.txt --out results/check
+  --caption results/bills_nature.caption.txt --alt results/bills_nature.alt.txt --out results/check
+python templates/bills/check_proof.py results/bills_*.pdf --detail results/detail.pdf
 ```
 
 Each command to [figure.py](../templates/bills/figure.py) writes a print PDF, grouped SVG with editable text, preview PNG, caption, alt text and two shared tables. In the SVG, find `split-Gentoo-22` to locate a mark by its public sample key. Its title lists both adults at that position. Exclude private identifiers from SVG markup, tooltips and metadata when adapting the example. The SVG uses local fonts. Check it on the receiving machine. Use `--data-only` to replace the schematic with a second plot. Both Science profiles always do this. The compact version uses the narrowest supported width ≥85 mm, including 121 mm for `science`. [Check editorial eligibility separately](journals.md).
+
+## Read the exported evidence
+
+[check_proof.py](../templates/bills/check_proof.py) uses PyMuPDF ≥1.25.3 and reads the CSV from this skill. Keep each generated PDF with its SVG, caption and alt text. The checker recalculates results without the plotting code, recovers coordinates from the printed axes and checks point shapes, colors, multiplicities, fitted endpoints and public SVG keys. [read_panels.py](../templates/bills/read_panels.py) aligns text with nearby species symbols, recovers all 16 markers and stems from their scales and matches the two guides to the drawn mandibles. The script also checks selected text claims, units, the SVG title and description, and flat patches over observations. The drawing still needs comparison with the biological source.
+
+The fits and white backings sit behind the observations. In the `--detail` panel, ten individuals occupy nine positions. Samples 22 and 33 share an exact position. Sample 53 lies 0.1 mm lower. This post hoc window illustrates overlap. Its exported CSV includes every record inside the stated limits. `--detail results/detail.pdf` on the checker independently tests the detail positions, labels, CSV, caption window, alt text and SVG description. The analysis uses the complete study.
+
+Adapt the [proof review](proof-review.md) to new work. Apply this particular reader only to outputs of this template. A changed font, a different PDF writer or a valid paraphrase can require inspection.
 
 ## Trace records and estimates
 

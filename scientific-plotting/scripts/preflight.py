@@ -13,9 +13,12 @@ try:
     import pymupdf as pdf
 except ImportError:
     print(
-        "PDF checks need PyMuPDF. Install with python -m pip install 'pymupdf>=1.25.3'.", file=sys.stderr
+        "PDF checks need PyMuPDF. Install with python -m pip install 'pymupdf>=1.25.3'.",
+        file=sys.stderr,
     )
     raise SystemExit(2) from None
+
+from figure_checks import Render, check_evidence, load_checks, mark_boxes, screen_marks
 
 PROFILES = Path(__file__).resolve().parents[1] / "references" / "journal-profiles.csv"
 with PROFILES.open(encoding="utf-8") as fh:
@@ -90,7 +93,9 @@ def check_text(page, scale, target, letters, fixes, review):
         review.append(f"Possible text overlap near {clash}. Inspect at final size.")
     if any("\ufffd" in s["text"] for s in spans):
         review.append("Check missing or unmapped characters in the PDF.")
-    if target["journal"] == "nature" and any(len(set(s["color"].to_bytes(3, "big"))) > 1 for s in spans):
+    if target["journal"] == "nature" and any(
+        len(set(s["color"].to_bytes(3, "big"))) > 1 for s in spans
+    ):
         review.append("Check colored text. Prefer neutral ink and separate colored keys.")
     if target["panel_case"] != "any":
         letters = letters.lower() if target["panel_case"] == "lower" else letters.upper()
@@ -141,7 +146,10 @@ def check_text(page, scale, target, letters, fixes, review):
             destination.append(
                 f"Text reaches {max(sizes):.2f} pt. Check the {target['max_pt']} pt body target and panel labels."
             )
-    return {"panel_pt": panels, "body_pt": [round(min(sizes), 2), round(max(sizes), 2)] if sizes else []}
+    return {
+        "panel_pt": panels,
+        "body_pt": [round(min(sizes), 2), round(max(sizes), 2)] if sizes else [],
+    }
 
 
 def inspect(page, args):
@@ -155,14 +163,17 @@ def inspect(page, args):
         review.append("Provisional profile. Confirm the current Cell guide and editor instructions.")
     # PDF writers that round to integer points can shift a dimension by up to 0.353 mm.
     if target["widths_mm"] and all(abs(width - float(w)) > 0.4 for w in target["widths_mm"].split("|")):
-        fixes.append(f"Placed width {width:.2f} mm differs from the profile ({target['widths_mm']} mm).")
+        fixes.append(
+            f"Placed width {width:.2f} mm differs from the profile ({target['widths_mm']} mm)."
+        )
     if target["max_height_mm"] and height > float(target["max_height_mm"]) + 0.4:
         fixes.append(f"Height exceeds {target['max_height_mm']} mm.")
     fonts = check_fonts(page, fixes, review)
     text = check_text(page, scale, target, args.panels, fixes, review)
+    drawings = page.get_cdrawings()
     strokes = [
         d["width"] * scale
-        for d in page.get_cdrawings()
+        for d in drawings
         if "s" in d["type"] and d.get("stroke_opacity", 1) and d.get("width") is not None
     ]
     if strokes and (min(strokes) == 0 or min(strokes) < float(target["min_stroke_pt"] or 0) - 0.01):
@@ -190,10 +201,26 @@ def inspect(page, args):
             "Check original pixels, resizing history and any stricter line-art or mixed-image requirements."
         )
     words = None
-    if args.caption:
-        words = len(args.caption.read_text(encoding="utf-8").split())
+    caption = args.caption.read_text(encoding="utf-8") if args.caption else None
+    if caption is not None:
+        words = len(caption.split())
         if not words or (target["caption_words"] and words > int(target["caption_words"])):
             fixes.append(f"Check legend length ({words} words).")
+    alt = args.alt.read_text(encoding="utf-8") if args.alt else None
+    if alt is not None and not alt.strip():
+        fixes.append("Supply nonempty alt text.")
+    checks = load_checks(args.checks) if args.checks else []
+    boxes = mark_boxes(page, drawings)
+    render = Render(page) if boxes or any(c["target"] in ("mark", "pdf") for c in checks) else None
+    marks = screen_marks(boxes, render)
+    if marks["screened"] < marks["candidates"]:
+        review.append("Sampled repeated vector shapes. Check the remaining marks separately.")
+    if marks["flat_centers_mm"]:
+        review.append(
+            f"Possible obscured marks at {len(marks['flat_centers_mm'])} positions. "
+            "Inspect mark_visibility for centers in mm from the page's upper left. Intentionally clipped textures can also trigger review."
+        )
+    fixes.extend(check_evidence(page, render, checks, caption, alt))
     review.append(
         "Inspect the print proof for clipping, overlaps, symbol identity and scale. Check evidence, consent, rights and AI disclosures separately."
     )
@@ -208,6 +235,9 @@ def inspect(page, args):
         min_stroke_pt=round(min(strokes), 3) if strokes else None,
         raster_ppi=[round(x, 1) for x in ppi],
         caption_words=words,
+        alt_words=len(alt.split()) if alt is not None else None,
+        evidence_checked=[c["id"] for c in checks],
+        mark_visibility=marks,
         fixes=sorted(set(fixes)),
         review=review,
     )
@@ -255,6 +285,10 @@ def main():
         help="Expected standalone panel letters, e.g. abc. Inspect reading order manually.",
     )
     p.add_argument("--caption", type=Path, help="Plain-text legend for this figure")
+    p.add_argument("--alt", type=Path, help="Plain-text accessible description")
+    p.add_argument(
+        "--checks", type=Path, help="Source-derived JSON checks. See references/proof-review.md"
+    )
     p.add_argument("--min-ppi", type=positive, help="Raise the raster density floor")
     p.add_argument(
         "--out", type=Path, help="Dedicated directory for report.json and color and gray proofs"

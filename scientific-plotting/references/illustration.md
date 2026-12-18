@@ -35,3 +35,5 @@ Keep labels and data layers editable. Use paths for contours, clipping masks for
 ## Inspect the drawing
 
 Cover the labels and compare the silhouette, handedness, attachments and landmark order with the reference. Follow each leader to its endpoint. Cover the art and check which information disappears. If the answer is only decoration, simplify it or move the useful detail to the evidence.
+
+For a difficult landmark, compare the same data with and without the sketch. Keep the measurement definition identical. [Test independent readings](proof-review.md#does-the-drawing-help) before treating an illustration as an improvement.

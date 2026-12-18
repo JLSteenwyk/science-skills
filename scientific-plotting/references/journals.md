@@ -36,12 +36,12 @@ From the skill directory, use Python with `pymupdf>=1.25.3` to inspect an R, Pyt
 
 ```bash
 python scripts/preflight.py Figure1.pdf --journal nature --at-width-mm 183 \
-  --panels abc --caption Figure1.caption.txt --out proof/Figure1 --vision
+  --panels abc --caption Figure1.caption.txt --alt Figure1.alt.txt --out proof/Figure1 --vision
 ```
 
 Use the width at which the figure appears in the manuscript. Omit `--at-width-mm` to check native size and `--panels` for an unlettered plot. The check normalizes expected letters to the chosen case. It assumes proportional placement. Redraw a narrow figure if shrinking breaks legibility. In Matplotlib, specify `figsize=(width_mm/25.4, height_mm/25.4)`, `pdf.fonttype=42` and `svg.fonttype="none"`. Avoid automatic tight cropping. In R, specify `ggsave(..., units="mm", width=..., height=..., device=cairo_pdf)`. Theme sizes are in points. For supported ggplot2 versions use `size.unit="pt"` in text geoms. Check the resulting file on this machine.
 
-Read `report.json` with the color and gray proofs. Exit 0 means no detected mechanical fixes, 1 means inspect fixes, 2 means invalid input or a missing dependency. A report always includes manual review. It checks placed dimensions, font embedding, extractable label bounds, possible overlap, type size, expected panel letters, vector strokes, placed raster resolution and optional plain-text word count. The default raster floor is 300 ppi. Raise it with `--min-ppi` for more demanding material. Extra pixels produced by upsampling add no detail.
+Read `report.json` with the color and gray proofs. Exit 0 means no detected fixes within the requested checks, 1 means inspect fixes, 2 means invalid input or a missing dependency. A report always includes manual review. It checks placed dimensions, font embedding, extractable label bounds, possible overlap, type size, expected panel letters, vector strokes, placed raster resolution and optional plain-text word counts. Inspect the visibility warnings for repeated vector marks. Add [independently derived checks](proof-review.md#automated-checks-on-a-new-study) for the rendered marks, labels and companion text. Word counts alone say nothing about agreement with the data. The default raster floor is 300 ppi. Raise it with `--min-ppi` for more demanding material. Extra pixels produced by upsampling add no detail.
 
 The checker cannot certify figure quality. Text metrics can include superscripts and invisible resources, and text paths, clipping masks or a second “A” can fool extraction. Check glyphs, overlapping elements, symbol sizes, scale calibration, visibility and editable layers yourself. Inspect [simulated color vision deficiencies](https://colorspacious.readthedocs.io/en/latest/tutorial.html) as stress tests. Repeat the check after edits or resizing. Keep proof images separate from production artwork.
 

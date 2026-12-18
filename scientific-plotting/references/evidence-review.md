@@ -24,6 +24,8 @@ Apply justified adjustments consistently to comparable images and document them.
 
 ## Release review
 
+Apply [the first reading and revision checks](proof-review.md). Keep the first interpretation separate from corrections made after consulting the legend. For each consequential discrepancy name the panel, the visible cue, the source result and the fix. Describe who or what performed each review.
+
 - At thumbnail size, name the comparison and trace the reading order. At print size, follow a subject, read an exception and identify the control without color. At high zoom, inspect overlaps, crop boundaries, minus signs, italics, superscripts, line endpoints, leader attachments and marker outlines. Compare the exported figure to its actual placement in the manuscript.
 - Draft a standalone caption with a short title and panels in order. Explain units, sampling levels, exact n by group, exclusions, symbols, interval definitions, analysis, assumptions, schematics and relevant disclosures. Write alt text that explains the finding, direction, magnitude and important exception. Provide an accessible table when the exact values matter.
 - Deliver the editable source, commands, versions, seeds, final exports, caption, alt text and permitted source data or access route. Keep an internal record of input versions, joins, filters, rights, consent, AI assistance and unresolved checks. Remove private identifiers and hidden data from shared artifacts. Check the title’s [submission instructions](journals.md) and reporting requirements, such as [Nature Portfolio’s standards](https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards).
