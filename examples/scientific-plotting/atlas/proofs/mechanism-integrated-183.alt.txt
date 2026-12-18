@@ -1,0 +1,1 @@
+Simulated example. Response (%). Predicted values are given in order for Docking and Exposure. No ligand (8/8) has mean 10.12 with predictions 10 and 10. Open site (8/8) has mean 78.62 with predictions 80 and 80. Capped site (7/8) has mean 16.86 with predictions 10 and 80. The receptor sketches are hypothetical.

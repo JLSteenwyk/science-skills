@@ -1,6 +1,10 @@
 # Illustrated figures you can rebuild
 
-Pick a question, open a proof and follow one observation. Every example on this page is simulated or schematic. For real observations see the [Darwin maize pairs](../benchmark/botany/) and [Palmer penguin study](../journals/).
+Pick a question, open a proof and follow one observation. Every example on this page is simulated or schematic. For real observations, see the [six-species leaf study](../leaves/), [interactive iris example](../iris/), [Darwin maize pairs](../benchmark/botany/) and [Palmer penguin study](../journals/).
+
+**[Download all 22 editable atlas projects](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)** · [View the archive in this checkout](editable-projects.zip)
+
+The ZIP contains 11 practice layouts at 89 and 183 mm. Unzip it, pick a folder and open `START-HERE.txt`. The real-data studies and the alternative protein example below have their own inputs.
 
 **[First proof and input formats](../../../scientific-plotting/references/figure-starters.md)** · **[Editable drawings](../../../scientific-plotting/references/drawing-components.md)** · **[Shared manuscript styles](../../../scientific-plotting/references/manuscripts.md)** · **[Compare designs](../../../scientific-plotting/references/art-direction.md)**
 
@@ -41,18 +45,46 @@ python examples/scientific-plotting/atlas/package_studio.py Scientific-plotting-
 
 Unzip the archive and open `Scientific-plotting/Start-here.html`. The kit includes the gallery, a three-figure manuscript, a composition comparison, the simulation sources, the scientific-plotting skill and the benchmark cases. The HTML previews work without a server. Rendering new figures requires the Python dependencies. Use a new filename on each build.
 
-The builder uses the current committed versions of `scientific-plotting`, `examples/scientific-plotting`, the 50 gene trees and the partition file. It omits uncommitted edits and local study directories. Inspect the contents of a modified fork before distributing it. The builder checks the downloadable projects, manuscript files and source keys before creating the ZIP.
+The builder uses the current committed versions of `scientific-plotting`, `examples/scientific-plotting`, the 50 gene trees and the partition file. It omits uncommitted edits and local study directories. Inspect the contents of a modified fork before distributing it. The builder checks the downloadable projects, manuscript files and source keys before creating the ZIP. It also verifies the iris and leaf figures linked from the start page.
 
 ## Six figure families
 
 | Question | Working examples | Editable inputs |
 |---|---|---|
 | Which trees or taxa agree? | [50 gene trees](proofs/quartet-183.pdf) · [Tip-aligned traits](proofs/traits-183.pdf) | [Quartets](../../../scientific-plotting/templates/plates/inputs/quartet.csv) · [Traits](../../../scientific-plotting/templates/plates/inputs/traits.csv) |
-| Where do structural changes and measurements coincide? | [Directional blocks, exon structure and signal](proofs/genome-183.pdf) | [Genomic tracks](../../../scientific-plotting/templates/plates/inputs/genome.csv) · [Alternate domain example](../../../scientific-plotting/templates/plates/inputs/protein.csv) |
+| Where do structural changes and measurements coincide? | [Directional blocks and signal](proofs/genome-183.pdf) · [Protein domains](#one-locus-two-coordinate-systems) | [Genomic tracks](../../../scientific-plotting/templates/plates/inputs/genome.csv) · [Alternate domain example](../../../scientific-plotting/templates/plates/inputs/protein.csv) |
 | What changed within an independent unit? | [Nested measurements and changes](proofs/paired-89.pdf) | [Paired observations](../../../scientific-plotting/templates/plates/inputs/paired.csv) |
-| Which observations distinguish two models? | [Proposed states and individual outcomes](proofs/mechanism-integrated-89.pdf) | [Predictions and data](../../../scientific-plotting/templates/plates/inputs/mechanism.csv) |
+| Which observations distinguish two models? | [Proposed states and individual outcomes](#which-model-fits-the-control) | [Predictions and data](../../../scientific-plotting/templates/plates/inputs/mechanism.csv) |
 | Which image regions contributed to the measurements? | [Calibrated field, crop and regions](proofs/spatial-89.pdf) | [Pixel centers](../../../scientific-plotting/templates/plates/inputs/spatial.csv) · [Calibration](../../../scientific-plotting/templates/plates/inputs/spatial.json) |
 | What does the summary hide over time? | [Stages, medians and individual trajectories](proofs/time-183.pdf) | [Timed observations](../../../scientific-plotting/templates/plates/inputs/time.csv) |
+
+### Which model fits the control?
+
+![Three receptor sketches align with individual responses. Two predictions coincide in the first two rows. In the capped row, seven responses lie between 8 and 32 percent, closer to 10 than 80.](proofs/mechanism-integrated-183.png)
+
+**Simulated example.** With no ligand or an open site, the models agree. The capped site separates them. The seven observations average 16.86%, closer to the docking prediction of 10% than to the exposure prediction of 80%. Record S24 is missing. Agreement with a prediction alone cannot establish occupancy or mechanism.
+
+[183 mm PDF](proofs/mechanism-integrated-183.pdf) · [89 mm PDF](proofs/mechanism-integrated-89.pdf) · [Editable SVG](proofs/mechanism-integrated-183.svg) · [Data](../../../scientific-plotting/templates/plates/inputs/mechanism.csv) · [Settings](../../../scientific-plotting/templates/plates/inputs/mechanism.json) · [Caption](proofs/mechanism-integrated-183.caption.txt) · [Alt text](proofs/mechanism-integrated-183.alt.txt)
+
+```sh
+python scientific-plotting/scripts/figures.py mechanism --design integrated \
+  --journal nature --width-mm 183 --out receptor-example
+```
+
+### One locus, two coordinate systems
+
+![Form A contains exon 2 where signal peaks at position 460. Form B omits this exon. Signal at 639 is unmeasured. Two protein isoforms below have domain tracks on an amino-acid scale.](proofs/protein-183.png)
+
+**Simulated example.** Follow the gold interval from exon 2 down to the peak at 460 bp. The signal there is 18 arbitrary units. The next measurement at 520 is at the **excluded** end of the interval `[430, 520)`. At 639, **NA** means unmeasured. Isoform X contains T2 and isoform Y lacks it. The protein rulers use amino acids. The example supplies no mapping from exon 2 to T2.
+
+[183 mm PDF](proofs/protein-183.pdf) · [Editable SVG](proofs/protein-183.svg) · [Data](../../../scientific-plotting/templates/plates/inputs/protein.csv) · [Settings](../../../scientific-plotting/templates/plates/inputs/protein.json) · [Caption](proofs/protein-183.caption.txt) · [Alt text](proofs/protein-183.alt.txt)
+
+```sh
+P=scientific-plotting/templates/plates/inputs
+python scientific-plotting/scripts/figures.py genome \
+  --data "$P/protein.csv" --settings "$P/protein.json" \
+  --journal nature --width-mm 183 --out protein-example
+```
 
 ### One tree, two placements
 

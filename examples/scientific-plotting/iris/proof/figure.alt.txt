@@ -1,0 +1,1 @@
+An iris drawing locates the upright petal and spreading sepal. The 150 flowers occupy 123 length pairs. Only records 073 (Iris versicolor) and 124 (Iris virginica) share lengths across species. Both petals measure 4.9 cm and both sepals 6.3 cm. Their petal widths are 1.5 and 1.8 cm, and sepal widths 2.5 and 2.7 cm, respectively.

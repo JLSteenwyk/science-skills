@@ -1,6 +1,6 @@
 ---
 name: scientific-plotting
-description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, build calibrated image panels, adapt layouts to print width, coordinate manuscript-wide styles, verify figures against data, test comprehension, compare revisions, or preflight Nature, Science and Cell figures at print size.
+description: Create, critique, or restyle scientific plots, bespoke biological illustrations, mechanism cartoons, graphical abstracts, and multi-panel figures and linked supplements in R or Python with ggpubfigs or pypubfigs. Use to connect drawings to individual observations, build calibrated image panels, adapt layouts to print width, coordinate manuscript-wide styles, verify figures against data, test comprehension, compare revisions, or preflight Nature, Science and Cell figures at print size.
 ---
 
 # Scientific plotting and illustration
@@ -17,6 +17,7 @@ For publication or substantive critique, use [Evidence review](references/eviden
 - **Illustration alone.** For an organism, structure, process or graphical abstract, construct an original drawing around the distinguishing anatomy and relationships. Identify conjecture and schematic scale. Use [Biological illustration](references/illustration.md).
 - **Illustration with data.** Identify the feature the reader must recognize, then design the drawing and plot together. Show where the measurement comes from, repeat its identifying detail at the data, and preserve a route back to one observation. Use [Biological illustration](references/illustration.md) for drawing and [Cartoons and evidence](references/cartoons.md) for composition.
 - **Individual or dense evidence.** For paired, nested, crowded or multi-track figures, use [Individual observations and information density](references/observations.md). Let each aligned track answer a different question.
+- **Illustrated series or preprint-style figures.** For several cases or a Claude Conjectures / Yoon et al. reference, read [Illustrated research figures and their supplements](references/illustrated-series.md). Pair each subject and drawing with its closest result. Use shared scales or show exactly which span was enlarged. Carry specimen IDs and visual keys into the supporting figure. Keep the project palette.
 - **Complex publication figure.** Compare [three different compositions](references/art-direction.md) on the same evidence before committing to a layout. Use small proofs, a controlled redraw or the supplied comparison tool. Keep one clear winner in the main deliverable. State what made the comparison easier to read.
 - **Manuscript or supplement.** Define [shared styles and scales](references/manuscripts.md) before building. Reuse names, symbols, units, drawing functions and measurement landmarks across panels. Verify them again in the assembled manuscript.
 
@@ -42,6 +43,7 @@ Prefer the user’s existing analysis and language. When a question fits a famil
 
 | Need | Family and result |
 |---|---|
+| A main figure and its supporting evidence | [Six illustrated cases](templates/leaf-series/plate.py) connect measured contours, individual points, a common scale, a specimen matrix and changes of rank. Use the [layout components](templates/plates/series.py) independently for other subjects. |
 | Comparative phylogenomics | `quartet` links labeled gene trees to alignment lengths. `traits` aligns tips, binary characters and a continuous trait. |
 | Genomic architecture | `genome` lays out directional blocks, verified correspondences, exons, signal and a separate protein-domain ruler. |
 | Hierarchical experiment | `paired` shows observations within units, counts, paired changes, incomplete pairs and optional unit-level uncertainty. |
@@ -49,7 +51,7 @@ Prefer the user’s existing analysis and language. When a question fits a famil
 | Spatial evidence | `spatial` links an original calibrated field and exact crop to keyed regions. Preserve intensity values, aspect, sampling and acquisition provenance. |
 | Development or other trajectories | `time` separates individuals, breaks missing visits, aligns stages to elapsed time and reports changing sample sizes. |
 
-Run [figures.py](scripts/figures.py) or the [R bridge](scripts/figures.R). For example, `python scripts/figures.py time --journal nature --width-mm 89 --out example` uses simulated inputs. For a study, pass `--data` and `--settings`, confirm units and use an appropriate `--style`. [paper.py](scripts/paper.py) initializes editable tables, renders a manuscript, builds a searchable offline proof gallery and checks for drift.
+For the illustrated series, run `python templates/leaf-series/plate.py --out leaf-figures` from the skill directory. For the other families, run [figures.py](scripts/figures.py) or the [R bridge](scripts/figures.R). For example, `python scripts/figures.py time --journal nature --width-mm 89 --out example` uses simulated inputs. For a study, pass `--data` and `--settings`, confirm units and use an appropriate `--style`. [paper.py](scripts/paper.py) initializes editable tables, renders a manuscript, builds a searchable offline proof gallery and checks for drift.
 
 For custom drawings, see the [component library](references/drawing-components.md). Render `library` to inspect the standard views. Attach leaders, measurement brackets and insets to returned landmarks, and create new subject-specific geometry when needed. For standalone distributions, `distribution` packs all points at their measured positions and counts exact ties only if needed.
 
