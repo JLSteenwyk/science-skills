@@ -2,7 +2,7 @@
 
 Browse the finished figures here. Open a study for the inputs, editable artwork and commands to rebuild it. [Use the skill](../../scientific-plotting/SKILL.md) · [Browse the illustrated atlas](atlas/) · [Download 22 practice projects](https://github.com/JLSteenwyk/science-skills/raw/refs/heads/main/examples/scientific-plotting/atlas/editable-projects.zip)
 
-For more worked examples, open the [Scientific Visualization Skills gallery](https://jlsteenwyk.com/scientific-visualization-skills/). Compare a [penguin graphical abstract](https://jlsteenwyk.com/scientific-visualization-skills/graphical-abstract.html), a [Venus infographic](https://jlsteenwyk.com/scientific-visualization-skills/infographic.html) and a [figure audit](https://jlsteenwyk.com/scientific-visualization-skills/review-figure.html). All examples below still run from this checkout.
+For more worked examples, open the [Iris scientific figure gallery](https://jlsteenwyk.com/iris/). Compare a [penguin graphical abstract](https://jlsteenwyk.com/iris/graphical-abstract.html), a [Venus infographic](https://jlsteenwyk.com/iris/infographic.html) and a [figure audit](https://jlsteenwyk.com/iris/review-figure.html). All examples below still run from this checkout.
 
 ## Three studies on one page
 

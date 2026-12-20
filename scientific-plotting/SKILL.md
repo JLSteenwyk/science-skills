@@ -7,7 +7,7 @@ description: Create, critique, or restyle scientific plots, bespoke biological i
 
 Work as both a scientific illustrator and a data analyst. Make it possible to see **what was measured, on which individual, and how that supports the finding**. Follow the user's medium, language, journal, and project conventions. For critique, locate the most consequential reading error first. For a restyle, preserve data, group identities, units, and uncertainty.
 
-This copy works independently. [Scientific Visualization Skills](https://github.com/JLSteenwyk/scientific-visualization-skills) is the home for new visualization workflows, including dedicated graphical abstract and infographic skills. Use the local tools below for existing projects.
+This copy works independently. [Iris](https://github.com/JLSteenwyk/iris) is the home for new visualization workflows, including dedicated graphical abstract and infographic skills. Use the local tools below for existing projects.
 
 ## Plan from the evidence
 
