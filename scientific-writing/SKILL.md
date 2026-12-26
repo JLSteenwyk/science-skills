@@ -96,6 +96,7 @@ Discussion and conclusion
 Prefer these words where they fit naturally. Do not force them in.
 - "stem from" (for origins), "give rise to" (for causal processes), "exert ... influence", "irrespective of", "on par with", "ameliorate" (for partially reduce), "contentious" (for disputed results)
 - Field-standard terms used consistently, for example "genome-scale data" and "data matrix"
+- When comparing real and simulated data, prefer "empirical" over "observed" throughout the text, figures, tables, and supplements. For example, use "empirical alignments" and "simulated alignments". Keep "observed" when it has a specific statistical meaning, as in "observed and expected counts".
 
 Avoid the following.
 - Inflated significance. "pivotal", "crucial", "key" (as adjective), "testament", "marking a shift", "plays a vital role", "groundbreaking", "novel", "paradigm"
