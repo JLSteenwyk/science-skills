@@ -50,8 +50,8 @@ Use the passive voice for methods and for statements where the agent does not ma
 
 ## Paragraphs
 
-- Open each paragraph with a topic sentence that frames the problem, question, or goal.
-- Follow this internal order. First the framing sentence, then 1 to 2 sentences of known context, then the specific finding or argument, then the supporting evidence, numbers, citations, or caveats.
+- In Results, open each paragraph with its main finding. Then give the evidence and any context or qualifications needed to interpret it.
+- Elsewhere, open with a topic sentence that frames the problem, question, or goal. Follow with the context, the specific finding or argument, and the supporting evidence.
 - Aim for 5 to 10 sentences in introductions, reviews, and discussions, and 3 to 6 in results. Avoid one- and two-sentence paragraphs.
 - Link paragraphs by extending or contrasting with the previous paragraph's conclusion. "However," at a paragraph boundary is the main tool for pivoting from established knowledge to an open problem.
 
@@ -71,6 +71,7 @@ Methods and tools
 - Software engineering details (test coverage, continuous integration, modular design) are legitimate contributions and should be stated plainly.
 
 Results
+- When reporting a comparison, name the groups or conditions and give the direction of the effect in the opening sentence. If the evidence is inconclusive, say so there.
 - Put precise numbers in the sentences themselves (e.g., "a 1,233-gene, 96-taxon data matrix (609,899 amino acid sites)"; "47.9% of sites had values >0.5").
 - Use extended "For example," passages that work as small case studies with full dataset dimensions. They should not be vague illustrations.
 
@@ -127,7 +128,7 @@ After drafting or when revising user text:
 
 1. Check every hard rule. Search for "we", "our", "us", em dashes, en dashes outside ranges, colons in prose, and curly quotes.
 2. Scan for each word and pattern in the avoid lists above and rewrite the sentences that contain them.
-3. Confirm the paragraph architecture. Each paragraph should have a topic sentence, context, the finding, and the evidence.
+3. Read the first sentence of each Results paragraph in isolation. A reader should be able to identify that paragraph's main finding without consulting the heading or the sentences that follow. Check that the evidence supports the wording.
 4. Replace vague claims with specific numbers, names, and citations.
 5. Ask what about the text still reads as machine-generated, and fix it.
 6. Read it aloud mentally. Sentence length should vary, and no sentence should exist only to sound good.
